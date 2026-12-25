@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 mkdirSync('.cache', { recursive: true });
-const AGENTE = 'vuelta-al-mundo-build/1.0 (static educational globe; build script)';
+export const AGENTE = 'vuelta-al-mundo-build/1.0 (static educational globe; build script)';
 export const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
 // Wikimedia admite 10 consultas por minuto a programas sin datos de contacto: van de una en una y espaciadas
 const PAUSA = 6300; let cola = Promise.resolve(), ultima = 0;

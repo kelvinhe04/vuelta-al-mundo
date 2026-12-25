@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Vuelta al mundo</title>
-  <meta name="description" content="Un globo terráqueo realista: toca un país y conoce sus lugares, su historia, lo que produce, sus artistas y sus inventores. Baja hasta el suelo y mira cada sitio en fotos y en 360°.">
+  <meta name="description" content="Un globo terráqueo realista: toca cualquier parte del mundo y mira qué hay ahí, con fotos, hora local, historia, productos, artistas, inventores y un ranking de países. Baja hasta el suelo y mira cada sitio en fotos y en 360°.">
   <meta name="theme-color" content="#000000">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Vuelta al mundo">
@@ -20,24 +20,29 @@
 <body class="cargando">
   <canvas id="globo" tabindex="0" aria-label="Globo terráqueo. Usa las flechas para girar, más y menos para acercar, y Enter para abrir el país del centro."></canvas>
   <div id="rotulos" aria-hidden="true"></div>
+  <div id="puntos"></div>
   <div id="pines"></div>
+  <div id="chincheta" aria-hidden="true" hidden></div>
 
   <header id="inicio">
     <h1><button id="marca" type="button">Vuelta al mundo</button></h1>
-    <p id="ayuda">Toca un país o acércate a él</p>
+    <p id="ayuda">Toca cualquier parte del mundo</p>
     <form id="buscador" role="search">
       <input id="busca" type="search" autocomplete="off" spellcheck="false" placeholder="Busca un país o un lugar" aria-label="Busca un país o un lugar" role="combobox" aria-expanded="false" aria-controls="resultados">
       <ul id="resultados" role="listbox" hidden></ul>
     </form>
+    <button id="ranking" type="button">Ranking de países</button>
   </header>
 
   <section id="sugerencias" aria-label="Lugares para empezar"></section>
 
   <div id="mandos">
     <button id="azar" type="button">Llévame a otro lugar</button>
-    <button id="sol" type="button" aria-pressed="false" title="Muestra dónde es de día y de noche ahora mismo">Sol en vivo</button>
-    <button id="nubes" type="button" aria-pressed="true">Nubes</button>
-    <span><button id="mas" type="button" aria-label="Acercar">+</button><button id="menos" type="button" aria-label="Alejar">−</button></span>
+    <div class="llaves" role="group" aria-label="Qué se ve en el globo">
+      <button id="nubes" type="button" role="switch" aria-checked="true"><i></i><span>Nubes<small>Activado</small></span></button>
+      <button id="sol" type="button" role="switch" aria-checked="false" title="Muestra dónde es de día y dónde es de noche en este momento"><i></i><span>Día y noche en vivo<small>Apagado</small></span></button>
+    </div>
+    <span class="zoom"><button id="mas" type="button" aria-label="Acercar">+</button><button id="menos" type="button" aria-label="Alejar">−</button></span>
   </div>
 
   <aside id="hoja" aria-label="Ficha del país" hidden></aside>

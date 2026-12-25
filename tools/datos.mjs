@@ -4,6 +4,7 @@ import sharp from 'sharp';
 import { api, bajar, lotes, sparql } from './red.mjs';
 import { PIDE, ficha as fichaDe } from '../src/commons.js';
 import { leerFichas } from './fichas.mjs';
+import zonaDe from '@photostructure/tz-lookup';
 
 const lee = (f, d = {}) => existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : d;
 const P = leerFichas(), base = lee('.cache/base.json'), R = lee('.cache/resueltos.json'), E = lee('.cache/elegidos.json'), FIJO = lee('datos/fijos.json'), TEXTOS = lee('datos/textos.json'), CALLE = { ...lee('datos/calle.json'), ...lee('datos/miradores.json') }, EXTRA = lee('datos/coordenadas.json');
@@ -118,6 +119,9 @@ async function bandera(c) {
 /* 7. Escribir */
 const NOMBRES = { SZ: 'Esuatini', TW: 'Taiwán', SX: 'Sint Maarten', MF: 'San Martín', SH: 'Santa Elena, Ascensión y Tristán de Acuña', CYN: 'Chipre del Norte', CZ: 'Chequia', FM: 'Micronesia', MM: 'Myanmar', BD: 'Bangladés', CN: 'China', CI: 'Costa de Marfil', CD: 'República Democrática del Congo', CG: 'República del Congo', MK: 'Macedonia del Norte', PS: 'Palestina', TL: 'Timor Oriental', VA: 'Ciudad del Vaticano', KR: 'Corea del Sur', KP: 'Corea del Norte', HK: 'Hong Kong', MO: 'Macao', EH: 'Sahara Occidental', IE: 'Irlanda', GE: 'Georgia', BH: 'Baréin', QA: 'Catar', SA: 'Arabia Saudita', US: 'Estados Unidos', PF: 'Polinesia Francesa', WF: 'Wallis y Futuna', TF: 'Tierras Australes Francesas', ...lee('datos/nombres.json') };
 const CONT = { 'North America': 'América', 'South America': 'América', Europe: 'Europa', Africa: 'África', Asia: 'Asia', Oceania: 'Oceanía', Antarctica: 'Antártida', 'Seven seas (open ocean)': 'Territorio insular' };
+const CIFRAS = lee('datos/cifras.json'), ZONAS = lee('datos/zonas.json'); // cifras del Banco Mundial y husos de los países que tienen varios
+// Territorios que dependen de otro Estado o sin reconocimiento amplio: se ven en el ranking, pero sin número
+const TERRITORIO = new Set('GL PR BM KY TC AW CW SX MF BL AI MS VG VI PM FK GS FO GG JE IM AX EH SH HK MO NC PF CK NU GU MP AS WF PN NF AQ CYN TF'.split(' '));
 const AJUSTE = lee('datos/ajustes.json'); // capital, idiomas o moneda corregidos a mano
 const may = (s) => s[0].toUpperCase() + s.slice(1), anio = (s) => { if (!s || !/^-?\d/.test(s)) return null; const y = parseInt(s, 10); return y < 0 ? `${-y} a. C.` : `${y}`; };
 const aviso = [], indice = [], creditos = [], mini = (y) => y.w <= 330 ? y.o : y.u.replace('{}', 330);
@@ -126,9 +130,11 @@ for (const [c, p] of Object.entries(P)) {
   const aj = AJUSTE[c] || {}, caps = de(cap, c).sort((x, y) => y.r.includes('Preferred') - x.r.includes('Preferred')), pp = de(pob, c).filter((r) => r.f).sort((x, y) => y.f.localeCompare(x.f))[0], ar = de(area, c)[0];
   const f = { id: c, n: NOMBRES[c] || b.es, r: b.r, b: b.b, cont: CONT[b.cont] || b.cont, h: p.h, t: p.t, col: await bandera(c) };
   const k = aj.cap ? { cLabel: aj.cap[0], co: `Point(${aj.cap[2]} ${aj.cap[1]})` } : aj.cap === null ? null : caps[0]; if (k) f.cap = { n: k.cLabel, c: punto(k.co) || undefined };
-  const po = 'pob' in aj ? aj.pob : (pp && [Math.round(+pp.n), +pp.f.slice(0, 4)]); if (po) f.pob = po; else if (!('pob' in aj)) aviso.push('sin población ' + c);
+  const cif = CIFRAS[c] || {}, po = cif.pob || ('pob' in aj ? aj.pob : (pp && [Math.round(+pp.n), +pp.f.slice(0, 4)])); if (po) f.pob = po; else if (!('pob' in aj)) aviso.push('sin población ' + c);
   const sup = aj.area || (ar && +(+ar.n / 1e6).toPrecision(6)); if (sup) f.area = sup; else aviso.push('sin superficie ' + c);
   const nom = (t, r) => [...new Set(de(t, c).map((y) => y.cLabel.replace(r, '')))].filter((s) => !/^Q\d+$/.test(s)).slice(0, 4).map(may);
+  if (cif.pib) f.pib = cif.pib; if (cif.vida) f.vida = cif.vida; if (TERRITORIO.has(c)) f.ter = 1;
+  const donde = f.cap?.c || [b.r[1], b.r[0]]; f.z = ZONAS[c] || [[(f.cap?.n || f.n).split(',')[0], zonaDe(...donde)]];
   f.len = aj.len || nom(len, /^(idioma|lengua) /i); f.mon = aj.mon || nom(mon, /^$/);
   f.l = p.l.map((x) => {
     const e = Q[x.q], c0 = EXTRA[x.t] || e?.c; if (!c0) { aviso.push(`sin coordenadas ${c} «${x.t}» ${x.q || ''} ${e?.n || ''}`); return null; }
@@ -144,7 +150,7 @@ for (const [c, p] of Object.entries(P)) {
   });
   f.l.forEach((x) => { if (x.f[0]) creditos.push([c, x.n, x.f[0]]); });
   writeFileSync(`public/datos/paises/${c}.json`, JSON.stringify(f));
-  indice.push({ id: c, n: f.n, k: b.n, r: b.r, cap: f.cap?.n, l: f.l.map((x) => x.n), lm: f.l.map((x) => x.f[0]) });
+  indice.push({ id: c, n: f.n, k: b.n, r: b.r, cap: f.cap?.n, m: [f.area || 0, f.pob?.[0] || 0, f.pib?.[0] || 0, f.vida?.[0] || 0], ...(f.ter ? { ter: 1 } : {}), l: f.l.map((x) => x.n), lm: f.l.map((x) => x.f[0]) });
 }
 const EMPEZAR = [['PE', 'Machu Picchu'], ['IT', 'Coliseo'], ['EG', 'Guiza'], ['FR', 'Eiffel'], ['JO', 'Petra'], ['IN', 'Taj Mahal'], ['AU', 'pera de S'], ['JP', 'Fuji'], ['BR', 'Cristo'], ['KH', 'Angkor'], ['US', 'Cañón'], ['CN', 'Muralla'], ['GR', 'Parten'], ['ES', 'Alhambra'], ['TZ', 'Kilimanjaro'], ['MX', 'Chich'], ['TR', 'Capadocia'], ['CL', 'Paine'], ['PA', 'Canal']];
 const empezar = EMPEZAR.map(([c, s]) => { const i = indice.find((x) => x.id === c), k = i?.l.findIndex((n) => n.includes(s)); return k >= 0 && (rapido || i.lm[k]) ? { id: c, i: k, n: i.l[k], m: `inicio/${c}.webp`, f: i.lm[k] } : (aviso.push(`empezar: ${c} ${s}`), null); }).filter(Boolean);
@@ -156,7 +162,7 @@ writeFileSync('public/creditos.html', `<!doctype html><html lang="es"><meta char
 <style>body{margin:0;background:#dbe7f1;color:#14284b;font:17px/1.55 system-ui,sans-serif}main{max-width:44rem;margin:auto;padding:40px 22px 70px}h1{font-size:34px;line-height:1.1;margin:0 0 18px}h2{font-size:22px;margin:34px 0 8px}a{color:inherit}summary{cursor:pointer;font-weight:600;padding:5px 0}ul{margin:4px 0 14px;padding-left:20px}li{font-size:15px}</style><main>
 <h1>Créditos</h1><p><a href="./">Volver al globo</a></p>
 <h2>El globo</h2><ul><li>Tierra de día y de noche: NASA Earth Observatory, dominio público.</li><li>Imágenes satelitales de cerca: Esri, Maxar, Earthstar Geographics y la comunidad de usuarios de GIS.</li><li>Relieve: <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles en AWS</a>, con datos de Mapzen, USGS, JAXA, Copernicus y otros.</li><li>Nubes y Vía Láctea: <a href="https://www.solarsystemscope.com/textures/">Solar System Scope</a>, CC BY 4.0, con ajustes de tamaño y tono.</li><li>Estrellas: <a href="https://github.com/ofrohn/d3-celestial">d3-celestial</a>, BSD.</li><li>Fronteras: <a href="https://www.naturalearthdata.com/">Natural Earth</a>, dominio público. Crimea se dibuja como parte de Ucrania, según las Naciones Unidas. Las fronteras no expresan una posición sobre territorios en disputa.</li><li>Banderas: <a href="https://github.com/lipis/flag-icons">flag-icons</a>, MIT.</li><li>Letra Georama: Google Fonts, OFL.</li></ul>
-<h2>Textos y datos</h2><p>Las descripciones de los lugares son extractos de Wikipedia en español, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>, recortados; cada ficha enlaza a su artículo. Población, superficie, idiomas y fechas: Wikidata, CC0.</p>
+<h2>Textos y datos</h2><p>Las descripciones de los lugares son extractos de Wikipedia en español, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>, recortados; cada ficha enlaza a su artículo. Superficie, idiomas, fechas y la lista de sitios que se pueden tocar: Wikidata, CC0. Población, economía y esperanza de vida: <a href="https://data.worldbank.org/">Banco Mundial</a>, CC BY 4.0; donde no hay dato suyo, la población es de Wikidata.</p><p>El nombre del punto que tocas lo da Nominatim, con datos de los <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a>, ODbL: tu navegador le envía las coordenadas tocadas. Zonas horarias: <a href="https://github.com/photostructure/tz-lookup">tz-lookup</a>, CC0.</p>
 <h2>Fotos</h2><p>Todas vienen de Wikimedia Commons. Se muestran recortadas y conservan su licencia. Al abrir un lugar se ve el autor de cada foto grande.</p>
 ${porPais}</main></html>`);
 writeFileSync('.cache/avisos.txt', aviso.join('\n'));

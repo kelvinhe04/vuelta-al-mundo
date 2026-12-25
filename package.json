@@ -16,6 +16,7 @@
   },
   "dependencies": {
     "@fontsource-variable/georama": "^5.3.1",
+    "@photostructure/tz-lookup": "^11.8.0",
     "three": "^0.188.0"
   },
   "devDependencies": {

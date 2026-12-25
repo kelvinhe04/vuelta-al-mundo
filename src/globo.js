@@ -7,6 +7,12 @@ import { Paises, cajaVacia } from './paises.js';
 import { cieloF, cieloV, estrellasF, estrellasV, viaF, viaV } from './sombreado.js';
 
 const T = 'texturas/';
+// De una dirección a otra por el arco más corto; si son opuestas, pasa por el norte
+function arco(a, b, f) {
+  const g = a.angleTo(b); if (g < 1e-5) return b.clone();
+  if (g > 3.1) { const m = new Vector3(0, 1, 0).addScaledVector(a, -a.y); return (m.lengthSq() > .01 ? m : new Vector3(1, 0, 0)).normalize().multiplyScalar(Math.sin(f * g)).addScaledVector(a, Math.cos(f * g)).normalize(); }
+  return a.clone().multiplyScalar(Math.sin((1 - f) * g)).addScaledVector(b, Math.sin(f * g)).divideScalar(Math.sin(g)).normalize();
+}
 
 export class Globo {
   constructor(lienzo) {
@@ -82,12 +88,13 @@ export class Globo {
   }
 
   luz(dt) {
-    const d = this.control.dist, meta = this.solVivo ? solReal(new Date()) : (() => {
-      // el Sol acompaña a la vista: de lejos deja ver el borde nocturno, de cerca ilumina en diagonal
-      const k = suave(1500 * KM, 14000 * KM, d); return aVector(Math.max(-60, Math.min(60, this.control.lat * .55 + 16)), this.control.lon - mezcla(30, this.focoMeta ? 24 : 52, k));
-    })();
+    // el Sol acompaña a la vista: de lejos deja ver el borde nocturno, de cerca ilumina en diagonal
+    const d = this.control.dist, k = suave(1500 * KM, 14000 * KM, d);
+    let meta = aVector(Math.max(-60, Math.min(60, this.control.lat * .55 + 16)), this.control.lon - mezcla(30, this.focoMeta ? 24 : 52, k));
+    // el día y la noche reales se ven desde lejos; al bajar amanece, para que el lugar siempre se distinga
+    if (this.solVivo) { const real = solReal(new Date()), f = suave(1100 * KM, 2600 * KM, d); meta = f >= 1 ? real : f <= 0 ? meta : arco(meta, real, f); }
     const s = this.u.uSol.value, a = s.angleTo(meta); if (a < 1e-4) { s.copy(meta); return false; }
-    s.lerp(meta, this.solVivo || a > .4 ? Math.min(1, dt * .004) : Math.min(1, dt * .02)).normalize(); return true;
+    s.copy(arco(s, meta, a > .4 ? Math.min(1, dt * .005) : Math.min(1, dt * .02))); return true;
   }
 
   iniciar(cadaCuadro) {

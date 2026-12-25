@@ -133,7 +133,9 @@ void main() {
   // luces de las ciudades
   float noche = 1.0 - smoothstep(-0.16, 0.03, c);
   vec3 luces = texture2D(uNoche, uv).rgb; luces = max(luces - vec3(0.012, 0.012, 0.030), 0.0);
-  col += (luces * vec3(1.35, 1.0, 0.62) * 15.0 + base * vec3(0.03, 0.05, 0.10)) * noche;
+  // de cerca la mancha de luz de una ciudad taparía todo: se apaga y queda la foto a la luz de la luna
+  float lejos = 1.0 - uCerca;
+  col += (luces * vec3(1.35, 1.0, 0.62) * 15.0 * lejos * lejos + mix(base * vec3(0.03, 0.05, 0.10), suelo * vec3(0.55, 0.72, 1.05), uDetalle * uDetalle)) * noche;
 
   col = mix(col, luzNube, nube * 0.96);
 
