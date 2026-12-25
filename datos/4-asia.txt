@@ -1,0 +1,364 @@
+# TR
+h: En Göbekli Tepe se levantó el templo más antiguo que se conoce. Fue tierra de hititas, griegos y romanos, y Constantinopla fue capital de los imperios bizantino y otomano. Atatürk fundó la república en 1923. Estambul está sobre dos continentes.
+t: 9500 a. C.=Se levanta Göbekli Tepe; 330=Constantino funda Constantinopla; 1453=Los otomanos toman la ciudad; 1923=Nace la república; 2023=Un terremoto devasta el sureste
+l: Santa Sofía (Estambul)|Santa Sofía@1; Capadocia@8; Pamukkale@1.8; Mezquita Azul@1; Éfeso@1.6; Göbekli Tepe@1; Monte Nemrut@1.4; Palacio de Topkapi@1.2; Gran Bazar de Estambul@0.9
+p: Automóvil; Textil; Avellana; Alfombra; Electrodoméstico; Lokum|Delicias turcas; Higo; Boro
+a: Orhan Pamuk=novelista, Nobel de Literatura 2006; Nazım Hikmet=poeta; Mimar Sinan=arquitecto otomano; Yaşar Kemal=novelista; Nuri Bilge Ceylan=director de cine; Osman Hamdi Bey=pintor
+i: Aziz Sancar=reparación del ADN, Nobel 2015; Hulusi Behçet=enfermedad de Behçet; Al-Jazari=autómatas y mecanismos del siglo XII; Gazi Yaşargil=padre de la microneurocirugía; Uğur Şahin=cofundador de BioNTech, nacido en Alejandreta
+# CY
+h: Según el mito, Afrodita nació en sus aguas. Se independizó del Reino Unido en 1960. Está dividida desde 1974, cuando Turquía ocupó el norte tras un golpe apoyado por Grecia.
+t: 1191=Ricardo Corazón de León conquista la isla; 1571=Conquista otomana; 1960=Independencia; 1974=La isla queda dividida; 2004=Entra en la Unión Europea
+l: Petra tou Romiou|Roca de Afrodita@1.4; Kurion|Kourion@1.2; Pafos|Mosaicos de Pafos@2; Tumbas de los Reyes (Pafos)|Tumbas de los Reyes@1; Troodos|Montes Troodos@11; Monasterio de Kykkos@1
+p: Queso halloumi; Vino; Medicamento; Cítrico; Cobre
+a: Zenón de Citio=filósofo, fundador del estoicismo; Michael Cacoyannis=director de «Zorba el griego»; Christopher Pissarides=economista, Nobel 2010
+i:
+# CYN
+h: Turquía ocupó esta parte de la isla en 1974 y en 1983 se declaró independiente. Solo Turquía la reconoce; para la ONU es territorio de la República de Chipre. Nicosia sigue siendo una capital dividida.
+t: 1974=Intervención turca; 1983=Se declara independiente; 2003=Se abren los primeros pasos
+l: Kyrenia@1.6; Castillo de San Hilarión@1.4; Famagusta@2.5; Salamina (Chipre)|Salamina@1.4; Península de Karpas|Península de Karpas@16
+p: Cítrico; Queso halloumi; Turismo
+a:
+i:
+# SY
+h: Damasco y Alepo están entre las ciudades habitadas más antiguas del mundo. En Ugarit nació uno de los primeros alfabetos. La guerra que comenzó en 2011 desplazó a más de la mitad de la población. Bashar al-Asad cayó en diciembre de 2024.
+t: 1400 a. C.=Alfabeto de Ugarit; 661=Damasco, capital omeya; 1946=Independencia de Francia; 2011=Comienza la guerra civil; 2024=Cae Bashar al-Asad
+l: Palmira@1.8; Gran Mezquita de los Omeyas|Mezquita de los Omeyas@0.9; Ciudadela de Alepo@1.1; Crac de los Caballeros@1.1; Bosra|Teatro de Bosra@1; Malula@1.6
+p: Aceite de oliva; Petróleo; Algodón; Jabón de Alepo; Pistacho; Comino
+a: Adonis (poeta)|Adonis=poeta; Nizar Qabbani=poeta; Farid al-Atrash=músico de laúd; Zakaria Tamer=cuentista; Ghada al-Samman=novelista
+i: Al-Battani=astrónomo que midió el año solar; Ibn al-Nafis=describió la circulación pulmonar; Apolodoro de Damasco=ingeniero de la columna de Trajano
+# LB
+h: Los fenicios difundieron desde aquí el alfabeto por el Mediterráneo. Su cedro está en la bandera. Conviven dieciocho comunidades religiosas. Sufrió una guerra civil entre 1975 y 1990 y una gran explosión en el puerto de Beirut en 2020.
+t: 1200 a. C.=Florecen las ciudades fenicias; 1943=Independencia de Francia; 1975=Guerra civil; 2020=Explosión en Beirut
+l: Baalbek@1.1; Gruta de Jeita@1.4; Biblos@1.4; Cedros de Dios@1.6; Rocas de las Palomas@1.1; Tiro@2; Anjar@1.2
+p: Vino; Joya; Aceite de oliva; Uva; Libro
+a: Gibran Jalil Gibran=autor de «El profeta»; Fairuz=cantante; Amin Maalouf=novelista; Elie Saab=diseñador de moda; Nadine Labaki=directora de «Cafarnaúm»; Mika=cantante nacido en Beirut
+i: Hassan Kamel Al-Sabbah=electrónica y energía solar; Michael DeBakey=cirugía cardíaca, de familia libanesa
+# IL
+h: En esta tierra nacieron el judaísmo y el cristianismo, y Jerusalén es ciudad santa de tres religiones. El Estado se fundó en 1948 tras el Holocausto y a esa fundación siguieron guerras con sus vecinos y el conflicto con los palestinos, que continúa.
+t: 70=Roma destruye el Segundo Templo; 1948=Se funda el Estado; 1967=Guerra de los Seis Días; 1979=Paz con Egipto; 2023=Ataque de Hamás y guerra en Gaza
+l: Masada@2.2; Mar Muerto@24; Muro de las Lamentaciones@0.9; Tel Aviv|Tel Aviv, la Ciudad Blanca@3; Jardines bahaíes de Haifa|Jardines bahaíes@1.1; Cesarea Marítima@1.4; Mar de Galilea@16; Acre (Israel)|Acre@1.4
+p: Software; Diamante; Equipo médico; Semiconductor; Riego por goteo; Aguacate; Medicamento
+a: Amos Oz=novelista; Shmuel Yosef Agnon=novelista, Nobel 1966; Itzhak Perlman=violinista; Yehuda Amijái=poeta; David Grossman=novelista; Ofra Haza=cantante
+i: Simcha Blass=riego por goteo moderno; Ada Yonath=estructura del ribosoma, Nobel 2009; Dan Shechtman=cuasicristales, Nobel 2011; Dov Moran=memoria USB; Adi Shamir=coautor del cifrado RSA
+# PS
+h: Jericó es una de las ciudades más antiguas del mundo. Formó parte del Imperio otomano y del mandato británico. Comprende Cisjordania y Gaza, y más de 150 Estados la reconocen. La guerra iniciada en 2023 devastó Gaza.
+t: 9000 a. C.=Primeros pobladores de Jericó; 1948=La Nakba desplaza a unas 700.000 personas; 1988=Se proclama el Estado de Palestina; 1993=Acuerdos de Oslo; 2012=Estado observador en la ONU
+l: Basílica de la Natividad@0.9; Jericó@3; Hebrón|Tumba de los Patriarcas, Hebrón@1.2; Monasterio de San Jorge de Koziba@1.1; Sebastia (Palestina)|Sebastia@1.4; Nablus@2.5
+p: Aceite de oliva; Dátil; Piedra; Jabón|Jabón de Nablus; Bordado
+a: Mahmud Darwish=poeta nacional; Edward Said=ensayista de «Orientalismo»; Ghassan Kanafani=novelista; Fadwa Tuqan=poeta; Naji al-Ali=caricaturista, creador de Handala; Suleiman Mansour=pintor
+i:
+# JO
+h: Los nabateos tallaron Petra y controlaron las rutas del incienso. El emirato nació en 1921 y se independizó del Reino Unido en 1946. Ha acogido a millones de refugiados de sus vecinos.
+t: 300 a. C.=Petra es capital nabatea; 106=Roma se anexiona el reino; 1921=Se crea el emirato; 1946=Independencia; 1994=Paz con Israel
+l: Petra@2; Wadi Rum@14; Gerasa@1.4; Mar Muerto@24; Ammán|Ciudadela de Ammán@1.6; Mapa de Madaba|Mosaico de Madaba@0.9; Qusair Amra@0.9
+p: Potasa; Fosfato; Textil; Medicamento; Tomate
+a: Mona Saudi=escultora; Mustafa Wahbi Tal|Arar=poeta; Fahrelnissa Zeid=pintora que vivió en Ammán
+i: Omar M. Yaghi=redes metal-orgánicas, Nobel 2025, nacido en Ammán
+# IQ
+h: Entre el Tigris y el Éufrates los sumerios inventaron la escritura y la rueda, y Hammurabi mandó grabar sus leyes. Bagdad fue el centro mundial del saber en el siglo IX. Estados Unidos la invadió en 2003.
+t: 3300 a. C.=Nace la escritura en Uruk; 1750 a. C.=Código de Hammurabi; 762=Se funda Bagdad; 1932=Independencia; 2003=Invasión estadounidense
+l: Babilonia@2; Zigurat de Ur@1; Gran Mezquita de Samarra|Minarete de Samarra@1.1; Ciudadela de Erbil@1.2; Hatra@1.4; Marismas de Mesopotamia|Marismas del sur@24; Mausoleo de Husayn ibn Ali|Santuario de Kerbala@1
+p: Petróleo; Dátil; Fertilizante; Trigo
+a: Zaha Hadid=arquitecta, primera mujer con el Pritzker; Badr Shakir al-Sayyab=poeta; Nazik al-Malaika=poeta; Jawad Saleem=escultor; Kazem al-Saher=cantante; Naseer Shamma=músico de laúd
+i: Al-Juarismi=padre del álgebra, trabajó en Bagdad; Alhacén=óptica moderna, nacido en Basora; Al-Kindi=análisis de frecuencias en criptografía; Hammurabi=rey legislador
+# IR
+h: Ciro el Grande fundó en el siglo VI a. C. un imperio que iba del Indo al Egeo. La poesía persa es una de las grandes literaturas del mundo. La revolución de 1979 derribó al sah e instauró una república islámica.
+t: 550 a. C.=Ciro funda el Imperio persa; 330 a. C.=Alejandro incendia Persépolis; 1501=Los safávidas adoptan el chiismo; 1951=Nacionaliza el petróleo; 1979=Revolución islámica
+l: Persépolis@1.4; Plaza de Naqsh-e Yahán|Plaza de Naqsh-e Yahán, Isfahán@1.2; Mezquita Nasir ol-Molk|Mezquita Rosa de Shiraz@0.9; Yazd@1.8; Torre Azadi@0.9; Damavand@14; Mausoleo de Hafez@0.9; Pasargada@1.4
+p: Petróleo; Gas natural; Azafrán; Alfombra persa; Pistacho; Caviar; Dátil
+a: Hafez=poeta de Shiraz; Omar Jayam=poeta y matemático; Abbas Kiarostami=director de cine; Marjane Satrapi=autora de «Persépolis»; Ferdousí=poeta del «Shahnameh»; Forugh Farrojzad=poeta; Kamal-ud-din Behzad=miniaturista
+i: Avicena=«Canon de medicina»; Al-Razi=médico y químico; Maryam Mirzajani=matemática, primera mujer con la Medalla Fields; Al-Biruni=calculó el radio de la Tierra; Nasir al-Din al-Tusi=astrónomo; Lotfi A. Zadeh=lógica difusa, de padre iraní
+# SA
+h: En La Meca nació el islam y cada año llegan millones de peregrinos. Abdulaziz ibn Saúd unificó el reino en 1932 y seis años después se halló petróleo. Desde 2016 busca depender menos de él.
+t: 622=Mahoma emigra a Medina; 1932=Se unifica el reino; 1938=Se descubre petróleo; 2018=Las mujeres pueden conducir
+l: Kaaba|La Kaaba, La Meca@1; Mada'in Saleh|Hegra@2; Mezquita del Profeta@1.1; Al-Ula@4; Diriyah@1.4; Kingdom Centre@1; Jabal Fihrayn|Borde del Mundo@5
+p: Petróleo; Petroquímica; Dátil; Oro; Agua desalinizada
+a: Abdul Rahman Munif=novelista de «Ciudades de sal»; Haifaa al-Mansour=directora de «La bicicleta verde»; Mohammed Abdu=cantante; Raja'a Alem=novelista
+i: Jabir ibn Hayyan=pionero de la química
+# YE
+h: La reina de Saba habría gobernado aquí, y el incienso lo hizo rico: los romanos la llamaron Arabia Feliz. Del puerto de Moca salió el primer café del mundo. El norte y el sur se unieron en 1990, y vive en guerra desde 2014.
+t: 800 a. C.=Reino de Saba; 1450=Se cultiva café para exportar; 1990=Unificación; 2014=Comienza la guerra
+l: Saná|Ciudad vieja de Saná@1.4; Socotra@40; Shibam@1.2; Dar al-Hajar@0.8; Mezquita Al-Saleh@0.9
+p: Petróleo; Café; Pescado; Incienso; Miel
+a: Abdullah al-Baradouni=poeta; Tawakkul Karman=periodista, Nobel de la Paz 2011; Khadija al-Salami=directora de cine
+i:
+# OM
+h: Sus barcos llegaban a China y a África oriental, y llegó a gobernar Zanzíbar. Es la cuna de los ibadíes, una rama propia del islam. El sultán Qabús lo modernizó desde 1970.
+t: 1650=Expulsa a los portugueses de Mascate; 1840=La corte se muda a Zanzíbar; 1970=Qabús llega al trono; 2020=Muere Qabús
+l: Gran Mezquita del Sultán Qaboos@1; Fuerte de Nizwa@0.9; Wadi Shab@2; Jebel Shams@8; Península de Musandam@16; Wahiba Sands|Desierto de Wahiba@16; Fuerte de Bahla@1
+p: Petróleo; Gas natural; Incienso; Dátil; Pescado; Cobre
+a: Jokha al-Harthi=novelista, premio Booker Internacional 2019
+i:
+# AE
+h: Siete emiratos de pescadores y buscadores de perlas se unieron en 1971. El petróleo transformó el desierto en pocas décadas. Dubái apostó por el comercio y el turismo, y en 2021 el país puso una sonda en órbita de Marte.
+t: 1971=Se forma la federación; 1958=Se descubre petróleo; 2010=Se inaugura el Burj Khalifa; 2021=La sonda Al Amal llega a Marte
+l: Burj Khalifa@1.8; Mezquita Sheikh Zayed@1; Palm Jumeirah@6; Burj Al Arab@1.2; Louvre Abu Dabi@1.1; Ferrari World@1.4; Hatta (Emiratos Árabes Unidos)|Hatta@3
+p: Petróleo; Aluminio; Oro; Dátil; Aerolínea; Perla
+a: Hussain Al Jassmi=cantante; Nujoom Al-Ghanem=poeta y cineasta
+i: Hazza Al Mansouri=primer astronauta emiratí
+# QA
+h: Vivió de las perlas hasta que las japonesas cultivadas hundieron el negocio. Independiente desde 1971, se enriqueció con el mayor yacimiento de gas natural del mundo. Organizó el Mundial de fútbol de 2022.
+t: 1916=Protectorado británico; 1971=Independencia; 1996=Nace Al Jazeera; 2022=Organiza el Mundial
+l: Museo de Arte Islámico de Doha@0.9; Museo Nacional de Catar@0.9; La Perla-Catar@2.5; Fuerte de Al Zubarah|Fuerte Al Zubarah@1; Khor Al Adaid@9; Estadio de Lusail@1.1
+p: Gas natural; Petróleo; Fertilizante; Aluminio; Helio
+a: Yousef Ahmad=pintor; Al-Mayassa bint Hamad bin Khalifa Al-Thani=coleccionista y promotora de arte
+i:
+# BH
+h: Fue la antigua Dilmun, escala entre Mesopotamia y el Indo. Sus perlas fueron las más valiosas del mundo. En 1932 fue el primer lugar del lado árabe del golfo donde se halló petróleo.
+t: 2300 a. C.=Florece Dilmun; 1783=Los Al Jalifa toman la isla; 1932=Se halla petróleo; 1971=Independencia
+l: Qal'at al-Bahrain|Fuerte de Baréin@1.1; Mezquita Al Fateh@0.9; Bahrain World Trade Center@0.9; Árbol de la Vida (Baréin)|Árbol de la Vida@1; Circuito Internacional de Baréin@1.6
+p: Aluminio; Petróleo; Perla; Servicios financieros
+a: Ali Bahar=cantante; Qassim Haddad=poeta
+i:
+# KW
+h: Fue un puerto de comerciantes y buscadores de perlas. Independiente desde 1961, Irak la invadió en 1990 y una coalición internacional la liberó en 1991. Tiene una de las monedas más valiosas del mundo.
+t: 1752=Los Al Sabah asumen el gobierno; 1938=Se descubre petróleo; 1961=Independencia; 1990=Invasión iraquí
+l: Torres de Kuwait@0.9; Gran Mezquita de Kuwait@0.9; Isla de Failaka@6; Torre de la Liberación (Kuwait)|Torre de la Liberación@0.9
+p: Petróleo; Petroquímica; Fertilizante; Camarón
+a: Suad al-Sabah=poeta; Abdallah El Roweished=cantante; Thuraya Al-Baqsami=pintora
+i:
+# GE
+h: Se bebe vino aquí desde hace unos ocho mil años, el más antiguo del que hay pruebas. Adoptó el cristianismo en el siglo IV y tiene un alfabeto único. Dejó la URSS en 1991 y Rusia la invadió en 2008.
+t: 6000 a. C.=Primeras pruebas de vino; 337=Adopta el cristianismo; 1184=Reina Tamar; 1991=Independencia; 2008=Guerra con Rusia
+l: Iglesia de la Trinidad de Guergueti@3; Ushguli@4; Narikala|Tiflis y la fortaleza de Narikala@1.4; Vardzia@1.2; Uplistsikhe@1.2; Catedral de Svetitsjoveli@0.9; Batumi@3
+p: Vino; Avellana; Cobre; Agua mineral; Manganeso; Té
+a: Niko Pirosmani=pintor autodidacta; Shota Rustaveli=poeta de «El caballero de la piel de pantera»; Serguéi Paradzhánov=cineasta nacido en Tiflis; Khatia Buniatishvili=pianista; George Balanchine=coreógrafo de familia georgiana
+i: Alexander Kartveli=diseñador de aviones de combate; Guiorgui Eliava|Giorgi Eliava=terapia con bacteriófagos
+# AM
+h: En el año 301 fue el primer Estado en adoptar el cristianismo. Su alfabeto se usa desde 405. El Imperio otomano exterminó a más de un millón de armenios desde 1915. Dejó la URSS en 1991.
+t: 301=Adopta el cristianismo; 405=Mesrop Mashtots crea el alfabeto; 1915=Genocidio armenio; 1991=Independencia; 2023=Azerbaiyán toma el Alto Karabaj
+l: Jor Virap@1.4; Monasterio de Geghard@1; Templo de Garni@0.9; Lago Seván@24; Monasterio de Tatev@1.6; Echmiadzin|Catedral de Echmiadzin@1; Cascada (Ereván)|Cascada de Ereván@0.9
+p: Brandy; Cobre; Oro; Granada (fruta)|Granada; Albaricoque; Software
+a: Aram Jachaturián=compositor de la «Danza del sable»; Charles Aznavour=cantante de familia armenia; Martiros Sarián=pintor; System of a Down=banda de músicos armenios; Arshile Gorky=pintor
+i: Víktor Ambartsumián=astrofísico; Raymond Damadian=pionero de la resonancia magnética, de familia armenia; Artem Mikoyán=cofundador de los aviones MiG; Hovannes Adamian=pionero de la televisión a color
+# AZ
+h: Sus fuegos naturales alimentaron el zoroastrismo. A comienzos del siglo XX Bakú producía la mitad del petróleo del mundo. En 1918 fue de las primeras repúblicas laicas musulmanas y dio el voto a las mujeres.
+t: 1848=Primer pozo petrolero moderno en Bakú; 1918=Primera república; 1991=Independencia de la URSS; 2020=Guerra del Alto Karabaj
+l: Torre de la Doncella (Bakú)|Torre de la Doncella@0.9; Flame Towers|Torres de las Llamas@1; Gobustán@1.6; Yanar Dag@1; Centro Heydər Əliyev|Centro Heydar Aliyev@1; Palacio de los Kanes de Shaki|Palacio de los kanes de Shaki@0.9; Ateshgah de Bakú@0.9
+p: Petróleo; Gas natural; Granada (fruta)|Granada; Alfombra; Caviar; Algodón
+a: Nezamí Ganyaví|Nezamí=poeta de «Layla y Majnún»; Uzeyir Hajibeyov=creador de la primera ópera del mundo musulmán; Vagif Mustafazadeh=pianista de jazz; Mstislav Rostropóvich=violonchelista nacido en Bakú; Tahir Salahov=pintor
+i: Lotfi A. Zadeh=lógica difusa, nacido en Bakú; Lev Landáu=física de la materia condensada, Nobel 1962, nacido en Bakú
+# KZ
+h: En sus estepas se domesticó el caballo hace más de cinco mil años. Desde Baikonur despegaron el Sputnik y Yuri Gagarin. Es el país sin litoral más extenso del mundo e independiente desde 1991.
+t: 1465=Nace el kanato kazajo; 1957=Baikonur lanza el Sputnik; 1991=Independencia; 1997=La capital pasa a Astaná
+l: Cosmódromo de Baikonur@4; Cañón de Charyn@4; Bayterek@1; Lago Kaindy@2; Mausoleo de Khoja Ahmed Yasavi@1; Lago Balkash@50; Medeo@2
+p: Petróleo; Uranio; Trigo; Cobre; Cromo; Gas natural
+a: Abái Kunanbáiev=poeta y pensador; Dimash Kudaibergen=cantante; Mukhtar Auezov=novelista; Timur Bekmambetov=director de cine; Kurmangazy Sagyrbaiuly=músico de dombra
+i: Kanysh Satpáyev=geólogo de los grandes yacimientos; Al-Farabi=filósofo nacido en Otrar
+# UZ
+h: Samarcanda y Bujará fueron joyas de la Ruta de la Seda. Tamerlán levantó su imperio desde aquí. Es uno de los dos países del mundo rodeados solo por países sin mar. Independiente de la URSS desde 1991.
+t: 329 a. C.=Alejandro toma Samarcanda; 1370=Tamerlán hace capital a Samarcanda; 1420=Ulugh Beg construye su observatorio; 1991=Independencia
+l: Registán@0.9; Bujará|Centro histórico de Bujará@1.4; Itchan Kala@1.2; Gur-e Amir@0.8; Shah-i-Zinda|Shah-i-Zinda@0.8; Moynaq|Cementerio de barcos de Moynaq@2.5
+p: Oro; Algodón; Gas natural; Uranio; Seda; Albaricoque; Cerámica
+a: Ali-Shir Navaí=poeta; Abdulla Qodiriy=novelista; Usto Mumin=pintor
+i: Ulugh Beg=catálogo de mil estrellas; Al-Biruni=calculó el radio de la Tierra, nacido en Corasmia; Avicena=médico nacido cerca de Bujará; Al-Juarismi=padre del álgebra, de Corasmia
+# TM
+h: Merv llegó a ser una de las ciudades más grandes del mundo en el siglo XII. Independiente de la URSS desde 1991, es de los países más cerrados. Su cráter de gas de Darvazá arde desde hace décadas.
+t: 1221=Los mongoles arrasan Merv; 1881=Conquista rusa; 1948=Un terremoto destruye Asjabad; 1991=Independencia
+l: Pozo de Darvazá|Cráter de Darvazá@1; Merv@3; Kunya-Urgench@1.4; Asjabad@4; Nisa (Turkmenistán)|Nisa@1.2; Yangykala|Cañón de Yangykala@6
+p: Gas natural; Algodón; Alfombra; Petróleo; Melón
+a: Magtymguly Pyragy=poeta nacional
+i:
+# KG
+h: Pueblo nómada cuya epopeya de Manas es de los poemas más largos del mundo. Más del 90 % del país es montaña. Es independiente de la URSS desde 1991.
+t: 1876=Conquista rusa; 1991=Independencia; 2005=Revolución de los Tulipanes
+l: Lago Issyk-Kul@50; Son-Kul|Lago Song Kol@18; Torre de Burana@0.9; Ala Archa|Parque nacional Ala Archa@9; Jengish Chokusu|Pico Jengish Chokusu@16; Sulayman|Montaña Sulaiman-Too@1.6
+p: Oro; Frijol; Fieltro; Miel; Lana
+a: Chinguiz Aitmátov=novelista de «Yamilia»; Sayakbay Karalaev=narrador de Manas; Aktan Abdykalykov=director de cine
+i:
+# TJ
+h: Es el único país de Asia Central con una lengua persa. Las montañas cubren el 93 % de su territorio. Sufrió una guerra civil entre 1992 y 1997, poco después de dejar la URSS.
+t: 900=Auge de los samánidas; 1929=República soviética; 1991=Independencia; 1997=Termina la guerra civil
+l: Lago Iskanderkul@4; Parque nacional tayiko|Montañas del Pamir@30; Lago Karakul (Tayikistán)|Lago Karakul@24; Fuerte de Hissar|Fortaleza de Hisor@0.9; Siete Lagos|Siete Lagos de Marguzor@7
+p: Aluminio; Algodón; Oro; Electricidad; Antimonio
+a: Rudaki=poeta, padre de la literatura persa; Sadriddin Ayni=novelista; Kamol Khujandi=poeta
+i:
+# AF
+h: Cruce de la Ruta de la Seda, por aquí pasaron Alejandro, el budismo y el islam. Resistió a británicos y soviéticos. Los talibanes gobernaron de 1996 a 2001 y volvieron al poder en 2021.
+t: 330 a. C.=Alejandro llega a la región; 1747=Ahmad Shah funda el Estado afgano; 1919=Independencia plena; 1979=Invasión soviética; 2021=Vuelven los talibanes
+l: Budas de Bāmiyān|Valle de Bamiyán@3; Parque nacional Band-e Amir@5; Mezquita Azul de Mazar-e Sarif|Mezquita Azul de Mazar-i-Sharif@0.9; Alminar de Jam@1.4; Ciudadela de Herat@1; Bala Hissar (Kabul)|Bala Hissar, Kabul@1.4
+p: Lapislázuli; Alfombra; Azafrán; Granada (fruta)|Granada; Algodón; Pasa
+a: Khaled Hosseini=autor de «Cometas en el cielo»; Rumi=poeta sufí nacido en Balj; Ahmad Zahir=cantante; Atiq Rahimi=novelista; Shamsia Hassani=artista urbana
+i:
+# PK
+h: En Mohenjo-Daro hubo ciudades con alcantarillado hace 4.500 años. Nació en 1947 al dividirse la India británica, en una de las mayores migraciones de la historia. Bangladés se separó en 1971. Cinco de sus picos superan los 8.000 metros.
+t: 2500 a. C.=Florece Mohenjo-Daro; 712=Llega el islam al Sind; 1947=Independencia y partición; 1971=Se separa Bangladés; 1998=Prueba armas nucleares
+l: Mohenjo-Daro@1.4; Mezquita Badshahi@1; K2@14; Hunza|Valle de Hunza@11; Mezquita Faisal@0.9; Fuerte de Lahore@1.1; Deosai|Parque nacional de Deosai@16; Taxila@1.6
+p: Textil; Algodón; Arroz; Balón|Balones de fútbol; Instrumento quirúrgico; Mango; Sal|Sal rosada
+a: Muhammad Iqbal=poeta y filósofo; Nusrat Fateh Ali Khan=cantante de qawwali; Faiz Ahmad Faiz=poeta; Saadat Hasan Manto=cuentista; Sadequain=pintor y calígrafo; Abida Parveen=cantante sufí
+i: Abdus Salam=unificación electrodébil, Nobel 1979; Ayub Ommaya=reservorio para tratar el cerebro; Malala Yousafzai=activista por la educación, Nobel de la Paz 2014
+# IN
+h: La civilización del Indo levantó ciudades hace más de cuatro mil años. Aquí nacieron el hinduismo, el budismo, el jainismo y el sijismo. Fue la joya del Imperio británico hasta que el movimiento de Gandhi logró la independencia en 1947. Es el país más poblado del mundo.
+t: 2500 a. C.=Civilización del valle del Indo; 268 a. C.=Reina Ashoka; 1526=Comienza el Imperio mogol; 1947=Independencia y partición; 2023=Se posa cerca del polo sur de la Luna
+l: Taj Mahal@1.2; Fuerte Amber@1.3; Benarés|Benarés y el Ganges@2; Hampi@2.5; Templo Dorado|Templo Dorado de Amritsar@0.9; Hawa Mahal@0.8; Cuevas de Ellora@1.4; Templo Meenakshi@0.9; Backwaters de Kerala|Canales de Kerala@11; Ladakh@16
+p: Software; Medicamento; Té; Arroz; Especia; Diamante; Algodón; Cine|Cine de Bollywood
+a: Rabindranath Tagore=poeta, Nobel de Literatura 1913; Ravi Shankar=maestro del sitar; Satyajit Ray=director de cine; A. R. Rahman=compositor; Raja Ravi Varma=pintor; Arundhati Roy=novelista; Amrita Sher-Gil=pintora; Lata Mangeshkar=cantante
+i: Srinivasa Ramanujan=matemático; C. V. Raman=dispersión de la luz, Nobel 1930; Aryabhata=astronomía y matemática del siglo V; Jagadish Chandra Bose=ondas de radio y biología vegetal; A. P. J. Abdul Kalam=ingeniero espacial y presidente; Brahmagupta=reglas del cero; Satyendra Nath Bose=estadística de los bosones
+# NP
+h: En Lumbini nació Buda. Nunca fue colonizado y dejó de ser reino en 2008. Tiene ocho de las catorce montañas más altas del mundo y la única bandera nacional que no es rectangular.
+t: 563 a. C.=Nacimiento tradicional de Buda; 1768=Prithvi Narayan Shah unifica el país; 1953=Hillary y Tenzing suben al Everest; 2008=Se convierte en república; 2015=Un terremoto causa casi 9.000 muertes
+l: Monte Everest@16; Boudhanath@0.8; Lumbini@1.6; Annapurna@16; Swayambhunath@0.9; Plaza Durbar (Bhaktapur)|Plaza Durbar de Bhaktapur@0.9; Pokhara@6; Parque nacional de Chitwan@14
+p: Alfombra; Té; Cardamomo; Pashmina; Textil; Papel
+a: Laxmi Prasad Devkota=poeta; Araniko=arquitecto del siglo XIII; Ani Choying Drolma=cantante
+i: Tenzing Norgay=primera ascensión al Everest; Sanduk Ruit=cirugía de cataratas de bajo costo
+# BT
+h: Mide su progreso con la Felicidad Nacional Bruta. Nunca fue colonizado y permitió la televisión en 1999. Su Constitución exige que al menos el 60 % del país sea bosque y absorbe más carbono del que emite.
+t: 1616=Ngawang Namgyal unifica el país; 1907=Nace la monarquía; 1999=Llega la televisión; 2008=Primeras elecciones parlamentarias
+l: Taktshang|Nido del Tigre@1.6; Punakha Dzong@1; Tashichho Dzong@0.9; Dochula|Paso de Dochula@1.4; Valle de Phobjikha|Valle de Phobjikha@6
+p: Energía hidroeléctrica; Cardamomo; Ferrosilicio|Ferrosilicio; Naranja; Sello postal
+a: Khyentse Norbu=lama y director de cine; Kunzang Choden=novelista
+i:
+# BD
+h: Fue Bengala Oriental y luego Pakistán Oriental. Se independizó en 1971 tras una guerra de nueve meses. Es uno de los países más densamente poblados y de sus fábricas sale buena parte de la ropa del mundo.
+t: 1608=Daca, capital mogol de Bengala; 1952=Movimiento por la lengua bengalí; 1971=Independencia de Pakistán; 2006=Muhammad Yunus gana el Nobel de la Paz
+l: Sundarbans@35; Cox's Bazar@7; Mezquita de los sesenta pilares|Mezquita de las Sesenta Cúpulas@0.9; Jatiya Sangsad Bhaban|Parlamento de Daca@1.1; Fuerte de Lalbagh@0.9; Paharpur|Vihara de Paharpur@1
+p: Textil; Yute; Arroz; Camarón; Té; Cuero
+a: Kazi Nazrul Islam=poeta nacional; Zainul Abedin=pintor; Humayun Ahmed=novelista; Taslima Nasrin=escritora; Runa Laila=cantante
+i: Muhammad Yunus=microcrédito, Nobel de la Paz 2006; Fazlur Rahman Khan=estructura tubular de los rascacielos; Jawed Karim=cofundador de YouTube, de padre bangladesí
+# LK
+h: Un reino budista con más de dos mil años de historia construyó aquí enormes embalses. Portugueses, holandeses y británicos la codiciaron por la canela. Independiente desde 1948, vivió una guerra civil entre 1983 y 2009.
+t: 377 a. C.=Anuradhapura es capital; 477=Kashyapa construye Sigiriya; 1948=Independencia; 1972=Adopta el nombre de Sri Lanka; 2009=Termina la guerra civil
+l: Sigiriya@1.4; Templo del Diente de Buda@0.9; Fuerte de Galle@1.3; Ella (Sri Lanka)|Ella y sus campos de té@4; Templo de oro de Dambulla@1; Pico de Adán@5; Parque nacional de Yala@14; Anuradhapura@2.5
+p: Té; Canela; Textil; Caucho; Zafiro; Coco
+a: Michael Ondaatje=autor de «El paciente inglés»; Geoffrey Bawa=arquitecto; Lester James Peries=director de cine; M.I.A.=cantante de familia tamil; Shehan Karunatilaka=novelista
+i: Arthur C. Clarke=ideó el satélite geoestacionario y vivió en Colombo; Cyril Ponnamperuma=química del origen de la vida
+# MV
+h: Es el país más plano del mundo: su punto más alto mide unos 2,4 metros. Lo forman 1.192 islas de coral y es uno de los más amenazados por la subida del mar. Se convirtió al islam en 1153.
+t: 1153=Se convierte al islam; 1965=Independencia; 1968=Se convierte en república; 2009=Reunión de gobierno bajo el agua
+l: Malé@2.5; Atolón Baa@30; Vaadhoo (Atolón Raa)|Isla Vaadhoo@3; Atolón de Ari|Atolón Ari@35
+p: Atún; Turismo; Coco; Pescado
+a: Ibrahim Shihab=poeta y político
+i:
+# CN
+h: Es una de las civilizaciones continuas más antiguas, con escritura desde hace más de tres mil años. Inventó el papel, la imprenta, la brújula y la pólvora. Fue imperio hasta 1912 y república popular desde 1949. Hoy es la mayor potencia industrial.
+t: 1250 a. C.=Primera escritura en huesos; 221 a. C.=Qin Shi Huang unifica China; 1405=Primer viaje de Zheng He; 1912=Termina el imperio; 1949=Se funda la República Popular; 1978=Comienzan las reformas económicas
+l: Gran Muralla China|Gran Muralla@3; Ciudad Prohibida@1.6; Guerreros de terracota@1; Zhangjiajie|Montañas de Zhangjiajie@6; Guilin|Guilin y el río Li@9; El Bund@1.6; Palacio de Potala@1.2; Chongqing|Chongqing, la ciudad montaña@4; Huangshan@7; Buda gigante de Leshan@0.9; Zhangye Danxia|Montañas de colores de Zhangye@6
+p: Teléfono móvil; Automóvil eléctrico; Panel fotovoltaico|Panel solar; Seda; Té; Porcelana; Tierras raras; Juguete
+a: Li Bai=poeta de la dinastía Tang; Du Fu=poeta de la dinastía Tang; Ai Weiwei=artista contemporáneo; Mo Yan=novelista, Nobel de Literatura 2012; Lu Xun=escritor; Qi Baishi=pintor; Lang Lang=pianista; Wang Xizhi=calígrafo; Zhang Yimou=director de cine
+i: Cai Lun=perfeccionó el papel; Bi Sheng=imprenta de tipos móviles; Zhang Heng=primer sismoscopio; Tu Youyou=artemisinina contra la malaria, Nobel 2015; Yuan Longping=arroz híbrido; Shen Kuo=describió la brújula; Su Song=reloj astronómico mecánico; Qian Xuesen=programa espacial chino
+# HK
+h: China la cedió al Reino Unido tras la guerra del Opio y la recuperó en 1997 como región administrativa especial. Es uno de los grandes centros financieros del mundo y la ciudad con más rascacielos.
+t: 1842=Pasa a los británicos; 1997=Vuelve a China; 2019=Grandes protestas; 2020=Ley de seguridad nacional
+l: Pico Victoria@3; Buda de Tian Tan@1.1; Puerto Victoria@4; Templo Wong Tai Sin@0.8; Isla de Lantau@14
+p: Servicios financieros; Puerto|Comercio portuario; Joya; Cine
+a: Bruce Lee=actor y artista marcial; Wong Kar-wai=director de «Deseando amar»; Jackie Chan=actor; Leslie Cheung=cantante y actor
+i: Charles K. Kao=fibra óptica, Nobel 2009
+# MO
+h: Portugal la administró durante más de cuatro siglos. Volvió a China en 1999. Mezcla iglesias barrocas con templos chinos y sus casinos ingresan más que los de Las Vegas.
+t: 1557=Se instalan los portugueses; 1999=Vuelve a China
+l: Ruinas de San Pablo@0.8; Templo de A-Má@0.8; Largo do Senado|Plaza del Senado@0.8; The Venetian Macao@1.1; Torre de Macao@0.9
+p: Casino; Turismo; Textil
+a: Xian Xinghai=compositor nacido en Macao; Henrique de Senna Fernandes=novelista
+i:
+# TW
+h: Pueblos austronesios la habitaron miles de años antes que los colonos chinos. Japón la gobernó de 1895 a 1945 y en 1949 se instaló aquí el gobierno de la República de China. Es una democracia que China reclama como suya. Fabrica la mayoría de los chips más avanzados del mundo.
+t: 1624=Asentamiento holandés; 1895=Pasa a Japón; 1949=Llega el gobierno de Chiang Kai-shek; 1996=Primera elección presidencial directa
+l: Taipei 101@1.2; Garganta de Taroko|Garganta de Taroko@7; Lago del Sol y la Luna@7; Jiufen@1.6; Alishan|Alishan@8; Memorial de Chiang Kai-shek|Memorial de Chiang Kai-shek@0.9
+p: Semiconductor; Bicicleta; Té|Té oolong; Té de burbujas; Orquídea; Computadora
+a: Ang Lee=director de «Brokeback Mountain»; Teresa Teng=cantante; Hou Hsiao-hsien=director de cine; Jay Chou=cantautor; Chen Cheng-po=pintor
+i: Morris Chang=fundador de TSMC; Yuan T. Lee=dinámica de reacciones químicas, Nobel 1986; David Ho=terapia combinada contra el VIH
+# MN
+h: Gengis Kan unió a las tribus en 1206 y creó el mayor imperio terrestre continuo de la historia. Una cuarta parte de la gente sigue siendo nómada. Es el país menos densamente poblado del mundo.
+t: 1206=Gengis Kan funda el imperio; 1921=Revolución apoyada por la URSS; 1990=Revolución democrática pacífica
+l: Desierto de Gobi@30; Estatua ecuestre de Genghis Khan|Estatua ecuestre de Gengis Kan@0.9; Monasterio de Erdene Zuu@1; Lago Khövsgöl@35; Khongoryn Els|Dunas de Khongoryn Els@9; Bayanzag|Acantilados Llameantes@3
+p: Cobre; Carbón; Cachemira (tejido)|Cachemira; Oro; Fluorita; Cuero
+a: Zanabazar=escultor y líder budista; Dashdorjiin Natsagdorj=poeta; The Hu=banda de folk metal; Marzan Sharav=pintor
+i: Jügderdemidiin Gürragchaa=primer cosmonauta mongol
+# KP
+h: Tras la ocupación japonesa, la península se dividió en 1945. La guerra de Corea terminó en 1953 con un armisticio y sin tratado de paz. La familia Kim gobierna desde 1948 uno de los Estados más cerrados del mundo.
+t: 37 a. C.=Nace el reino de Goguryeo; 1948=Se funda el Estado; 1950=Comienza la guerra de Corea; 2006=Primera prueba nuclear
+l: Monte Paektu@11; Torre Juche@0.9; Hotel Ryugyong@1; Monte Kumgang@8; Kaesong@2.5; Arco de Triunfo (Pionyang)|Arco del Triunfo de Pionyang@0.9
+p: Carbón; Hierro; Textil; Marisco; Ginseng
+a: Choe Sung-hui=bailarina
+i:
+# KR
+h: El rey Sejong creó el alfabeto hangul en 1443 para que todos pudieran leer. Era un país pobre tras la guerra de Corea y en dos generaciones se volvió potencia tecnológica. Su música, su cine y sus series se ven en todo el mundo.
+t: 57 a. C.=Nace el reino de Silla; 1443=Sejong crea el hangul; 1910=Japón se anexiona Corea; 1950=Guerra de Corea; 1987=Democratización
+l: Gyeongbokgung@1.1; Torre N de Seúl@1.3; Jeju|Isla de Jeju@30; Bulguksa@0.9; Zona desmilitarizada de Corea@6; Bukchon Hanok|Aldea Bukchon Hanok@0.9; Seongsan Ilchulbong@1.8; Seoraksan@8; Dongdaemun Design Plaza@0.9
+p: Semiconductor; Automóvil; Barco; Teléfono móvil; Cosmético; Kimchi; Ginseng; K-pop
+a: BTS=grupo de K-pop; Bong Joon-ho=director de «Parásitos»; Han Kang=novelista, Nobel de Literatura 2024; Nam June Paik=padre del videoarte; Park Chan-wook=director de «Oldboy»; Blackpink=grupo de K-pop; Lee Ufan=pintor y escultor
+i: Sejong el Grande=creó el alfabeto hangul; Jang Yeong-sil=reloj de agua automático; Hŏ Chun|Heo Jun=tratado de medicina «Dongui Bogam»; Dawon Kahng=coinventor del transistor MOSFET; Yi Sun-sin=almirante de los barcos tortuga
+# JP
+h: Tiene la monarquía más antigua que sigue en pie. Los samuráis y los sogunes la gobernaron durante siglos y se cerró al mundo hasta 1853. Fue la única víctima de bombas atómicas en guerra, en 1945, y resurgió como potencia industrial y cultural.
+t: 794=Kioto se convierte en capital; 1603=Comienza el sogunato Tokugawa; 1868=Restauración Meiji; 1945=Bombas atómicas de Hiroshima y Nagasaki; 1964=Primer tren bala y Juegos de Tokio
+l: Monte Fuji@14; Fushimi Inari-taisha|Fushimi Inari@1.2; Kinkaku-ji@0.8; Torre de Tokio@1.1; Santuario Itsukushima@1.1; Castillo Himeji@1; Cruce de Shibuya@0.8; Bosque de bambú de Arashiyama|Bosque de bambú de Arashiyama@1.2; Parque Memorial de la Paz de Hiroshima|Memorial de la Paz de Hiroshima@1; Tōdai-ji@0.9; Shirakawa-go y Gokayama|Shirakawa-go@1.4
+p: Automóvil; Robot; Cámara fotográfica; Videojuego; Sushi; Té verde; Anime; Acero
+a: Katsushika Hokusai=autor de «La gran ola de Kanagawa»; Hayao Miyazaki=director de «El viaje de Chihiro»; Akira Kurosawa=director de cine; Haruki Murakami=novelista; Yayoi Kusama=artista de los lunares; Matsuo Bashō=maestro del haiku; Osamu Tezuka=padre del manga moderno; Murasaki Shikibu=autora de «La historia de Genji»; Ryuichi Sakamoto=compositor
+i: Shūji Nakamura=LED azul, Nobel 2014; Momofuku Andō=fideos instantáneos; Shinya Yamanaka=células madre reprogramadas, Nobel 2012; Kikunae Ikeda=descubrió el umami; Masahiro Hara=código QR; Daisuke Inoue=karaoke; Hideki Yukawa=teoría del mesón, Nobel 1949; Akira Yoshino=batería de ion de litio, Nobel 2019; Fusajirō Yamauchi=fundador de Nintendo
+# TH
+h: Es el único país del sudeste asiático que ninguna potencia europea colonizó. Sukhothai y Ayutthaya fueron sus grandes capitales antes de Bangkok. Es una monarquía constitucional desde 1932.
+t: 1238=Nace el reino de Sukhothai; 1351=Se funda Ayutthaya; 1782=Bangkok se convierte en capital; 1932=Termina la monarquía absoluta
+l: Gran Palacio de Bangkok@1; Wat Arun@0.8; Ayutthaya (ciudad)|Ayutthaya@1.8; Islas Phi Phi@5; Templo Blanco de Chiang Rai|Templo Blanco@0.8; Wat Pho@0.8; Bahía de Phang Nga@14; Wat Phra That Doi Suthep|Doi Suthep@1; Parque histórico de Sukhothai@1.6
+p: Arroz; Automóvil; Caucho; Durián; Disco duro; Seda; Orquídea; Atún
+a: Apichatpong Weerasethakul=director de cine; Sunthorn Phu=poeta; Lisa (rapera)|Lisa=integrante de Blackpink; Rirkrit Tiravanija=artista contemporáneo; Montien Boonma=artista
+i: Bhumibol Adulyadej=rey que patentó un aireador de agua; Krisana Kraisintu=medicamentos genéricos contra el sida
+# LA
+h: Fue el reino de Lan Xang, «el millón de elefantes». Es el país más bombardeado por habitante de la historia, por la guerra secreta de los años sesenta y setenta. Es el único del sudeste asiático sin mar.
+t: 1353=Se funda Lan Xang; 1893=Protectorado francés; 1953=Independencia; 1975=Gobierno comunista
+l: Luang Prabang@1.8; Cascadas de Kuang Si|Cascadas Kuang Si@1.2; Pha That Luang@0.8; Llanura de las Jarras@1.4; Vat Phou|Wat Phu@1.2; Vang Vieng@6; Si Phan Don|Las 4.000 Islas@11
+p: Electricidad; Café; Cobre; Oro; Caucho; Seda
+a: Mattie Do=directora de cine
+i:
+# KH
+h: El Imperio jemer levantó Angkor, la mayor ciudad preindustrial del mundo. Los Jemeres Rojos mataron a cerca de una cuarta parte de la población entre 1975 y 1979. Angkor Wat está en su bandera.
+t: 802=Nace el Imperio jemer; 1150=Se termina Angkor Wat; 1953=Independencia de Francia; 1975=Los Jemeres Rojos toman el poder; 1993=Vuelve la monarquía
+l: Angkor Wat@2; Bayón@0.9; Ta Prohm@0.9; Palacio Real de Phnom Penh|Palacio Real de Nom Pen@0.9; Koh Rong@9; Lago Sap|Lago Tonle Sap@40; Preah Vihear (templo)|Templo de Preah Vihear@1.4; Museo de los Crímenes Genocidas Tuol Sleng|Museo Tuol Sleng@0.8
+p: Textil; Arroz; Caucho; Bicicleta; Pimienta|Pimienta de Kampot; Mandioca
+a: Sinn Sisamouth=cantante; Rithy Panh=director de cine; Vann Nath=pintor sobreviviente; Vann Molyvann=arquitecto; Loung Ung=autora de «Primero mataron a mi padre»
+i:
+# VN
+h: Resistió mil años de dominio chino y después a Francia y a Estados Unidos. Se reunificó en 1976. Tiene la cueva más grande del mundo y es el segundo exportador de café.
+t: 938=Se libera de China; 1010=Se funda Hanói; 1945=Ho Chi Minh declara la independencia; 1954=Vence a Francia en Dien Bien Phu; 1975=Termina la guerra de Vietnam; 1986=Reformas del Doi Moi
+l: Bahía de Ha-Long@11; Hội An@1.6; Son Doong|Cueva Son Doong@5; Puente Dorado (Vietnam)|Puente Dorado@1.2; Ciudad imperial de Huế|Ciudad imperial de Hue@1.4; Sa Pa|Sapa y sus arrozales@9; Túneles de Củ Chi@1.4; Santuario de Mỹ Sơn@1; Templo de la Literatura de Hanói|Templo de la Literatura@0.8
+p: Teléfono móvil; Café; Arroz; Calzado; Textil; Camarón; Pimienta; Anacardo
+a: Nguyễn Du=poeta de «Kim Vân Kiều»; Trịnh Công Sơn=cantautor; Trần Anh Hùng=director de «El olor de la papaya verde»; Hồ Xuân Hương=poeta; Bùi Xuân Phái=pintor de Hanói
+i: Ngô Bảo Châu=matemático, Medalla Fields; Tôn Thất Tùng=cirugía de hígado; Alexandre Yersin=descubrió el bacilo de la peste y vivió en Nha Trang
+# MM
+h: Bagan llegó a tener más de diez mil templos. Fue colonia británica hasta 1948 y ha vivido bajo gobiernos militares la mayor parte de su historia reciente. Un golpe en 2021 derribó al gobierno electo.
+t: 1044=Anawrahta funda el Imperio de Bagan; 1885=Conquista británica; 1948=Independencia; 1991=Aung San Suu Kyi gana el Nobel de la Paz; 2021=Golpe de Estado
+l: Bagan@5; Pagoda de Shwedagon@0.9; Lago Inle@12; Roca Dorada|Roca Dorada@0.9; Puente U Bein@1.2; Mandalay@3; Mrauk U@3
+p: Gas natural; Jade; Teca; Rubí; Frijol; Arroz; Textil
+a: Thakin Kodaw Hmaing=poeta; Zawgyi=poeta; Pascal Khoo Thwe=escritor
+i:
+# MY
+h: Malaca fue el gran puerto de las especias. Portugal, Holanda y el Reino Unido la gobernaron antes de su independencia en 1957. Conviven malayos, chinos, indios y pueblos indígenas de Borneo. Su rey rota cada cinco años.
+t: 1400=Se funda el sultanato de Malaca; 1511=Conquista portuguesa; 1957=Independencia; 1963=Nace Malasia; 1998=Se terminan las torres Petronas
+l: Torres Petronas@1.2; Cuevas de Batu@1; George Town (Malasia)|George Town, Penang@2; Kinabalu|Monte Kinabalu@9; Langkawi@14; Parque nacional de Gunung Mulu@9; Malaca (ciudad)|Malaca@1.8; Isla Sipadan@3
+p: Semiconductor; Aceite de palma; Caucho; Gas natural; Guante|Guantes de goma; Estaño; Durián
+a: P. Ramlee=actor, músico y director; Michelle Yeoh=actriz, ganadora del Óscar; Usman Awang=poeta; Tan Twan Eng=novelista; Yuna=cantante
+i: Wu Lien-teh=mascarilla sanitaria contra la peste; Sheikh Muszaphar Shukor=primer astronauta malasio
+# SG
+h: Era un puesto británico fundado en 1819. Dejó Malasia en 1965, sin recursos ni agua suficiente, y en una generación se volvió uno de los países más ricos. Tiene cuatro lenguas oficiales.
+t: 1819=Raffles funda el puerto; 1942=Ocupación japonesa; 1965=Independencia; 2018=Sede de la cumbre entre Estados Unidos y Corea del Norte
+l: Marina Bay Sands@1.4; Gardens by the Bay@1.2; Merlion|Parque del Merlión@0.8; Aeropuerto de Singapur|Aeropuerto Changi y su cascada@2.5; Jardín botánico de Singapur@1.4; Sentosa@4; Templo de la reliquia del diente de Buda (Singapur)|Templo del Diente de Buda@0.8
+p: Semiconductor; Petróleo|Combustible refinado; Servicios financieros; Medicamento; Puerto|Comercio portuario; Orquídea
+a: Kevin Kwan=autor de «Crazy Rich Asians»; Stefanie Sun=cantante; Georgette Chen=pintora; Edwin Thumboo=poeta; JJ Lin=cantautor
+i: Sim Wong Hoo=creador de las tarjetas Sound Blaster; Henn Tan=empresario de la memoria ThumbDrive
+# ID
+h: Más de 17.000 islas y unas 700 lenguas forman el mayor archipiélago del mundo. Sus especias llevaron a los holandeses a quedarse tres siglos. Proclamó su independencia en 1945. Es el país con más musulmanes.
+t: 825=Se construye Borobudur; 1602=Llega la Compañía Holandesa de las Indias Orientales; 1883=Erupción del Krakatoa; 1945=Independencia; 2004=Un tsunami arrasa Aceh
+l: Borobudur@1; Bali|Bali@45; Parque nacional de Komodo|Isla de Komodo@14; Prambanan@0.9; Monte Bromo@7; Raja Ampat@35; Lago Toba@40; Tanah Lot@0.9; Kawah Ijen@4; Krakatoa@8
+p: Aceite de palma; Carbón; Níquel; Café; Caucho; Batik; Nuez moscada; Cacao
+a: Pramoedya Ananta Toer=novelista del «Cuarteto de Buru»; Raden Saleh=pintor romántico; Affandi=pintor expresionista; Anggun=cantante; Chairil Anwar=poeta; Eka Kurniawan=novelista
+i: Bacharuddin Jusuf Habibie=ingeniero aeronáutico y presidente; Khoirul Anwar=técnica de transmisión para redes 4G
+# TL
+h: Portugal la colonizó durante cuatro siglos e Indonesia la ocupó en 1975, con la muerte de una parte enorme de su población. En 2002 fue el primer país que nació en el siglo XXI. Desde 2025 es miembro de la ASEAN.
+t: 1515=Llegan los portugueses; 1975=Invasión indonesia; 1999=Vota por la independencia; 2002=Independencia
+l: Cristo Rei de Dili|Cristo Rey de Dili@1.2; Atauro@11; Monte Ramelau|Monte Ramelau@8; Isla de Jaco|Isla de Jaco@4; Dili@3
+p: Petróleo; Café; Gas natural; Sándalo
+a: Xanana Gusmão=poeta y líder de la independencia; José Ramos-Horta=presidente, Nobel de la Paz 1996; Luís Cardoso=novelista
+i:
+# PH
+h: Son 7.641 islas. España las gobernó 333 años y les dio nombre por Felipe II, y Estados Unidos otros 48. En 1986 una revuelta pacífica derribó a Ferdinand Marcos.
+t: 1521=Llega Magallanes y muere en Mactán; 1565=Comienza el dominio español; 1898=Declara la independencia y pasa a Estados Unidos; 1946=Independencia; 1986=Revolución del Poder Popular
+l: Terrazas de arroz de las cordilleras de Filipinas|Terrazas de arroz de Banaue@4; Colinas de Chocolate@3; El Nido (Palawan)|El Nido@7; Mayón|Volcán Mayón@10; Intramuros@1.6; Boracay@4; Parque nacional del río subterráneo de Puerto Princesa|Río subterráneo de Puerto Princesa@5; Taal (volcán)|Volcán Taal@14; Vigan@1.4
+p: Semiconductor; Banano; Coco|Aceite de coco; Níquel; Piña; Mango; Abacá
+a: José Rizal=novelista y héroe nacional; Fernando Amorsolo=pintor; Lea Salonga=cantante y actriz; Lino Brocka=director de cine; Juan Luna=pintor; Bruno Mars=cantante de madre filipina
+i: Fe del Mundo=pediatra e incubadora de bambú; Agapito Flores=técnico al que se atribuye la lámpara fluorescente, sin pruebas
+# BN
+h: Su sultanato llegó a dominar buena parte de Borneo y Filipinas. Fue protectorado británico hasta 1984. El petróleo permite a su gente no pagar impuesto sobre la renta. Su sultán reina desde 1967.
+t: 1368=Fecha tradicional del sultanato; 1888=Protectorado británico; 1929=Se descubre petróleo; 1984=Independencia
+l: Mezquita Omar Ali Saifuddin@0.8; Istana Nurul Iman@1.1; Kampong Ayer@1.6; Parque nacional Ulu Temburong@8; Mezquita Jame' Asr Hassanil Bolkiah|Mezquita Jame' Asr@0.8
+p: Petróleo; Gas natural; Petroquímica; Camarón
+a: Hassanal Bolkiah=sultán que reina desde 1967
+i:

@@ -1,0 +1,31 @@
+{
+  "name": "vuelta-al-mundo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Un globo terráqueo realista para explorar los países del mundo",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "texturas": "node tools/texturas.mjs",
+    "datos": "node tools/datos.mjs",
+    "publicar": "vite build && node tools/deploy.mjs",
+    "miniaturas": "node tools/miniaturas.mjs",
+    "calle": "node tools/calle.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/georama": "^5.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "flag-icons": "^7.10.0",
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6",
+    "topojson-client": "^3.1.0",
+    "topojson-server": "^3.0.1",
+    "topojson-simplify": "^3.0.3",
+    "vite": "^8.4.6",
+    "world-atlas": "^2.0.2"
+  }
+}

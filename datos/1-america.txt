@@ -1,0 +1,364 @@
+# CA
+h: Pueblos originarios e inuit poblaron el territorio miles de años antes de que franceses y británicos se lo disputaran por las pieles y la pesca. Se formó como confederación en 1867 y creció hacia el Pacífico con el ferrocarril. Hoy es el segundo país más extenso del mundo y tiene dos lenguas oficiales.
+t: 1608=Samuel de Champlain funda Quebec; 1763=Francia cede Nueva Francia a los británicos; 1867=Nace la Confederación Canadiense; 1885=Se termina el ferrocarril transcontinental; 1982=El país asume el control pleno de su Constitución
+l: Cataratas del Niágara@2; Parque nacional Banff@14; Lago Moraine@6; Torre CN@2; Viejo Quebec@2; Parque Stanley@4; Parque nacional Jasper@16; Hopewell Rocks@2
+p: Petróleo; Madera; Trigo; Jarabe de arce; Potasa; Automóvil; Canola; Langosta
+a: Leonard Cohen=poeta y cantautor de «Hallelujah»; Margaret Atwood=autora de «El cuento de la criada»; Alice Munro=cuentista, Nobel de Literatura 2013; Emily Carr=pintora de los bosques y tótems del Pacífico; Joni Mitchell=cantautora; Glenn Gould=pianista, célebre por su Bach; Céline Dion=cantante
+i: Frederick Grant Banting=codescubridor de la insulina; Alexander Graham Bell=patentó el teléfono y vivió en Nueva Escocia; Joseph-Armand Bombardier=inventor de la motonieve; James Naismith=inventor del baloncesto; Sandford Fleming=impulsor de los husos horarios; Geoffrey Hinton=pionero de las redes neuronales
+# US
+h: Trece colonias británicas se independizaron en 1776 y escribieron una de las constituciones más antiguas todavía en uso. La expansión al oeste, la esclavitud y la guerra civil marcaron su siglo XIX. En el XX se volvió la mayor economía del mundo y llevó a las primeras personas a la Luna.
+t: 1776=Declaración de Independencia; 1861=Comienza la guerra de Secesión; 1865=Se prohíbe la esclavitud; 1920=El voto femenino entra en la Constitución; 1964=Ley de Derechos Civiles; 1969=El Apolo 11 llega a la Luna
+l: Gran Cañón@14; Estatua de la Libertad@1.4; Parque nacional de Yellowstone@14; Puente Golden Gate@3.5; Parque nacional de Yosemite@9; Monte Rushmore@2; Times Square@1.5; Monument Valley@9; Antelope Canyon@4; Casa Blanca@1.4; Mauna Kea@16; Centro espacial John F. Kennedy@6
+p: Petróleo; Gas natural; Avión; Semiconductor; Maíz; Soja; Software; Cine
+a: Georgia O'Keeffe=pintora de flores y desiertos; Andy Warhol=figura del arte pop; Louis Armstrong=trompetista de jazz; Toni Morrison=novelista, Nobel de Literatura 1993; Mark Twain=autor de «Huckleberry Finn»; Michael Jackson=cantante y bailarín; Jean-Michel Basquiat=pintor neoexpresionista; Emily Dickinson=poeta; Frank Lloyd Wright=arquitecto de la Casa de la Cascada
+i: Thomas Alva Edison=fonógrafo y bombilla comercial; Hermanos Wright=primer vuelo controlado con motor; Benjamin Franklin=pararrayos; Grace Hopper=pionera de los compiladores; George Washington Carver=ciencia agrícola del cacahuate; Hedy Lamarr=salto de frecuencia, idea usada en radio moderna; Katherine Johnson=cálculo de trayectorias de la NASA; Jonas Salk=vacuna contra la polio
+# MX
+h: Aquí florecieron olmecas, mayas, zapotecos y mexicas, que levantaron Tenochtitlan sobre un lago. Tras tres siglos de virreinato se independizó en 1821, y la Revolución de 1910 rehízo el país. Es el país con más hispanohablantes del mundo y reconoce 68 lenguas indígenas.
+t: 1325=Los mexicas fundan Tenochtitlan; 1521=Cae Tenochtitlan ante Cortés y sus aliados; 1821=Independencia; 1910=Estalla la Revolución; 1968=Ciudad de México recibe los Juegos Olímpicos
+l: Chichén Itzá@2; Teotihuacán@4; Palacio de Bellas Artes@1.4; Palenque (zona arqueológica)@2; Tulum@2; Barrancas del Cobre@14; Guanajuato (Guanajuato)@3; Monte Albán@2; Popocatépetl@14; Islas Marietas@4
+p: Automóvil; Aguacate; Plata; Tequila; Petróleo; Cacao; Maíz; Chile
+a: Frida Kahlo=pintora de autorretratos; Diego Rivera=muralista; Octavio Paz=poeta, Nobel de Literatura 1990; Juan Rulfo=autor de «Pedro Páramo»; Sor Juana Inés de la Cruz=poeta del Siglo de Oro; Luis Barragán=arquitecto, premio Pritzker; Guillermo del Toro=director de cine; José Guadalupe Posada=grabador de «La Catrina»; Juan Gabriel=cantautor
+i: Guillermo González Camarena=sistema de televisión a color; Luis E. Miramontes=síntesis de la noretisterona, base de la píldora; Mario J. Molina=química del ozono, Nobel 1995; Victor Ochoa=inventor y aviador chihuahuense
+# GT
+h: Fue el corazón del mundo maya clásico, con ciudades como Tikal, y todavía hoy se hablan más de veinte lenguas mayas. Se independizó de España en 1821. Vivió una guerra interna entre 1960 y 1996 que terminó con los Acuerdos de Paz.
+t: 700=Tikal vive su apogeo; 1524=Llega Pedro de Alvarado; 1821=Independencia; 1773=Un terremoto destruye Antigua; 1996=Se firman los Acuerdos de Paz
+l: Tikal@2; Antigua Guatemala@3; Lago de Atitlán@14; Semuc Champey@2.5; Volcán de Fuego@9; Chichicastenango@2; Quiriguá@2; El Mirador@4
+p: Café; Banano; Azúcar; Cardamomo; Textil; Jade
+a: Miguel Ángel Asturias=novelista, Nobel de Literatura 1967; Carlos Mérida=pintor y muralista; Ricardo Arjona=cantautor; Augusto Monterroso=maestro del cuento breve; Efraín Recinos=arquitecto y escultor
+i: Luis von Ahn=creador de reCAPTCHA y cofundador de Duolingo; Ricardo Bressani=pionero en ciencia de alimentos; Aldo Castañeda=cirujano cardíaco infantil
+# BZ
+h: Territorio maya antes de la llegada europea, fue la colonia de Honduras Británica hasta su independencia en 1981. Es el único país de Centroamérica con el inglés como lengua oficial. Tiene la segunda barrera de coral más grande del mundo.
+t: 1200 a. C.=Primeras aldeas mayas en Cuello; 1862=Colonia británica; 1973=Adopta el nombre de Belice; 1981=Independencia
+l: Gran Agujero Azul@2; Caracol (yacimiento arqueológico)|Caracol@2; Xunantunich@2; Cayo Ambergris@9; Altun Ha@2; Lamanai@2
+p: Azúcar; Banano; Naranja; Langosta; Cacao
+a: Andy Palacio=músico garífuna; Zee Edgell=novelista de «Beka Lamb»
+i:
+# SV
+h: Los pipiles llamaron a esta tierra Cuzcatlán. Se independizó de España en 1821 y el café dominó su economía durante más de un siglo. Tras doce años de guerra civil, los acuerdos de Chapultepec trajeron la paz en 1992.
+t: 600=Una erupción entierra Joya de Cerén; 1525=Fundación de San Salvador; 1821=Independencia; 1992=Acuerdos de Paz de Chapultepec
+l: Joya de Cerén@2; Volcán de Santa Ana@7; Suchitoto@2.5; Lago de Coatepeque@9; Tazumal@1.6; Ruta de las Flores@8
+p: Café; Azúcar; Textil; Pupusa; Miel
+a: Roque Dalton=poeta; Claribel Alegría=poeta; Fernando Llort=pintor de La Palma; Salvador Salazar Arrué=cuentista conocido como Salarrué
+i:
+# HN
+h: Copán fue uno de los grandes centros de arte y astronomía mayas. Colón tocó su costa en 1502. Independiente desde 1821, su economía giró mucho tiempo en torno al banano y hoy es uno de los mayores productores de café de América.
+t: 426=Comienza la dinastía de Copán; 1502=Colón llega en su cuarto viaje; 1821=Independencia de España; 1838=Se separa de la Federación Centroamericana
+l: Copán@2; Roatán@14; Parque nacional Pico Bonito@12; Lago de Yojoa@12; Cayos Cochinos@8; Comayagua@2.5
+p: Café; Banano; Camarón; Aceite de palma; Textil; Tabaco
+a: José Antonio Velásquez=pintor primitivista; Ramón Amaya Amador=novelista de «Prisión verde»; Juan Ramón Molina=poeta modernista
+i: Salvador Moncada=farmacólogo, estudió la aspirina y el óxido nítrico
+# NI
+h: Es tierra de lagos y volcanes, poblada por nicaraos y chorotegas. Tras la independencia de 1821, su posición entre dos océanos atrajo proyectos de canal e intervenciones extranjeras. La revolución sandinista derrocó a la dictadura de los Somoza en 1979.
+t: 1524=Se fundan León y Granada; 1821=Independencia; 1867=Nace Rubén Darío; 1979=Triunfa la revolución sandinista
+l: Isla de Ometepe@22; Volcán Masaya@5; Granada (Nicaragua)@3; Catedral de León (Nicaragua)@1.4; Cerro Negro@4; Islas del Maíz@6
+p: Café; Oro; Carne; Tabaco; Azúcar; Cacahuete
+a: Rubén Darío=poeta, padre del modernismo; Ernesto Cardenal=poeta y sacerdote; Gioconda Belli=poeta y novelista; Armando Morales=pintor; Carlos Mejía Godoy=cantautor
+i:
+# CR
+h: Fue una provincia pobre y apartada del imperio español. En 1948 abolió su ejército y destinó ese dinero a educación y salud. Hoy protege cerca de una cuarta parte de su territorio y casi toda su electricidad es renovable.
+t: 1502=Colón llega a la costa caribeña; 1821=Independencia; 1948=Guerra civil y abolición del ejército; 1987=Óscar Arias recibe el Nobel de la Paz
+l: Volcán Arenal@7; Parque nacional Manuel Antonio@4; Bosque nuboso de Monteverde@5; Volcán Poás@5; Parque nacional Tortuguero@10; Isla del Coco@11; Teatro Nacional de Costa Rica@1.2
+p: Piña; Banano; Café; Equipo médico; Planta ornamental
+a: Chavela Vargas=cantante, nacida en Costa Rica; Francisco Amighetti=grabador; Carmen Lyra=escritora de «Los cuentos de mi tía Panchita»; Francisco Zúñiga=escultor
+i: Franklin Chang-Díaz=astronauta e inventor del motor VASIMR; Clodomiro Picado Twight=estudió venenos y antibióticos
+# PA
+h: Su istmo unió dos continentes hace unos tres millones de años y dos océanos en 1914. Fue paso del oro de América en la colonia, parte de Colombia y república desde 1903. Desde el 31 de diciembre de 1999 administra el canal.
+t: 1513=Balboa llega al Pacífico; 1519=Se funda la ciudad de Panamá; 1903=Separación de Colombia; 1914=Se abre el canal; 1999=El canal pasa a manos panameñas
+l: Canal de Panamá@10; Casco antiguo de Panamá|Casco Antiguo@2; Panamá Viejo@1.8; Archipiélago de San Blas|San Blas (Guna Yala)@14; Bocas del Toro (ciudad)|Bocas del Toro@9; Volcán Barú@11; Portobelo (Colón)|Portobelo@2.5; Isla Coiba@24; Biomuseo@1.4
+p: Banano; Cobre; Café; Camarón; Piña; Mola; Sombrero panameño|Sombrero pintao
+a: Rubén Blades=cantautor de «Pedro Navaja»; Danilo Pérez=pianista de jazz; Ricardo Miró=poeta de «Patria»; Rogelio Sinán=escritor de vanguardia; Erika Ender=compositora, coautora de «Despacito»; Roberto Lewis=pintor del Teatro Nacional; Brooke Alfaro=pintor y videoartista
+i: Carmen Miró Gandásegui|Carmen Miró=demógrafa, primera directora del CELADE
+# CU
+h: Fue la última gran colonia española en América y se independizó tras la guerra de 1898. La revolución de 1959 instaló un gobierno comunista y abrió décadas de enfrentamiento con Estados Unidos. Su música, del son a la rumba, dio la vuelta al mundo.
+t: 1492=Colón llega a la isla; 1868=Comienza la primera guerra de independencia; 1902=Nace la república; 1959=Triunfa la revolución; 1962=Crisis de los misiles
+l: La Habana Vieja@2; Valle de Viñales@6; Trinidad (Cuba)@2; Varadero@6; Castillo de los Tres Reyes del Morro@1.4; Cienfuegos@3; Castillo de San Pedro de la Roca@1.2
+p: Puro (cigarro)|Tabaco habano; Azúcar; Ron; Níquel; Café; Langosta
+a: José Martí=poeta y héroe nacional; Celia Cruz=reina de la salsa; Alejo Carpentier=novelista de lo real maravilloso; Wifredo Lam=pintor surrealista; Alicia Alonso=bailarina de ballet; Compay Segundo=músico de son; Nicolás Guillén=poeta
+i: Carlos Juan Finlay=descubrió que un mosquito transmite la fiebre amarilla
+# JM
+h: Los taínos la llamaron Xaymaca. Pasó de España a Inglaterra en 1655 y fue una isla de azúcar y esclavitud, con comunidades cimarronas que resistieron en las montañas. Independiente desde 1962, dio al mundo el reggae.
+t: 1494=Llega Colón; 1655=Inglaterra toma la isla; 1692=Un terremoto hunde Port Royal; 1834=Se abole la esclavitud; 1962=Independencia
+l: Cascadas del río Dunn@2; Montañas Azules (Jamaica)@13; Museo Bob Marley@1.2; Port Royal@2.5; Negril@6; Laguna Azul (Jamaica)@1.6
+p: Bauxita; Café; Ron; Azúcar; Pimienta de Jamaica
+a: Bob Marley=cantante de reggae; Jimmy Cliff=cantante y actor; Louise Bennett-Coverley=poeta en patois; Marlon James=novelista; Edna Manley=escultora
+i: Thomas Lecky=criador de la raza vacuna Jamaica Hope
+# HT
+h: Fue la colonia más rica de Francia gracias al trabajo esclavo. En 1804, tras la única revolución de esclavos que fundó un Estado, se convirtió en la primera república negra del mundo. Francia le cobró una deuda por su libertad que la lastró más de un siglo.
+t: 1791=Comienza la revolución; 1804=Independencia; 1825=Francia impone una indemnización; 2010=Un terremoto devasta Puerto Príncipe
+l: Citadelle Laferrière@1.8; Palacio de Sans Souci (Haití)@1.4; Jacmel@2.5; Labadee@3
+p: Textil; Mango; Cacao; Vetiver; Café
+a: Hector Hyppolite=pintor; Jacques Roumain=novelista de «Gobernadores del rocío»; Wyclef Jean=músico; Edwidge Danticat=novelista; Dany Laferrière=escritor de la Academia Francesa
+i:
+# DO
+h: Santo Domingo, de 1498, es la ciudad europea habitada más antigua de América. Tras varios cambios de dueño se independizó de Haití en 1844. Es la cuna del merengue y la bachata y el país más visitado del Caribe.
+t: 1498=Se funda Santo Domingo; 1844=Independencia de Haití; 1865=Restauración tras la vuelta de España; 1961=Cae la dictadura de Trujillo
+l: Zona Colonial de Santo Domingo|Ciudad Colonial@2; Punta Cana@8; Pico Duarte@13; Saona@14; Altos de Chavón@1.6; Bahía de Samaná@24; Los Haitises@12
+p: Oro; Tabaco; Cacao; Banano; Ron; Larimar
+a: Juan Luis Guerra=cantautor de merengue y bachata; Oscar de la Renta=diseñador de moda; Johnny Pacheco=músico, fundador de Fania; Julia Álvarez=novelista; Pedro Mir=poeta
+i:
+# PR
+h: Los taínos la llamaban Borikén. Fue española durante cuatro siglos y pasó a Estados Unidos en 1898; desde 1952 es un Estado Libre Asociado. Sus habitantes son ciudadanos estadounidenses desde 1917.
+t: 1508=Ponce de León funda Caparra; 1898=Pasa a Estados Unidos; 1917=Ciudadanía estadounidense; 1952=Estado Libre Asociado
+l: Castillo San Felipe del Morro@1.6; El Yunque@10; Viejo San Juan@2.5; Isla Culebra@9; Observatorio de Arecibo@1.6; Isla de Mona@13
+p: Medicamento; Equipo médico; Ron; Café; Plátano
+a: Ricky Martin=cantante; Bad Bunny=cantante de música urbana; Tito Puente=percusionista de ascendencia puertorriqueña; Julia de Burgos=poeta; Francisco Oller=pintor impresionista; Rita Moreno=actriz
+i: Ángel Ramos=pionero de la radio y la televisión; Olga D. González-Sanabria=baterías de larga duración para la NASA
+# BS
+h: En una de sus islas pisó Colón América por primera vez, en 1492. Fue guarida de piratas como Barbanegra y luego colonia británica. Es independiente desde 1973 y vive del turismo y la banca.
+t: 1492=Colón llega a Guanahani; 1718=Los británicos expulsan a los piratas; 1973=Independencia
+l: Exuma@16; Atlantis Paradise Island@2; Agujero azul de Dean@1.5; Nassau@4; Parque nacional Lucayan@4
+p: Langosta; Sal; Ron; Pescado
+a: Sidney Poitier=actor, primer negro en ganar el Óscar a mejor actor; Amos Ferguson=pintor; Joseph Spence=guitarrista
+i:
+# BB
+h: Fue colonia inglesa sin interrupción desde 1627 hasta su independencia en 1966. Su riqueza vino del azúcar trabajado por personas esclavizadas. En 2021 dejó de tener a la reina británica como jefa de Estado y pasó a ser república.
+t: 1627=Se asientan los ingleses; 1834=Se abole la esclavitud; 1966=Independencia; 2021=Se convierte en república
+l: Bridgetown@3; Harrison's Cave@2; Bathsheba (Barbados)|Bathsheba@3
+p: Ron; Azúcar; Cemento; Medicamento
+a: Rihanna=cantante y empresaria; George Lamming=novelista; Kamau Brathwaite=poeta; Grandmaster Flash=pionero del hip hop
+i:
+# TT
+h: Trinidad fue española y Tobago pasó por muchas manos antes de quedar bajo dominio británico. A la población africana se sumaron trabajadores de la India, y de esa mezcla nació su carnaval. El tambor metálico se inventó aquí.
+t: 1498=Llega Colón; 1797=Los británicos toman Trinidad; 1962=Independencia; 1976=Se convierte en república
+l: Lago de asfalto de La Brea|Lago de asfalto Pitch Lake@2; Maracas Beach@3; Puerto España@4; Pantano de Caroni@6
+p: Gas natural; Petróleo; Amoníaco; Asfalto; Cacao
+a: V. S. Naipaul=novelista, Nobel de Literatura 2001; Nicki Minaj=rapera; Lord Kitchener (calipso)|Lord Kitchener=calipsoniano; Peter Minshall=diseñador de carnaval
+i:
+# AG
+h: Los británicos la colonizaron en 1632 y la hicieron isla azucarera y base naval. El almirante Nelson sirvió en su astillero. Es independiente desde 1981.
+t: 1632=Colonia inglesa; 1834=Se abole la esclavitud; 1981=Independencia
+l: English Harbour@2; Barbuda@16; Saint John (Antigua y Barbuda)|Saint John's@3
+p: Pescado; Ron; Algodón
+a: Jamaica Kincaid=novelista
+i:
+# KN
+h: Es el Estado soberano más pequeño de América. San Cristóbal fue la primera colonia inglesa exitosa del Caribe. Se independizó en 1983.
+t: 1623=Colonia inglesa; 1783=Queda en manos británicas; 1983=Independencia
+l: Parque nacional de la Fortaleza de Brimstone Hill@1.6; Monte Liamuiga@8; Nieves@13
+p: Azúcar; Pescado; Equipo eléctrico
+a: Caryl Phillips=novelista
+i: Alexander Hamilton=nació en Nieves y diseñó el sistema financiero de Estados Unidos
+# DM
+h: Fue una de las últimas islas del Caribe en ser colonizada, y aún vive allí una comunidad kalinago. Sus montañas selváticas esconden un lago hirviente. Es independiente desde 1978.
+t: 1493=Colón la avista un domingo; 1763=Colonia británica; 1978=Independencia; 2017=El huracán María arrasa la isla
+l: Parque nacional de Morne Trois Pitons@8; Boiling Lake|Lago Hirviente@2; Cataratas Trafalgar@2; Roseau@2.5
+p: Banano; Jabón; Aceite de coco; Cítrico
+a: Jean Rhys=novelista de «Ancho mar de los Sargazos»
+i:
+# LC
+h: Francia y Gran Bretaña se la disputaron catorce veces. Es independiente desde 1979. Ha dado dos premios Nobel con menos de 200.000 habitantes.
+t: 1814=Queda en manos británicas; 1979=Independencia; 1992=Derek Walcott gana el Nobel
+l: Pitons|Los Pitons@5; Soufrière (Santa Lucía)@3; Castries@3; Isla Pigeon (Santa Lucía)|Isla Pigeon@2
+p: Banano; Cacao; Mango; Coco
+a: Derek Walcott=poeta y dramaturgo, Nobel de Literatura 1992
+i: William Arthur Lewis=economista del desarrollo, Nobel 1979
+# VC
+h: Los garífunas, mezcla de indígenas y africanos, nacieron en esta isla y fueron deportados por los británicos a Centroamérica en 1797. Se independizó en 1979. Su volcán Soufrière entró en erupción en 2021.
+t: 1797=Deportación de los garífunas; 1979=Independencia; 2021=Erupción de La Soufrière
+l: Soufrière (San Vicente y las Granadinas)|Volcán La Soufrière@6; Cayos de Tobago@4; Bequia@7; Mustique@5
+p: Banano; Harina; Arrurruz; Pescado
+a: Kevin Lyttle=cantante de soca
+i:
+# GD
+h: Se la conoce como la isla de las especias por su nuez moscada. Fue francesa, luego británica, e independiente desde 1974. Estados Unidos la invadió en 1983.
+t: 1649=Colonia francesa; 1783=Pasa a los británicos; 1974=Independencia; 1983=Invasión estadounidense
+l: Parque de esculturas subacuáticas de Molinere|Esculturas subacuáticas de Molinere@2; Playa Grand Anse|Grand Anse@3; Saint George (Granada)|Saint George's@2.5; Carriacou@9
+p: Nuez moscada; Cacao; Banano; Macis
+a: Mighty Sparrow=calipsoniano nacido en Granada
+i:
+# CO
+h: Muiscas, taironas y quimbayas trabajaron el oro que alimentó la leyenda de El Dorado. Fue el centro de la Gran Colombia de Bolívar. En 2016 firmó la paz con las FARC tras más de medio siglo de conflicto. Es uno de los países con más especies del planeta.
+t: 1538=Se funda Bogotá; 1810=Grito de independencia; 1819=Batalla de Boyacá; 1903=Panamá se separa; 2016=Acuerdo de paz con las FARC
+l: Cartagena de Indias@3; Ciudad Perdida@2.5; Caño Cristales@4; Valle de Cocora@4; Museo del Oro (Bogotá)|Museo del Oro@1.2; Catedral de Sal de Zipaquirá@1.6; Santuario de Las Lajas@1.2; Piedra del Peñol@2; Parque nacional natural Tayrona|Parque Tayrona@9
+p: Café; Esmeralda; Flor; Petróleo; Banano; Carbón; Sombrero vueltiao
+a: Gabriel García Márquez=autor de «Cien años de soledad», Nobel 1982; Fernando Botero=pintor y escultor de figuras voluminosas; Shakira=cantautora; Carlos Vives=cantante de vallenato; Doris Salcedo=escultora; Rafael Pombo=poeta de fábulas infantiles; Joe Arroyo=cantante de salsa
+i: Manuel Elkin Patarroyo=vacuna sintética experimental contra la malaria; Jorge Reynolds Pombo=pionero del marcapasos externo; Rodolfo Llinás=neurocientífico; Salomón Hakim=válvula para tratar la hidrocefalia
+# VE
+h: Cuna de Simón Bolívar, que dirigió la independencia de cinco países. El petróleo la hizo rica en el siglo XX: tiene las mayores reservas probadas del mundo. Desde la década de 2010 vive una crisis que ha hecho emigrar a millones de personas.
+t: 1567=Se funda Caracas; 1811=Declara su independencia; 1821=Batalla de Carabobo; 1914=Empieza la gran producción petrolera; 1999=Nueva Constitución
+l: Salto Ángel@6; Monte Roraima@12; Archipiélago de Los Roques@20; Relámpago del Catatumbo@20; Teleférico de Mérida@8; Ciudad Universitaria de Caracas@2; Médanos de Coro@6
+p: Petróleo; Hierro; Oro; Cacao; Ron; Aluminio
+a: Rómulo Gallegos=novelista de «Doña Bárbara»; Carlos Cruz-Diez=maestro del arte cinético; Jesús Rafael Soto=artista cinético; Simón Díaz=cantautor de «Caballo viejo»; Gustavo Dudamel=director de orquesta; Teresa Carreño=pianista; Armando Reverón=pintor de la luz
+i: Humberto Fernández-Morán=bisturí de diamante; Jacinto Convit=vacuna contra la lepra; Baruj Benacerraf=inmunólogo, Nobel 1980
+# GY
+h: Su nombre significa «tierra de muchas aguas». Fue holandesa y luego británica, y es el único país de Sudamérica con el inglés como lengua oficial. El petróleo hallado en 2015 la convirtió en una de las economías que más rápido crecen.
+t: 1616=Asentamiento holandés; 1831=Se forma la Guayana Británica; 1966=Independencia; 2015=Se descubre petróleo en el mar
+l: Cataratas Kaieteur@3; Catedral de San Jorge (Georgetown)|Catedral de San Jorge@1.2; Iwokrama@16; Montañas Kanuku@16
+p: Petróleo; Oro; Arroz; Azúcar; Bauxita; Ron
+a: Wilson Harris=novelista; Eddy Grant=cantante de «Electric Avenue»; Aubrey Williams=pintor
+i:
+# SR
+h: Los holandeses la recibieron en 1667 a cambio de Nueva Ámsterdam, la actual Nueva York. Es el país más pequeño de Sudamérica y uno de los más boscosos del mundo. Conviven descendientes de africanos, indios, javaneses y cimarrones.
+t: 1667=Pasa a los Países Bajos; 1863=Se abole la esclavitud; 1975=Independencia
+l: Centro histórico de Paramaribo|Paramaribo@2; Reserva natural de Surinam Central@20; Fuerte Zeelandia (Paramaribo)|Fuerte Zeelandia@1.2; Brownsberg@6
+p: Oro; Petróleo; Arroz; Madera; Banano
+a: Cynthia McLeod=novelista histórica; Anton de Kom=escritor y activista
+i: Jan Ernst Matzeliger=máquina de montar zapatos
+# EC
+h: Quito fue la segunda capital inca y luego una joya del barroco colonial. Se independizó en 1822 y dejó la Gran Colombia en 1830. Las Galápagos inspiraron a Darwin la teoría de la evolución. Su línea ecuatorial le da nombre.
+t: 1534=Se funda Quito española; 1822=Batalla de Pichincha; 1830=Deja la Gran Colombia; 1835=Darwin visita las Galápagos; 1978=Quito es de los primeros Patrimonios de la Humanidad
+l: Islas Galápagos@50; Centro histórico de Quito@2.5; Cotopaxi@13; Chimborazo@14; Cuenca (Ecuador)@3; Ciudad Mitad del Mundo|Mitad del Mundo@1.5; Quilotoa@6; Ingapirca@1.6
+p: Banano; Petróleo; Camarón; Cacao; Flor; Sombrero de paja toquilla
+a: Oswaldo Guayasamín=pintor expresionista; Julio Jaramillo=cantante de pasillos; Jorge Icaza=novelista de «Huasipungo»; Eduardo Kingman=pintor indigenista; Camilo Egas=pintor
+i: Pedro Vicente Maldonado=geógrafo y cartógrafo; Eugenio Espejo=médico y pionero de la higiene
+# PE
+h: Caral fue contemporánea de las pirámides de Egipto, y desde Cusco los incas levantaron el mayor imperio de América. El virreinato lo convirtió en centro del poder español. San Martín proclamó su independencia en 1821. Su cocina es de las más celebradas del mundo.
+t: 2600 a. C.=Caral levanta sus pirámides; 1438=Pachacútec inicia el imperio inca; 1532=Pizarro captura a Atahualpa; 1821=Se proclama la independencia; 1911=Hiram Bingham difunde Machu Picchu
+l: Machu Picchu@2.5; Líneas de Nazca@4; Cuzco|Cusco@3; Lago Titicaca@40; Vinicunca|Montaña de los Siete Colores@5; Cañón del Colca@11; Chan Chan@3; Huascarán@14; Kuélap@2; Huacachina@2
+p: Cobre; Oro; Arándano; Uva; Café; Quinua; Alpaca; Anchoveta
+a: Mario Vargas Llosa=novelista, Nobel de Literatura 2010; César Vallejo=poeta de «Trilce»; Chabuca Granda=compositora de «La flor de la canela»; Yma Sumac=soprano; Martín Chambi=fotógrafo; Fernando de Szyszlo=pintor abstracto; Mario Testino=fotógrafo de moda
+i: Pedro Paulet=pionero de los motores de cohete; Daniel Alcides Carrión=estudió la verruga peruana en su propio cuerpo; Federico Villarreal=matemático e ingeniero
+# BO
+h: La plata del cerro de Potosí financió al imperio español. Bolívar le dio nombre en 1825. Perdió su salida al mar ante Chile en la guerra del Pacífico. Reconoce 36 idiomas indígenas además del castellano.
+t: 500=Tiahuanaco domina el altiplano; 1545=Se descubre la plata de Potosí; 1825=Independencia; 1884=Pierde la costa; 2009=Se define como Estado plurinacional
+l: Salar de Uyuni@30; Tiahuanaco@1.8; Cerro Rico@5; Camino a los Yungas@6; Laguna Colorada@12; Isla del Sol@9; Teleférico de La Paz|Mi Teleférico de La Paz@4; Fuerte de Samaipata@2
+p: Gas natural; Oro; Zinc; Plata; Quinua; Soja; Litio; Nuez de Brasil|Castaña
+a: Marina Núñez del Prado=escultora; Cecilio Guzmán de Rojas=pintor indigenista; Adela Zamudio=poeta; Franz Tamayo=poeta; Alcides Arguedas=novelista
+i:
+# PY
+h: Es uno de los pocos países de América donde la mayoría habla una lengua indígena, el guaraní, junto al español. Las misiones jesuitas dejaron ruinas monumentales. La guerra de la Triple Alianza mató a gran parte de su población.
+t: 1537=Se funda Asunción; 1811=Independencia; 1864=Comienza la guerra de la Triple Alianza; 1935=Termina la guerra del Chaco; 1984=Itaipú empieza a producir energía
+l: Misiones jesuíticas de la Santísima Trinidad de Paraná y Jesús de Tavarangue|Misiones jesuíticas de Trinidad@1.6; Represa de Itaipú@5; Palacio de los López@1.3; Saltos del Monday@2; Catedral metropolitana de Asunción@1.2
+p: Soja; Energía hidroeléctrica; Carne; Yerba mate; Ñandutí; Estevia
+a: Augusto Roa Bastos=novelista de «Yo el Supremo»; Agustín Barrios=guitarrista y compositor; Josefina Plá=poeta y ceramista; José Asunción Flores=creador de la guarania
+i: Moisés Santiago Bertoni=botánico que describió la estevia
+# CL
+h: Los mapuches resistieron tres siglos a incas y españoles. Independiente desde 1818, ganó el desierto de Atacama en la guerra del Pacífico. Sufrió la dictadura de Pinochet entre 1973 y 1990. En su norte están algunos de los mejores telescopios del mundo.
+t: 1541=Se funda Santiago; 1818=Independencia; 1883=Gana la guerra del Pacífico; 1960=El mayor terremoto registrado sacude Valdivia; 1990=Vuelve la democracia
+l: Parque nacional Torres del Paine@14; Isla de Pascua@16; Valle de la Luna (Chile)|Valle de la Luna@7; Valparaíso@3.5; Observatorio Paranal@3; Glaciar Grey@9; Iglesias de Chiloé@16; Volcán Villarrica@8
+p: Cobre; Litio; Vino; Salmón; Cereza; Celulosa
+a: Pablo Neruda=poeta, Nobel de Literatura 1971; Gabriela Mistral=poeta, Nobel de Literatura 1945; Violeta Parra=cantautora de «Gracias a la vida»; Roberto Matta=pintor surrealista; Isabel Allende=novelista de «La casa de los espíritus»; Víctor Jara=cantautor; Roberto Bolaño=novelista
+i: Juan Ignacio Molina=naturalista; Humberto Maturana=biólogo, concepto de autopoiesis; María Teresa Ruiz=astrónoma que descubrió una enana café
+# AR
+h: Buenos Aires nació dos veces, en 1536 y 1580, y creció con la inmigración italiana y española. Se independizó en 1816. Sufrió una dictadura entre 1976 y 1983 cuyos crímenes juzgó después. Aquí nacieron el tango y Lionel Messi.
+t: 1580=Segunda fundación de Buenos Aires; 1816=Independencia; 1880=Empieza la gran inmigración europea; 1983=Regresa la democracia; 2022=Gana su tercera Copa del Mundo
+l: Glaciar Perito Moreno@8; Cataratas del Iguazú@4; Obelisco de Buenos Aires@1.4; Fitz Roy|Monte Fitz Roy@9; Quebrada de Humahuaca@11; Aconcagua@14; Cueva de las Manos@2; Caminito@1.1; Península Valdés@45
+p: Soja; Carne; Trigo; Vino; Maíz; Litio; Yerba mate; Dulce de leche
+a: Jorge Luis Borges=autor de «Ficciones»; Julio Cortázar=autor de «Rayuela»; Mercedes Sosa=cantante folclórica; Astor Piazzolla=renovador del tango; Quino=creador de Mafalda; Carlos Gardel=voz del tango; Benito Quinquela Martín=pintor de La Boca; Gustavo Cerati=músico de rock; Alfonsina Storni=poeta
+i: László Bíró=inventor del bolígrafo, nacionalizado argentino; René Favaloro=técnica del baipás coronario; Luis Federico Leloir=bioquímico, Nobel 1970; Raúl Pateras Pescara=pionero del helicóptero; Juan Vucetich=identificación por huellas dactilares; César Milstein=anticuerpos monoclonales, Nobel 1984
+# UY
+h: Se disputaron su territorio España, Portugal, Argentina y Brasil hasta su independencia en 1828. A comienzos del siglo XX fue pionero en derechos sociales. Ganó el primer Mundial de fútbol, en 1930, y casi toda su electricidad es renovable.
+t: 1680=Portugal funda Colonia del Sacramento; 1828=Nace como país independiente; 1930=Gana el primer Mundial de fútbol; 1985=Vuelve la democracia
+l: Colonia del Sacramento@2; Punta del Este@6; Palacio Salvo@1.2; Cabo Polonio@3; Casapueblo@1.4; Ciudad Vieja (Montevideo)|Ciudad Vieja de Montevideo@2; Paisaje industrial de Fray Bentos@2
+p: Carne; Celulosa; Soja; Lana; Arroz; Leche; Vino
+a: Mario Benedetti=poeta y novelista de «La tregua»; Eduardo Galeano=autor de «Las venas abiertas de América Latina»; Joaquín Torres García=pintor constructivista; Horacio Quiroga=cuentista; Juana de Ibarbourou=poeta; Jorge Drexler=cantautor; Juan Carlos Onetti=novelista
+i: Eladio Dieste=ingeniero de la cerámica armada
+# BR
+h: Portugal lo colonizó desde 1500 y basó su economía en el azúcar, el oro y el café con millones de africanos esclavizados. Fue imperio tras independizarse en 1822 y república desde 1889. Contiene cerca del 60 % de la Amazonía y ha ganado cinco Mundiales.
+t: 1500=Llega Pedro Álvares Cabral; 1822=Independencia; 1888=Se abole la esclavitud; 1960=Se inaugura Brasilia; 1985=Termina la dictadura militar
+l: Cristo Redentor@2.2; Pan de Azúcar@3; Cataratas del Iguazú@4; Parque nacional de los Lençóis Maranhenses|Lençóis Maranhenses@14; Teatro Amazonas@1.2; Catedral de Brasilia@1.4; Fernando de Noronha@9; Pelourinho@1.4; Ouro Preto@2.5; Pantanal@35
+p: Soja; Café; Hierro; Petróleo; Carne; Azúcar; Avión; Naranja
+a: Tarsila do Amaral=pintora modernista; Oscar Niemeyer=arquitecto de Brasilia; Clarice Lispector=novelista; Machado de Assis=novelista de «Dom Casmurro»; Antônio Carlos Jobim=compositor de bossa nova; Jorge Amado=novelista de Bahía; Cândido Portinari=pintor; Sebastião Salgado=fotógrafo; Caetano Veloso=cantautor
+i: Alberto Santos Dumont=pionero de la aviación; Carlos Chagas=descubrió la enfermedad de Chagas; Oswaldo Cruz=salud pública y vacunación; Bartolomeu de Gusmão=globo de aire caliente en 1709; Roberto Landell de Moura=pionero de la transmisión de voz por radio; César Lattes=codescubridor del pion
+# GL
+h: Es la isla más grande del mundo y cuatro quintas partes están bajo hielo. Los vikingos de Erik el Rojo se instalaron hacia el año 985; los inuit thule llegaron después y se quedaron. Es territorio autónomo del Reino de Dinamarca con autogobierno desde 2009.
+t: 985=Erik el Rojo funda asentamientos; 1721=Dinamarca inicia la colonización; 1979=Obtiene autonomía; 2009=Amplía su autogobierno
+l: Fiordo helado de Ilulissat@14; Nuuk@4; Parque nacional del Noreste de Groenlandia@60; Iglesia de Hvalsey|Hvalsey@1.6; Scoresby Sund@45
+p: Gamba; Fletán; Bacalao; Cangrejo de las nieves
+a: Pia Arke=artista visual; Aka Høegh=artista visual
+i: Knud Rasmussen=explorador y etnógrafo nacido en Ilulissat
+# BM
+h: Un naufragio inglés en 1609 dio origen a su poblamiento y quizá inspiró «La tempestad» de Shakespeare. Es el territorio británico de ultramar más poblado.
+t: 1609=Naufraga el Sea Venture; 1684=Pasa a la Corona inglesa; 1968=Constitución propia
+l: St. George (Bermudas)|Saint George@2; Horseshoe Bay (Bermudas)|Horseshoe Bay@2; Cuevas de Cristal (Bermudas)|Crystal Caves@1.5
+p: Reaseguro; Turismo; Ron
+a:
+i:
+# KY
+h: Dependencia de Jamaica hasta 1962, siguió siendo territorio británico y se volvió uno de los mayores centros financieros del mundo. Sus paredes submarinas son famosas entre los buceadores.
+t: 1670=España la cede a Inglaterra; 1962=Se separa de Jamaica
+l: Seven Mile Beach (Islas Caimán)|Seven Mile Beach@4; Stingray City@3; Gran Caimán@16
+p: Servicios financieros; Turismo; Tortuga
+a:
+i:
+# TC
+h: La recolección de sal sostuvo a las islas durante siglos. Son territorio británico de ultramar y viven del turismo de playa.
+t: 1678=Llegan salineros de Bermudas; 1973=Colonia separada
+l: Grace Bay@4; Gran Turca@8; Providenciales@14
+p: Langosta; Caracol pala; Turismo
+a:
+i:
+# AW
+h: Isla desértica de origen arahuaco, holandesa desde 1636. Vivió del oro, luego del petróleo y hoy del turismo. Es un país autónomo del Reino de los Países Bajos desde 1986 y habla papiamento.
+t: 1636=Pasa a los holandeses; 1824=Se halla oro; 1986=Autonomía propia
+l: Eagle Beach@3; Parque nacional Arikok@6; Oranjestad (Aruba)|Oranjestad@2.5
+p: Aloe; Turismo; Petróleo
+a: Bobby Farrell=bailarín de Boney M.
+i:
+# CW
+h: Puerto natural codiciado, los holandeses la tomaron en 1634 y la usaron como centro de comercio y de tráfico de esclavizados. Willemstad conserva fachadas de colores. Es país autónomo del Reino de los Países Bajos desde 2010.
+t: 1634=Conquista holandesa; 1795=Rebelión de esclavos liderada por Tula; 2010=País autónomo
+l: Willemstad@2; Puente de la Reina Emma@1.3; Parque nacional Christoffel@7
+p: Petróleo; Licor|Licor de Curazao; Turismo
+a: Tip Marugg=escritor
+i:
+# SX
+h: Holandeses y franceses se reparten la isla desde 1648. La mitad sur es un país autónomo del Reino de los Países Bajos, conocido por los aviones que rozan la playa Maho.
+t: 1648=Se divide la isla; 2010=País autónomo
+l: Maho Beach@2; Philipsburg@2.5
+p: Turismo; Ron; Sal
+a:
+i:
+# MF
+h: Es la mitad francesa de una isla compartida con los Países Bajos desde 1648. Fue parte de Guadalupe hasta 2007.
+t: 1648=Tratado de Concordia; 2007=Colectividad francesa propia
+l: Marigot (San Martín)|Marigot@2.5; Pic Paradis@5
+p: Turismo; Ron
+a:
+i:
+# BL
+h: Fue sueca durante casi un siglo, de ahí el nombre de su capital, Gustavia. Hoy es una colectividad francesa y destino de lujo.
+t: 1784=Pasa a Suecia; 1878=Vuelve a Francia; 2007=Colectividad propia
+l: Gustavia@2; Aeropuerto de San Bartolomé|Aeropuerto Gustaf III@1.6
+p: Turismo
+a:
+i:
+# AI
+h: Isla plana y coralina, británica desde 1650. En 1967 se rebeló para no quedar unida a San Cristóbal y Nieves.
+t: 1650=Colonia inglesa; 1967=Revolución de Anguila; 1980=Territorio separado
+l: Shoal Bay@3; The Valley (Anguila)|The Valley@3
+p: Langosta; Turismo; Sal
+a:
+i:
+# MS
+h: En 1995 despertó su volcán y enterró la capital, Plymouth. Dos tercios de los habitantes se marcharon. Es territorio británico de ultramar.
+t: 1632=Llegan colonos irlandeses; 1995=Despierta Soufrière Hills; 1997=Se abandona Plymouth
+l: Soufrière Hills@6; Plymouth (Montserrat)|Plymouth, la ciudad enterrada@2.5
+p: Arena; Turismo
+a: Arrow (cantante)|Arrow=cantante de «Hot Hot Hot»
+i:
+# VG
+h: Refugio de piratas y luego colonia azucarera, hoy es un paraíso de veleros y un gran centro financiero. Es territorio británico de ultramar.
+t: 1672=Los ingleses toman Tórtola; 1967=Autogobierno
+l: The Baths@1.6; Virgen Gorda@8; Isla Tórtola|Tórtola@12
+p: Servicios financieros; Ron; Turismo
+a:
+i:
+# VI
+h: Dinamarca las vendió a Estados Unidos en 1917 por 25 millones de dólares en oro. Más de la mitad de la isla de San Juan es parque nacional.
+t: 1672=Colonia danesa; 1848=Se abole la esclavitud; 1917=Compra estadounidense
+l: Parque nacional Islas Vírgenes@8; Buck Island Reef National Monument|Isla Buck@3; Charlotte Amalie@2.5
+p: Ron; Turismo
+a: Camille Pissarro=pintor impresionista nacido en Santo Tomás
+i:
+# PM
+h: Es lo último que le queda a Francia en Norteamérica. Vivió del bacalao y, durante la ley seca, del contrabando de licor.
+t: 1816=Queda en manos francesas; 1985=Colectividad territorial
+l: Isla San Pedro|San Pedro@4; Miquelon-Langlade@16
+p: Bacalao; Langosta
+a:
+i:
+# FK
+h: El archipiélago está bajo administración británica desde 1833 y Argentina reclama su soberanía. La guerra de 1982 entre ambos países dejó más de 900 muertos. Hay muchos más pingüinos que personas.
+t: 1764=Primer asentamiento francés; 1833=Ocupación británica; 1982=Guerra de las Malvinas
+l: Puerto Argentino/Stanley@3; Isla de Goicoechea|Isla New@8; Isla Soledad|Isla Soledad@40
+p: Calamar; Lana; Pescado
+a:
+i:
+# GS
+h: Aquí llegó Shackleton en 1916 tras cruzar el océano en un bote para rescatar a sus hombres. No tiene población permanente y alberga enormes colonias de pingüino rey. La administra el Reino Unido y la reclama Argentina.
+t: 1775=James Cook desembarca; 1904=Se funda la estación ballenera de Grytviken; 1916=Travesía de Shackleton
+l: Grytviken@2; Llanura de Salisbury|Llanura de Salisbury@4
+p: Kril; Austromerluza
+a:
+i:

@@ -1,0 +1,350 @@
+# ES
+h: Íberos, romanos, visigodos y ocho siglos de al-Ándalus formaron un país de muchas culturas. Desde 1492 levantó un imperio mundial. Tras la guerra civil y la dictadura de Franco, volvió a la democracia en 1978. Es uno de los países más visitados del mundo.
+t: 711=Comienza la conquista musulmana; 1492=Cae Granada y Colón llega a América; 1605=Se publica el Quijote; 1936=Estalla la guerra civil; 1978=Constitución democrática; 2026=Gana su segunda Copa del Mundo
+l: Templo Expiatorio de la Sagrada Familia|Sagrada Familia@1.3; Alhambra@1.6; Mezquita-catedral de Córdoba@1.3; Teide@13; Acueducto de Segovia@1.3; Museo Guggenheim Bilbao@1.3; Parque Güell@1.3; Catedral de Santiago de Compostela@1.2; Plaza de España (Sevilla)|Plaza de España de Sevilla@1.2; Museo del Prado@1.2
+p: Aceite de oliva; Automóvil; Vino; Jamón ibérico; Naranja; Azafrán; Cerámica
+a: Pablo Picasso=cofundador del cubismo; Diego Velázquez=pintor de «Las meninas»; Salvador Dalí=pintor surrealista; Francisco de Goya=pintor y grabador; Antoni Gaudí=arquitecto de la Sagrada Familia; Miguel de Cervantes=autor del Quijote; Federico García Lorca=poeta y dramaturgo; Paco de Lucía=guitarrista flamenco; Pedro Almodóvar=director de cine
+i: Santiago Ramón y Cajal=padre de la neurociencia, Nobel 1906; Isaac Peral=submarino eléctrico; Juan de la Cierva=autogiro; Narcís Monturiol=submarino Ictíneo; Severo Ochoa=síntesis de ARN, Nobel 1959; Manuel Jalón Corominas=popularizó la fregona; Ángela Ruiz Robles=enciclopedia mecánica, precursora del libro electrónico
+# PT
+h: Desde la costa atlántica más occidental de Europa, sus navegantes abrieron la ruta marítima a la India. Tuvo colonias en cuatro continentes hasta 1975. La Revolución de los Claveles acabó en 1974 con casi medio siglo de dictadura.
+t: 1143=Nace el reino; 1498=Vasco da Gama llega a la India; 1755=Un terremoto destruye Lisboa; 1974=Revolución de los Claveles
+l: Torre de Belém@1.2; Palacio da Pena@1.4; Puente Don Luis I@1.6; Monasterio de los Jerónimos de Belém|Monasterio de los Jerónimos@1.2; Playa de la Marina|Praia da Marinha@2; Pico (Azores)|Isla del Pico@18; Universidad de Coímbra@1.3; Valle del Duero|Valle del Duero@8
+p: Corcho; Vino de Oporto; Aceite de oliva; Calzado; Azulejo; Sardina
+a: Fernando Pessoa=poeta de muchos heterónimos; Amália Rodrigues=voz del fado; José Saramago=novelista, Nobel de Literatura 1998; Luís de Camões=poeta de «Los lusiadas»; Paula Rego=pintora; Álvaro Siza=arquitecto, premio Pritzker
+i: Egas Moniz=angiografía cerebral, Nobel 1949; Pedro Nunes=matemático y cosmógrafo del nonio
+# FR
+h: De la Galia romana y el imperio de Carlomagno surgió uno de los reinos más poderosos de Europa. La Revolución de 1789 difundió la idea de los derechos del hombre. Es el país que más turistas recibe en el mundo.
+t: 800=Carlomagno es coronado emperador; 1789=Revolución francesa; 1804=Napoleón se corona emperador; 1889=Se inaugura la Torre Eiffel; 1944=Desembarco de Normandía
+l: Torre Eiffel@1.6; Museo del Louvre@1.4; Monte Saint-Michel@2; Palacio de Versalles@2.2; Catedral de Notre Dame de París|Catedral de Notre Dame@1.1; Mont Blanc@12; Puente del Gard|Pont du Gard@1.4; Castillo de Chambord@1.6; Gran Duna de Pilat|Duna de Pilat@4; Arco de Triunfo de París|Arco de Triunfo@1.3
+p: Vino; Queso; Avión; Perfume; Champán; Alta costura; Trigo
+a: Claude Monet=pintor impresionista; Victor Hugo=autor de «Los miserables»; Auguste Rodin=escultor de «El pensador»; Édith Piaf=cantante; Henri Matisse=pintor fauvista; Claude Debussy=compositor; Coco Chanel=diseñadora de moda; Camille Claudel=escultora; Paul Cézanne=pintor
+i: Louis Pasteur=pasteurización y vacuna antirrábica; Marie Curie=radiactividad, dos premios Nobel; Hermanos Lumière=cinematógrafo; Louis Braille=sistema de lectura táctil; Hermanos Montgolfier=globo aerostático; Joseph Nicéphore Niépce=primera fotografía; René Laënnec=estetoscopio; Blaise Pascal=calculadora mecánica
+# MC
+h: La familia Grimaldi gobierna este peñón desde 1297. Es el segundo Estado más pequeño del mundo y el más densamente poblado. Su casino, de 1863, lo sacó de la pobreza.
+t: 1297=Los Grimaldi toman la fortaleza; 1861=Francia reconoce su independencia; 1929=Primer Gran Premio de Mónaco
+l: Casino de Montecarlo@1.1; Palacio del Príncipe de Mónaco@1.1; Museo Oceanográfico de Mónaco@1.1; Circuito de Mónaco@1.6
+p: Servicios financieros; Turismo; Cosmético
+a: Léo Ferré=cantautor
+i:
+# AD
+h: Desde 1278 comparte dos jefes de Estado, hoy el obispo de Urgel y el presidente de Francia. Es un país de montaña que vive del esquí y el comercio, y su lengua oficial es el catalán.
+t: 1278=Pareaje que crea el coprincipado; 1993=Primera Constitución
+l: Vall del Madriu-Perafita-Claror|Valle del Madriu@7; Iglesia de San Esteban (Andorra la Vieja)|Iglesia de Sant Esteve@1.1; Iglesia de Santa Coloma (Andorra)|Santa Coloma@1.1; Grandvalira@9; Casa de la Vall@1
+p: Turismo; Tabaco; Esquí
+a: Juli Minoves=escritor y diplomático
+i:
+# IT
+h: Roma gobernó el Mediterráneo durante siglos y dejó lengua, derecho y caminos. En sus ciudades nació el Renacimiento. Se unificó en 1861 y es república desde 1946. Es el país con más sitios Patrimonio de la Humanidad.
+t: 753 a. C.=Fundación legendaria de Roma; 79=El Vesubio entierra Pompeya; 1503=Leonardo empieza «La Gioconda»; 1861=Unificación; 1946=Nace la república
+l: Coliseo@1.3; Torre de Pisa|Torre inclinada de Pisa@1.1; Pompeya@2.2; Plaza de San Marcos@1.4; Catedral de Santa María del Fiore@1.3; Costa Amalfitana@9; Cinque Terre@7; Catedral de Milán@1.2; Etna@15; Fontana de Trevi@1; Tre Cime di Lavaredo@6
+p: Pasta; Vino; Automóvil; Moda; Aceite de oliva; Queso parmesano; Mármol; Pizza
+a: Leonardo da Vinci=pintor, inventor y anatomista; Miguel Ángel=escultor del «David» y pintor de la Sixtina; Dante Alighieri=autor de la «Divina comedia»; Giuseppe Verdi=compositor de ópera; Caravaggio=pintor barroco; Sandro Botticelli=pintor de «El nacimiento de Venus»; Artemisia Gentileschi=pintora barroca; Federico Fellini=director de cine; Antonio Vivaldi=compositor de «Las cuatro estaciones»
+i: Galileo Galilei=astronomía con telescopio; Guglielmo Marconi=telegrafía sin hilos; Alessandro Volta=pila eléctrica; Enrico Fermi=primer reactor nuclear; Antonio Meucci=pionero del teléfono; Rita Levi-Montalcini=factor de crecimiento nervioso, Nobel 1986; Evangelista Torricelli=barómetro; Bartolomeo Cristofori=piano
+# VA
+h: Es el Estado más pequeño del mundo, con menos de medio kilómetro cuadrado. Nació en 1929 con los Pactos de Letrán, aunque los papas viven allí desde mucho antes. Todo su territorio es Patrimonio de la Humanidad.
+t: 1506=Empieza la basílica actual; 1512=Miguel Ángel termina la bóveda de la Sixtina; 1929=Nace como Estado
+l: Basílica de San Pedro@1.1; Capilla Sixtina@0.9; Plaza de San Pedro@1.1; Museos Vaticanos@1
+p: Sello postal; Moneda; Museo
+a: Rafael Sanzio=pintó las estancias vaticanas; Gian Lorenzo Bernini=diseñó la plaza de San Pedro
+i: Georges Lemaître=sacerdote belga que propuso el Big Bang y presidió la Academia Pontificia
+# SM
+h: Según la tradición, un cantero llamado Marino la fundó en el año 301. Sobrevivió rodeada de Italia como una de las repúblicas más antiguas del mundo.
+t: 301=Fundación según la tradición; 1600=Estatutos que siguen vigentes; 1862=Tratado con Italia
+l: Guaita|Torre Guaita@1.2; Ciudad de San Marino@2; Palacio Público de San Marino|Palacio Público@1
+p: Cerámica; Sello postal; Vino; Turismo
+a: Little Tony=cantante de rock and roll
+i:
+# MT
+h: Sus templos megalíticos son más antiguos que las pirámides de Egipto. La gobernaron fenicios, romanos, árabes y los Caballeros de San Juan. Es independiente del Reino Unido desde 1964 y habla una lengua semítica escrita en letras latinas.
+t: 3600 a. C.=Se levantan los templos de Ggantija; 1565=Resiste el Gran Sitio otomano; 1964=Independencia; 2004=Entra en la Unión Europea
+l: La Valeta@2; Hagar Qim|Ħaġar Qim@1.1; Mdina@1.4; Laguna Azul (Malta)|Laguna Azul de Comino@1.8; Ġgantija@1.1; Concatedral de San Juan@1
+p: Semiconductor; Medicamento; Atún; Miel; Encaje
+a: Joseph Calleja=tenor; Antonio Sciortino=escultor; Mattia Preti=pintor barroco que trabajó en Malta
+i: Edward de Bono=pensamiento lateral
+# GB
+h: Stonehenge ya existía cuando llegaron los romanos. Aquí empezó la Revolución industrial y desde aquí se gobernó el mayor imperio de la historia. Lo forman Inglaterra, Escocia, Gales e Irlanda del Norte. Dejó la Unión Europea en 2020.
+t: 1066=Conquista normanda; 1215=Carta Magna; 1707=Unión de Inglaterra y Escocia; 1760=Despega la Revolución industrial; 1940=Batalla de Inglaterra; 2020=Sale de la Unión Europea
+l: Big Ben@1.2; Stonehenge@1.1; Puente de la Torre@1.3; Castillo de Edimburgo@1.4; Calzada de los Gigantes|Calzada del Gigante@1.8; Lago Ness@9; Museo Británico@1.1; Baños romanos de Bath|Termas romanas de Bath@1; Isla de Skye@20; Abadía de Westminster@1; Snowdon@8
+p: Medicamento; Automóvil; Whisky; Té; Música; Turbina de gas|Motor de avión; Servicios financieros
+a: William Shakespeare=autor de «Hamlet» y «Romeo y Julieta»; The Beatles=banda de Liverpool; Joseph Mallord William Turner=pintor de la luz; Jane Austen=autora de «Orgullo y prejuicio»; Charles Dickens=novelista; David Bowie=músico; Virginia Woolf=novelista; Banksy=artista urbano; Zaha Hadid=arquitecta nacida en Irak
+i: Isaac Newton=gravitación y leyes del movimiento; Charles Darwin=evolución por selección natural; Alan Turing=fundamentos de la computación; Tim Berners-Lee=World Wide Web; James Watt=máquina de vapor eficiente; Ada Lovelace=primer algoritmo para una máquina; Alexander Fleming=penicilina; Michael Faraday=motor y generador eléctricos; Rosalind Franklin=imagen de la estructura del ADN
+# IE
+h: Los monjes irlandeses copiaron libros mientras Europa perdía bibliotecas. La hambruna de 1845 mató a cerca de un millón de personas e hizo emigrar a otras tantas. Se independizó del Reino Unido en 1922.
+t: 432=Fecha tradicional de la llegada de san Patricio; 1845=Gran Hambruna; 1916=Alzamiento de Pascua; 1922=Nace el Estado Libre Irlandés
+l: Acantilados de Moher@3; Newgrange@1.1; Trinity College (Dublín)|Trinity College de Dublín@1.2; Skellig Michael@2; Anillo de Kerry@18; Glendalough@3; Roca de Cashel@1.1
+p: Medicamento; Mantequilla; Carne; Whisky irlandés; Cerveza; Software
+a: Oscar Wilde=autor de «El retrato de Dorian Gray»; James Joyce=autor de «Ulises»; Samuel Beckett=autor de «Esperando a Godot»; William Butler Yeats=poeta; U2=banda de rock; Francis Bacon (pintor)|Francis Bacon=pintor nacido en Dublín
+i: George Boole=álgebra booleana, profesor en Cork; Robert Boyle=ley de Boyle; John Philip Holland=submarino moderno; Ernest Walton=desintegró el átomo, Nobel 1951
+# IS
+h: Colonos nórdicos la poblaron hacia 874 y en 930 fundaron el Althing, uno de los parlamentos más antiguos. Está sobre la grieta que separa las placas de Norteamérica y Eurasia. Casi toda su energía viene del agua y del calor de la tierra.
+t: 874=Llegan los colonos nórdicos; 930=Se funda el Althing; 1944=Se convierte en república; 2010=La erupción del Eyjafjallajökull paraliza los vuelos en Europa
+l: Parque nacional de Þingvellir|Thingvellir@6; Jökulsárlón@6; Gullfoss@2; Hallgrímskirkja@1.1; Skógafoss@1.6; Geysir@1.5; Laguna Azul (Islandia)|Laguna Azul@1.6; Kirkjufell@3; Reynisfjara@2.5
+p: Aluminio; Bacalao; Energía geotérmica; Lana; Skyr
+a: Björk=cantante; Halldór Laxness=novelista, Nobel de Literatura 1955; Olafur Eliasson=artista de luz y agua; Sigur Rós=banda; Jóhannes Sveinsson Kjarval=pintor de campos de lava; Snorri Sturluson=autor de la «Edda prosaica»
+i: Niels Ryberg Finsen=fototerapia, Nobel 1903, nacido en Islas Feroe
+# NO
+h: De sus fiordos salieron los vikingos que llegaron a América cinco siglos antes que Colón. Estuvo unida a Dinamarca y luego a Suecia hasta 1905. El petróleo hallado en 1969 alimenta uno de los mayores fondos soberanos del mundo.
+t: 872=Harald I unifica el reino; 1814=Constitución; 1905=Independencia de Suecia; 1911=Amundsen llega al Polo Sur; 1969=Se halla petróleo en el mar del Norte
+l: Geirangerfjord@10; Preikestolen@4; Islas Lofoten@28; Bryggen@1.1; Trolltunga@5; Cabo Norte@5; Ópera de Oslo@1.1; Iglesia de madera de Urnes@1.2; Svalbard@60
+p: Petróleo; Gas natural; Salmón; Aluminio; Bacalao; Barco
+a: Edvard Munch=pintor de «El grito»; Henrik Ibsen=dramaturgo de «Casa de muñecas»; Edvard Grieg=compositor de «Peer Gynt»; Gustav Vigeland=escultor; Jostein Gaarder=autor de «El mundo de Sofía»; A-ha=banda de pop
+i: Kristian Birkeland=explicó las auroras; Ole Johan Dahl=programación orientada a objetos; Johan Vaaler=diseño temprano de clip de papel; Roald Amundsen=explorador polar; Thor Heyerdahl=expedición Kon-Tiki
+# SE
+h: Fue potencia del Báltico en el siglo XVII y no participa en una guerra desde 1814. Desde 1901 entrega los premios Nobel que dejó en testamento el inventor de la dinamita. Entró en la OTAN en 2024.
+t: 1523=Gustavo Vasa funda el Estado moderno; 1628=Se hunde el navío Vasa; 1901=Primeros premios Nobel; 1995=Entra en la Unión Europea; 2024=Entra en la OTAN
+l: Gamla stan@1.4; Museo Vasa@1; Icehotel|Hotel de Hielo de Jukkasjärvi@1.5; Visby@1.8; Palacio de Drottningholm@1.4; Parque nacional de Abisko@8; Puente de Oresund@6
+p: Automóvil; Papel; Hierro; Mueble; Acero; Videojuego; Medicamento
+a: ABBA=grupo de pop; Astrid Lindgren=creadora de Pippi Calzaslargas; Ingmar Bergman=director de cine; August Strindberg=dramaturgo; Hilma af Klint=pionera de la pintura abstracta; Carl Larsson=pintor; Avicii=productor de música electrónica
+i: Alfred Nobel=dinamita y premios Nobel; Carlos Linneo=nombres científicos de las especies; Anders Celsius=escala de temperatura; Nils Bohlin=cinturón de seguridad de tres puntos; Svante Arrhenius=calculó el efecto invernadero; Rune Elmqvist=marcapasos implantable
+# FI
+h: Perteneció a Suecia durante seis siglos y a Rusia durante uno. Se independizó en 1917 y resistió a la Unión Soviética en la guerra de Invierno. Tiene más de 180.000 lagos y encabeza a menudo los informes de felicidad.
+t: 1809=Gran ducado ruso; 1906=Primer país europeo con voto femenino; 1917=Independencia; 1939=Guerra de Invierno; 2023=Entra en la OTAN
+l: Suomenlinna@2; Catedral de Helsinki@1.1; Rovaniemi@4; Olavinlinna@1.2; Temppeliaukio@0.9; Parque nacional de Urho Kekkonen@14; Saimaa@30
+p: Papel; Madera; Teléfono móvil; Barco|Crucero; Acero; Videojuego; Sauna
+a: Jean Sibelius=compositor de «Finlandia»; Alvar Aalto=arquitecto y diseñador; Tove Jansson=creadora de los Mumin; Akseli Gallen-Kallela=pintor del Kalevala; Aki Kaurismäki=director de cine; Helene Schjerfbeck=pintora
+i: Linus Torvalds=núcleo Linux; Artturi Ilmari Virtanen=conservación de forrajes, Nobel 1945; Matti Makkonen=impulsor del SMS; Erik Bryggman=arquitecto funcionalista
+# DK
+h: Hogar de vikingos y de la monarquía más antigua de Europa. Su bandera se usa desde la Edad Media. Es pionero en energía eólica y Copenhague se mueve en bicicleta.
+t: 965=Harald Diente Azul adopta el cristianismo; 1397=Unión de Kalmar; 1849=Primera Constitución; 1932=Nace LEGO; 1973=Entra en la Comunidad Europea
+l: Nyhavn@1.1; Jardines de Tívoli@1.1; La sirenita (escultura)|La Sirenita@1; Castillo de Kronborg@1.2; Legoland Billund@1.6; Catedral de Roskilde@1.1; Møns Klint@3; Castillo de Frederiksborg@1.2
+p: Turbina eólica|Aerogenerador; Medicamento; Cerdo; Mantequilla; Lego; Mueble
+a: Hans Christian Andersen=autor de «El patito feo»; Karen Blixen=autora de «Memorias de África»; Vilhelm Hammershøi=pintor de interiores; Bertel Thorvaldsen=escultor neoclásico; Lars von Trier=director de cine; Jørn Utzon=arquitecto de la Ópera de Sídney
+i: Niels Bohr=modelo del átomo; Hans Christian Ørsted=descubrió el electromagnetismo; Tycho Brahe=astrónomo; Ole Rømer=midió la velocidad de la luz; Ole Kirk Christiansen=fundador de LEGO; Inge Lehmann=descubrió el núcleo interno de la Tierra
+# FO
+h: Dieciocho islas volcánicas pobladas por nórdicos desde el siglo IX. Son un país autónomo del Reino de Dinamarca con lengua, bandera y parlamento propios. Hay más ovejas que personas.
+t: 825=Se asientan los nórdicos; 1035=Pasan a Noruega; 1948=Autonomía
+l: Múlafossur@2; Sørvágsvatn@4; Tórshavn@2; Kirkjubøur@1.6; Kallur|Faro de Kallur@3
+p: Salmón; Bacalao; Lana; Pescado
+a: William Heinesen=novelista; Eivør Pálsdóttir=cantante; Sámal Joensen-Mikines=pintor
+i: Niels Ryberg Finsen=fototerapia, Nobel 1903
+# NL
+h: Le ganó al mar buena parte de su territorio con diques y molinos. En el siglo XVII fue potencia comercial y centro del arte. Es uno de los mayores exportadores agrícolas del mundo pese a su tamaño.
+t: 1581=Se declara independiente de España; 1602=Nace la Compañía de las Indias Orientales; 1642=Rembrandt pinta «La ronda de noche»; 1953=Inundación que impulsa el Plan Delta; 2001=Primer país con matrimonio igualitario
+l: Molinos de Kinderdijk|Kinderdijk@2; Casa de Ana Frank@0.9; Rijksmuseum@1; Keukenhof@1.6; Plan Delta|Obras del Delta@5; Giethoorn@2; Canales de Ámsterdam|Canales de Ámsterdam@2
+p: Tulipán; Queso; Semiconductor|Máquinas de chips; Flor; Cerveza; Tomate; Bicicleta
+a: Vincent van Gogh=pintor de «La noche estrellada»; Rembrandt=pintor de «La ronda de noche»; Johannes Vermeer=pintor de «La joven de la perla»; Piet Mondrian=pintor abstracto; M. C. Escher=grabador de mundos imposibles; Ana Frank=autora del «Diario»; El Bosco=pintor de «El jardín de las delicias»
+i: Anton van Leeuwenhoek=primero en ver microbios; Christiaan Huygens=reloj de péndulo; Hans Lippershey=telescopio; Willem Johan Kolff=riñón artificial; Lou Ottens=casete compacto; Cornelis Drebbel=primer submarino
+# BE
+h: Flandes fue centro del comercio y la pintura medievales. Se independizó de los Países Bajos en 1830 y fue campo de batalla en las dos guerras mundiales. Bruselas alberga las instituciones de la Unión Europea.
+t: 1434=Van Eyck pinta «El matrimonio Arnolfini»; 1815=Batalla de Waterloo; 1830=Independencia; 1914=Invasión alemana; 1958=Exposición Universal y Atomium
+l: Grand Place@0.9; Atomium@1; Brujas (Bélgica)|Brujas@2; Gante@2; Colina del León|Colina del León, Waterloo@1.4; Catedral de Nuestra Señora (Amberes)|Catedral de Amberes@1; Manneken Pis@0.8
+p: Chocolate; Cerveza; Diamante; Medicamento; Gofre; Acero
+a: René Magritte=pintor surrealista; Peter Paul Rubens=pintor barroco; Jan van Eyck=maestro del óleo; Hergé=creador de Tintín; Jacques Brel=cantautor; Victor Horta=arquitecto modernista; Pieter Brueghel el Viejo=pintor de escenas campesinas
+i: Adolphe Sax=saxofón; Leo Baekeland=baquelita, primer plástico sintético; Gerardus Mercator=proyección cartográfica; Andrés Vesalio=anatomía moderna; Georges Lemaître=teoría del Big Bang
+# LU
+h: Es el único gran ducado que queda en el mundo. Fundador de la Unión Europea, tiene tres lenguas oficiales y uno de los ingresos por habitante más altos. Desde 2020 su transporte público es gratuito.
+t: 963=Nace en torno a un castillo; 1867=Neutralidad e independencia garantizadas; 1957=Cofunda la Comunidad Europea; 2020=Transporte público gratuito
+l: Casamatas de Bock|Casamatas del Bock@1; Castillo de Vianden@1.2; Palacio Gran Ducal de Luxemburgo@0.9; Müllerthal|Suiza Luxemburguesa@6
+p: Acero; Servicios financieros; Vino; Satélite artificial
+a: Edward Steichen=fotógrafo nacido en Bivange; Joseph Kutter=pintor
+i: Gabriel Lippmann=fotografía en color, Nobel 1908; Henri Owen Tudor=batería de plomo práctica
+# DE
+h: Durante siglos fue un mosaico de ciudades y principados. Gutenberg y Lutero cambiaron Europa desde aquí. Unificada en 1871, provocó bajo el nazismo la Segunda Guerra Mundial y el Holocausto. El muro de Berlín cayó en 1989 y el país se reunificó un año después.
+t: 1450=Gutenberg imprime con tipos móviles; 1517=Lutero inicia la Reforma; 1871=Unificación; 1945=Fin del nazismo; 1989=Cae el muro de Berlín
+l: Puerta de Brandeburgo@1.1; Castillo de Neuschwanstein@1.8; Catedral de Colonia@1.1; Muro de Berlín@1.2; Selva Negra@16; Rothenburg ob der Tauber@1.6; Filarmónica del Elba|Filarmónica del Elba, Hamburgo@1.1; Isla de los Museos@1.1; Zugspitze@7
+p: Automóvil; Máquina herramienta; Cerveza; Medicamento; Óptica; Salchicha; Química
+a: Ludwig van Beethoven=compositor de la Novena; Johann Sebastian Bach=compositor barroco; Johann Wolfgang von Goethe=autor de «Fausto»; Alberto Durero=pintor y grabador; Caspar David Friedrich=pintor romántico; Bertolt Brecht=dramaturgo; Käthe Kollwitz=grabadora y escultora; Hans Zimmer=compositor de cine
+i: Johannes Gutenberg=imprenta de tipos móviles; Albert Einstein=teoría de la relatividad; Karl Benz=primer automóvil; Konrad Zuse=primera computadora programable; Rudolf Diesel=motor diésel; Wilhelm Conrad Röntgen=rayos X; Emmy Noether=álgebra y simetrías de la física; Robert Koch=bacilo de la tuberculosis
+# CH
+h: Los cantones se aliaron en 1291 y fueron sumando valles de cuatro lenguas. No participa en guerras desde 1815. En Ginebra nació la Cruz Roja y en el CERN, la web.
+t: 1291=Pacto Federal; 1815=Se reconoce su neutralidad; 1863=Nace la Cruz Roja; 1971=Voto femenino federal
+l: Matterhorn|Cervino (Matterhorn)@8; Jungfraujoch@7; Castillo de Chillon@1.1; Puente de la Capilla@0.9; Lago de Ginebra@30; Cataratas del Rin@1.6; CERN@3; Lauterbrunnen@4
+p: Reloj; Chocolate; Queso; Medicamento; Servicios financieros; Navaja suiza
+a: Alberto Giacometti=escultor; Paul Klee=pintor nacido cerca de Berna; Le Corbusier=arquitecto; Jean-Jacques Rousseau=filósofo y escritor nacido en Ginebra; Jean Tinguely=escultor de máquinas; H. R. Giger=diseñador de la criatura de «Alien»
+i: Leonhard Euler=matemático; George de Mestral=velcro; Auguste Piccard=globo estratosférico; Daniel Bernoulli=dinámica de fluidos; Albert Hofmann=químico que sintetizó el LSD; Henri Dunant=fundador de la Cruz Roja
+# LI
+h: Es uno de los dos países del mundo rodeados por países sin mar. Lo gobierna una familia de príncipes desde 1719. Tiene casi tantos empleos como habitantes.
+t: 1719=Se crea el principado; 1868=Disuelve su ejército; 1984=Voto femenino
+l: Castillo de Vaduz@1.1; Castillo de Gutenberg@1; Malbun@3
+p: Dentadura|Productos dentales; Herramienta; Servicios financieros; Sello postal
+a: Josef Rheinberger=compositor
+i:
+# AT
+h: Desde Viena gobernaron los Habsburgo un imperio que duró seis siglos. La capital fue centro de la música clásica y del psicoanálisis. Es república desde 1918 y neutral desde 1955.
+t: 1278=Los Habsburgo toman el poder; 1683=Viena resiste el asedio otomano; 1791=Mozart estrena «La flauta mágica»; 1918=Cae el imperio; 1955=Declara su neutralidad
+l: Palacio de Schönbrunn@1.6; Hallstatt@2.5; Catedral de San Esteban de Viena@0.9; Fortaleza de Hohensalzburg@1.2; Grossglockner@9; Abadía de Melk@1.2; Ópera Estatal de Viena@0.9; Palacio Belvedere@1.1
+p: Acero; Cristal|Cristal tallado; Esquí; Vino; Bebida energética; Madera; Sachertorte
+a: Wolfgang Amadeus Mozart=compositor; Gustav Klimt=pintor de «El beso»; Franz Schubert=compositor de lieder; Egon Schiele=pintor expresionista; Stefan Zweig=novelista; Johann Strauss (hijo)|Johann Strauss=compositor de valses; Friedensreich Hundertwasser=pintor y arquitecto
+i: Sigmund Freud=psicoanálisis; Erwin Schrödinger=ecuación de la mecánica cuántica; Gregor Mendel=leyes de la herencia; Christian Doppler=efecto Doppler; Viktor Kaplan=turbina hidráulica; Lise Meitner=explicó la fisión nuclear; Karl Landsteiner=grupos sanguíneos
+# PL
+h: Unida a Lituania fue uno de los Estados más extensos de Europa. Desapareció del mapa entre 1795 y 1918, repartida por sus vecinos. La invasión de 1939 inició la Segunda Guerra Mundial. El sindicato Solidaridad ayudó a acabar con el comunismo.
+t: 966=Se convierte al cristianismo; 1543=Copérnico publica su modelo; 1795=Último reparto del país; 1918=Recupera la independencia; 1939=Invasión alemana; 1989=Elecciones que acaban con el comunismo
+l: Wawel|Castillo de Wawel@1.2; Auschwitz@2.5; Mina de sal de Wieliczka@1.2; Castillo de Malbork@1.3; Ciudad vieja de Varsovia@1.1; Plaza del Mercado (Cracovia)|Plaza del Mercado de Cracovia@1; Bosque de Białowieża@14; Montes Tatras@13
+p: Automóvil; Mueble; Ámbar; Vodka; Cobre; Manzana; Pierogi
+a: Frédéric Chopin=compositor y pianista; Wisława Szymborska=poeta, Nobel de Literatura 1996; Stanisław Lem=autor de «Solaris»; Jan Matejko=pintor de historia; Tamara de Lempicka=pintora art déco; Krzysztof Kieślowski=director de cine; Olga Tokarczuk=novelista, Nobel de Literatura 2018
+i: Marie Curie=descubrió el polonio y el radio, nacida en Varsovia; Nicolás Copérnico=modelo heliocéntrico; Marian Rejewski=descifró la máquina Enigma; Ignacy Łukasiewicz=lámpara de queroseno; Jan Czochralski=método para fabricar cristales de silicio; Casimir Funk=concepto de vitamina
+# CZ
+h: Praga fue capital del Sacro Imperio y de la alquimia. Checoslovaquia nació en 1918, cayó bajo el nazismo y luego bajo el comunismo. La Revolución de Terciopelo trajo la democracia en 1989, y en 1993 se separó de Eslovaquia sin violencia.
+t: 1348=Se funda la Universidad de Praga; 1618=La defenestración de Praga inicia la guerra de los Treinta Años; 1968=Primavera de Praga; 1989=Revolución de Terciopelo; 1993=Nace la República Checa
+l: Puente de Carlos@1.1; Castillo de Praga@1.4; Reloj astronómico de Praga@0.9; Český Krumlov@1.6; Osario de Sedlec@0.9; Karlovy Vary@2; Suiza Bohemia|Suiza Bohemia@7
+p: Automóvil; Cerveza; Vidrio|Cristal de Bohemia; Máquina herramienta; Juguete
+a: Franz Kafka=autor de «La metamorfosis», nacido en Praga; Alphonse Mucha=cartelista modernista; Antonín Dvořák=compositor; Milan Kundera=autor de «La insoportable levedad del ser»; Bedřich Smetana=compositor de «El Moldava»; Miloš Forman=director de cine
+i: Otto Wichterle=lentes de contacto blandas; Gregor Mendel=genética, trabajó en Brno; Josef Ressel=hélice para barcos; Jan Evangelista Purkyně=células y visión; Jaroslav Heyrovský=polarografía, Nobel 1959; Antonín Holý=antivirales contra el VIH
+# SK
+h: Formó parte del reino de Hungría durante casi mil años. Después integró Checoslovaquia y es independiente desde 1993. Tiene una de las mayores densidades de castillos del mundo y fabrica más autos por habitante que ningún otro país.
+t: 863=Cirilo y Metodio llegan a la Gran Moravia; 1918=Se une a Checoslovaquia; 1993=Independencia; 2009=Adopta el euro
+l: Castillo de Bratislava@1.2; Castillo de Spiš@1.4; Altos Tatras@12; Bojnice|Castillo de Bojnice@1.1; Vlkolínec@1.3; Parque nacional del Paraíso Eslovaco|Paraíso Eslovaco@7
+p: Automóvil; Acero; Televisor; Queso; Vino
+a: Andy Warhol=artista pop de familia rutena de Eslovaquia; Ľudovít Fulla=pintor; Milan Rastislav Štefánik=astrónomo y político
+i: Štefan Banič=paracaídas; Jozef Murgaš=pionero de la telegrafía sin hilos; Aurel Stodola=turbinas de vapor; Juan Andrés Segner|Ján Andrej Segner=rueda hidráulica de reacción
+# HU
+h: Las tribus magiares llegaron hacia el 895 desde las estepas y conservaron una lengua sin parientes cercanos en la región. Fue parte de Austria-Hungría y perdió dos tercios de su territorio en 1920. En 1956 se alzó contra la ocupación soviética.
+t: 895=Llegan los magiares; 1000=Esteban I es coronado; 1867=Nace Austria-Hungría; 1956=Revolución contra el dominio soviético; 1989=Abre su frontera con Austria
+l: Parlamento de Budapest|Parlamento de Hungría@1.1; Baños Széchenyi|Balneario Széchenyi@1; Bastión de los Pescadores@1; Puente de las Cadenas@1.2; Lago Balaton@35; Parque nacional de Hortobágy@12; Eger@1.6
+p: Automóvil; Medicamento; Pimentón; Vino|Vino de Tokaj; Batería eléctrica; Porcelana
+a: Franz Liszt=compositor y pianista; Béla Bartók=compositor; Robert Capa=fotógrafo de guerra; Victor Vasarely=padre del op art; Imre Kertész=novelista, Nobel de Literatura 2002; László Krasznahorkai=novelista, Nobel de Literatura 2025
+i: Ernő Rubik=cubo de Rubik; John von Neumann=arquitectura de las computadoras; Katalin Karikó=base de las vacunas de ARN mensajero, Nobel 2023; Ignaz Semmelweis=lavado de manos en hospitales; Albert Szent-Györgyi=vitamina C, Nobel 1937; Dénes Gábor=holografía, Nobel 1971
+# SI
+h: Fue parte del mundo germánico durante mil años. Dejó Yugoslavia en 1991 tras una guerra de diez días. Más de la mitad del país es bosque y guarda miles de cuevas.
+t: 1364=Los Habsburgo consolidan su dominio; 1918=Se une al futuro reino de Yugoslavia; 1991=Independencia; 2004=Entra en la Unión Europea
+l: Lago Bled@2.5; Cueva de Postojna@1.4; Castillo de Predjama@1.1; Puente Triple@0.9; Triglav@8; Grutas de Škocjan|Cuevas de Škocjan@2; Piran@1.4
+p: Automóvil; Medicamento; Vino; Miel; Electrodoméstico; Sal
+a: Jože Plečnik=arquitecto de Liubliana; France Prešeren=poeta nacional; Slavoj Žižek=filósofo; Ivana Kobilca=pintora
+i: Herman Potočnik=imaginó la estación espacial geoestacionaria; Jožef Stefan=ley de la radiación térmica; Friderik Pregl|Fritz Pregl=microanálisis químico, Nobel 1923; Janez Puh=fabricante de bicicletas y motos
+# HR
+h: Dubrovnik fue una república mercante que rivalizó con Venecia. Se separó de Yugoslavia en 1991 y vivió una guerra de cuatro años. Tiene más de mil islas en el Adriático.
+t: 925=Tomislav es coronado rey; 1416=Dubrovnik prohíbe el tráfico de esclavos; 1991=Independencia; 2013=Entra en la Unión Europea
+l: Murallas de Dubrovnik@1.5; Parque nacional de los Lagos de Plitvice@4; Palacio de Diocleciano@1.1; Anfiteatro de Pula@1; Hvar@3; Parque nacional Krka@4; Zlatni Rat@1.6; Rovinj@1.6
+p: Barco; Vino; Trufa; Aceite de oliva; Lavanda; Corbata; Atún
+a: Ivan Meštrović=escultor; Ivo Pogorelić=pianista; Marija Jurić Zagorka=novelista y periodista; Miroslav Krleža=escritor; Oton Iveković=pintor
+i: Nikola Tesla=corriente alterna, nacido en Smiljan; Slavoljub Eduard Penkala=portaminas mecánico; Ruđer Bošković=físico y astrónomo; Faust Vrančić=paracaídas de la época renacentista; Andrija Mohorovičić=límite entre corteza y manto; Ivan Vučetić|Juan Vucetich=identificación por huellas dactilares
+# BA
+h: En su territorio se cruzaron los mundos católico, ortodoxo y musulmán. El asesinato del archiduque en Sarajevo desató la Primera Guerra Mundial. La guerra de 1992 a 1995 dejó unas cien mil muertes.
+t: 1463=Conquista otomana; 1914=Atentado de Sarajevo; 1984=Juegos Olímpicos de Invierno; 1992=Independencia y guerra; 1995=Acuerdos de Dayton
+l: Stari Most@1; Baščaršija@1; Cascadas de Kravice@1.4; Puente Mehmed Paša Sokolović@1.1; Jajce@1.3; Blagaj@1.4
+p: Metal; Madera; Mueble; Electricidad; Miel; Ciruela
+a: Ivo Andrić=novelista, Nobel de Literatura 1961; Emir Kusturica=director de cine nacido en Sarajevo; Meša Selimović=novelista; Danis Tanović=director de cine
+i: Vladimir Prelog=estereoquímica, Nobel 1975, nacido en Sarajevo
+# RS
+h: Dieciocho emperadores romanos nacieron en su territorio. El reino medieval cayó ante los otomanos y recuperó su autonomía en el siglo XIX. Fue el centro de Yugoslavia hasta su disolución.
+t: 1346=Esteban Dušan se corona zar; 1389=Batalla de Kosovo; 1804=Primer levantamiento serbio; 1918=Nace el futuro reino de Yugoslavia; 2006=Se separa de Montenegro
+l: Fortaleza de Belgrado|Fortaleza de Kalemegdan@1.3; Templo de San Sava@1; Monasterio de Studenica@1.1; Đerdap|Garganta de las Puertas de Hierro@9; Petrovaradin|Fortaleza de Petrovaradin@1.2; Đavolja Varoš@1.5
+p: Frambuesa; Automóvil; Maíz; Cobre; Neumático; Slivovitz|Rakia de ciruela
+a: Marina Abramović=artista de performance; Goran Bregović=músico; Milorad Pavić=autor de «Diccionario jázaro»; Paja Jovanović=pintor; Danilo Kiš=novelista
+i: Mihajlo Pupin=bobinas para telefonía de larga distancia; Milutin Milanković=ciclos que explican las glaciaciones; Mileva Marić=física y matemática; Nikola Tesla=corriente alterna, de familia serbia
+# ME
+h: Sus montañas mantuvieron a raya a los otomanos durante siglos. Fue reino entre 1910 y 1918 y parte de Yugoslavia después. Se separó de Serbia por referéndum en 2006.
+t: 1878=Se reconoce su independencia; 1910=Se proclama reino; 2006=Independencia de Serbia; 2017=Entra en la OTAN
+l: Kotor@1.6; Parque nacional Durmitor@10; Sveti Stefan@1.2; Monasterio de Ostrog@1.2; Lago de Escútari@26; Cañón del Tara|Cañón del río Tara@6
+p: Aluminio; Electricidad; Vino; Turismo; Jamón
+a: Petar II Petrović-Njegoš=poeta y gobernante; Petar Lubarda=pintor; Dado (pintor)|Dado=pintor
+i:
+# XK
+h: Declaró su independencia de Serbia en 2008. Más de cien países la reconocen y Serbia no. Su territorio guarda monasterios ortodoxos medievales y mezquitas otomanas. Tiene una de las poblaciones más jóvenes de Europa.
+t: 1389=Batalla de Kosovo; 1999=Termina la guerra e interviene la OTAN; 2008=Declara su independencia
+l: Monasterio de Visoki Dečani@1.1; Prizren@1.6; Monasterio de Gračanica@1; Biblioteca Nacional de Kosovo|Biblioteca Nacional, Pristina@0.9
+p: Zinc; Plomo; Carbón; Colchón; Vino
+a: Dua Lipa=cantante de familia kosovar; Rita Ora=cantante nacida en Pristina; Ismail Kadare=novelista que escribió sobre Kosovo
+i:
+# AL
+h: Descienden de los ilirios y su lengua no tiene parientes cercanos. Skanderbeg frenó a los otomanos durante 25 años. Bajo Enver Hoxha se aisló del mundo y construyó más de 170.000 búnkeres.
+t: 1443=Skanderbeg se rebela; 1912=Independencia; 1967=Se declara Estado ateo; 1991=Cae el comunismo
+l: Berat@1.6; Gjirokastra@1.6; Butrinto@1.8; Theth@6; Ksamil@2.5; Ojo Azul (Albania)|Ojo Azul@1.2; Castillo de Rozafa@1.1
+p: Cromo; Petróleo; Calzado; Textil; Aceite de oliva
+a: Ismail Kadare=novelista de «El general del ejército muerto»; Inva Mula=soprano; Kolë Idromeno=pintor; Bebe Rexha=cantante de familia albanesa
+i: Ferid Murad=óxido nítrico, Nobel 1998, de padre albanés
+# MK
+h: Skopie es la ciudad natal de Teresa de Calcuta. Se separó de Yugoslavia en 1991 sin guerra. Cambió su nombre en 2019 para resolver una disputa de casi treinta años con Grecia.
+t: 1991=Independencia; 1963=Un terremoto destruye Skopie; 2019=Adopta el nombre de Macedonia del Norte; 2020=Entra en la OTAN
+l: Lago de Ohrid@24; Iglesia de San Juan en Kaneo@1.1; Puente de Piedra (Skopie)|Puente de Piedra de Skopie@1; Cañón Matka@3; Parque nacional de Mavrovo@12
+p: Catalizador; Tabaco; Vino; Pimiento; Textil
+a: Teresa de Calcuta=misionera nacida en Skopie, Nobel de la Paz; Toše Proeski=cantante; Milčo Mančevski=director de cine
+i:
+# GR
+h: Aquí nacieron la democracia, el teatro y la filosofía occidental. Alejandro Magno llevó su cultura hasta la India. Tras siglos bizantinos y otomanos, se independizó en 1830. Tiene unas seis mil islas e islotes.
+t: 776 a. C.=Primeros Juegos Olímpicos; 508 a. C.=Democracia en Atenas; 438 a. C.=Se consagra el Partenón; 1830=Independencia reconocida; 1974=Cae la dictadura
+l: Partenón@1.1; Santorini@13; Meteora@4; Delfos@1.6; Cnosos@1.2; Playa del Naufragio (Zacinto)|Playa del Naufragio@2; Monte Olimpo@10; Miconos@9; Epidauro|Teatro de Epidauro@1.1
+p: Aceite de oliva; Queso feta; Barco|Transporte marítimo; Aceituna; Algodón; Miel; Uzo
+a: Homero=poeta de la «Ilíada» y la «Odisea»; María Callas=soprano de familia griega; El Greco=pintor nacido en Creta; Mikis Theodorakis=compositor de «Zorba»; Constantino Cavafis=poeta de «Ítaca»; Nikos Kazantzakis=novelista; Fidias=escultor de Atenas; Safo de Mitilene|Safo=poeta de Lesbos
+i: Arquímedes=palanca, tornillo de agua y flotación; Hipócrates=padre de la medicina; Pitágoras=matemático; Georgios Papanikolaou=citología para detectar cáncer; Eratóstenes=midió la circunferencia de la Tierra; Euclides=padre de la geometría
+# BG
+h: En su costa se halló el oro trabajado más antiguo del mundo. Fue un imperio medieval y difundió el alfabeto cirílico. Pasó cinco siglos bajo los otomanos, hasta 1878.
+t: 681=Nace el primer Estado búlgaro; 893=Adopta el alfabeto eslavo; 1878=Recupera su Estado; 1989=Cae el comunismo; 2007=Entra en la Unión Europea
+l: Monasterio de Rila@1.2; Catedral de Alejandro Nevski (Sofía)|Catedral Alejandro Nevski@0.9; Siete Lagos de Rila@4; Plovdiv|Teatro romano de Plovdiv@1.6; Buzludzha|Monumento de Buzludzha@1.4; Belogradchik|Rocas de Belogradchik@2.5; Nesebar@1.4
+p: Aceite de rosas; Yogur; Trigo; Cobre; Vino; Girasol; Lavanda
+a: Christo y Jeanne-Claude=artistas que envolvían monumentos; Boris Christoff=bajo de ópera; Iván Vazov=novelista de «Bajo el yugo»; Elias Canetti=escritor, Nobel de Literatura 1981, nacido en Ruse; Gueorgui Gospodínov=novelista
+i: John Vincent Atanasoff=computadora electrónica, de padre búlgaro; Asen Jordanoff=pionero de la aviación; Stamen Grigorov=descubrió la bacteria del yogur
+# RO
+h: Trajano conquistó Dacia en el año 106 y dejó una lengua latina rodeada de lenguas eslavas. Valaquia, Moldavia y Transilvania se unieron entre 1859 y 1918. En 1989 una revolución derribó a Ceaușescu.
+t: 106=Roma conquista Dacia; 1476=Muere Vlad el Empalador; 1859=Unión de Valaquia y Moldavia; 1918=Se suma Transilvania; 1989=Cae Ceaușescu
+l: Castillo de Bran@1.1; Palacio del Parlamento Rumano|Palacio del Parlamento@1.3; Castillo de Peleș@1.1; Transfăgărășan@9; Delta del Danubio@35; Sighișoara@1.5; Monasterio de Voroneț@1; Salina Turda@1.2
+p: Automóvil; Maíz; Trigo; Software; Vino; Girasol; Petróleo
+a: Constantin Brâncuși=escultor; George Enescu=compositor y violinista; Eugène Ionesco=dramaturgo del absurdo; Mihai Eminescu=poeta; Mircea Eliade=escritor e historiador; Nadia Comăneci=gimnasta del primer 10 perfecto
+i: Henri Coandă=efecto Coandă en aeronáutica; Petrache Poenaru=pluma estilográfica; Traian Vuia=pionero de la aviación; Nicolae Paulescu=extracto pancreático previo a la insulina; Hermann Oberth=pionero de la cohetería; Ana Aslan=investigadora del envejecimiento
+# MD
+h: La región histórica de Besarabia pasó de los otomanos a Rusia, a Rumania y a la URSS. Es independiente desde 1991. Posee las bodegas subterráneas más grandes del mundo.
+t: 1359=Nace el principado de Moldavia; 1812=Rusia toma Besarabia; 1991=Independencia
+l: Orheiul Vechi@2; Mileștii Mici@1.6; Fortaleza de Soroca@1; Cricova@1.6; Monasterio de Căpriana@1
+p: Vino; Girasol; Nuez; Manzana; Trigo
+a: Eugen Doga=compositor; Maria Bieșu=soprano; Dan Balan=cantante de O-Zone; Ion Creangă=escritor de cuentos infantiles
+i: Nikolái Zelinski=máscara de gas de carbón activado, nacido en Tiráspol; Sergei Lebedev|Serguéi Lébedev=caucho sintético
+# UA
+h: La Rus de Kiev, en el siglo IX, es el origen común de varios pueblos eslavos. Sus tierras negras son de las más fértiles del planeta. Sufrió la hambruna del Holodomor, el nazismo y Chernóbil. Se independizó en 1991 y en 2022 Rusia la invadió a gran escala.
+t: 988=Se cristianiza la Rus de Kiev; 1932=Holodomor; 1986=Accidente de Chernóbil; 1991=Independencia; 2014=Maidán y anexión rusa de Crimea; 2022=Invasión rusa
+l: Catedral de Santa Sofía de Kiev@1; Monasterio de las Cuevas de Kiev@1.3; Ópera de Odesa@0.9; Leópolis@2; Central nuclear de Chernóbil@3; Túnel del amor (Ucrania)|Túnel del amor@1.4; Fortaleza de Jotín@1.1
+p: Girasol; Trigo; Maíz; Hierro; Acero; Miel; Avión
+a: Tarás Shevchenko=poeta y pintor nacional; Kazimir Malévich=pintor del suprematismo, nacido en Kiev; Lesia Ukrainka=poeta; Nikolái Gógol=novelista nacido en Poltava; Serguéi Prokófiev=compositor nacido en Sontsovka; Sonia Delaunay=pintora nacida en Odesa; María Primachenko=pintora popular
+i: Ígor Sikorski=helicóptero moderno; Serguéi Koroliov=ingeniero jefe del programa espacial soviético; Iván Puliui=pionero de los rayos X; Iliá Méchnikov=inmunidad celular, Nobel 1908; Borís Patón=soldadura en el espacio
+# BY
+h: Formó parte del Gran Ducado de Lituania, de Polonia y del Imperio ruso. Perdió cerca de una cuarta parte de su población en la Segunda Guerra Mundial. Es independiente desde 1991 y la gobierna Aleksandr Lukashenko desde 1994.
+t: 1067=Primera mención de Minsk; 1517=Francysk Skaryna imprime en eslavo; 1941=Invasión nazi; 1991=Independencia
+l: Complejo del castillo de Mir|Castillo de Mir@1.1; Castillo de Nesvizh|Palacio de Nesvizh@1.2; Fortaleza de Brest@1.4; Biblioteca Nacional de Bielorrusia@1; Bosque de Białowieża@14
+p: Potasa; Tractor; Leche; Lino; Camión; Papa
+a: Marc Chagall=pintor nacido cerca de Vítebsk; Svetlana Aleksiévich=cronista, Nobel de Literatura 2015; Yanka Kupala=poeta; Vasil Býkav|Vasil Bykaŭ=novelista de guerra
+i: Francysk Skaryna=primer impresor eslavo oriental; Zhorés Alfiórov=heteroestructuras para láser y LED, Nobel 2000
+# LT
+h: En el siglo XV fue el Estado más extenso de Europa, del Báltico al mar Negro. Fue el último país europeo en cristianizarse y el primero en declararse independiente de la URSS.
+t: 1253=Mindaugas es coronado rey; 1387=Se cristianiza; 1918=Independencia; 1990=Se separa de la URSS
+l: Castillo de Trakai|Castillo de la isla de Trakai@1.2; Colina de las Cruces@1; Istmo de Curlandia@20; Catedral de Vilna@0.9; Torre de Gediminas|Torre de Gediminas@0.9
+p: Láser; Mueble; Ámbar; Fertilizante; Trigo; Queso
+a: Mikalojus Konstantinas Čiurlionis=pintor y compositor; Jonas Mekas=cineasta de vanguardia; Jurgis Mačiūnas|George Maciunas=fundador de Fluxus; Adomas Mickevičius|Adam Mickiewicz=poeta de «Pan Tadeusz»
+i: Theodor Grotthuss=química de la electrólisis; Aaron Klug=cristalografía, Nobel 1982, nacido en Želva
+# LV
+h: Riga fue un gran puerto de la Liga Hanseática. Es independiente desde 1918, con medio siglo de ocupación soviética. En 1989 dos millones de personas formaron una cadena humana por los tres países bálticos.
+t: 1201=Se funda Riga; 1918=Independencia; 1989=Cadena Báltica; 1991=Recupera la independencia
+l: Casa de las Cabezas Negras (Riga)|Casa de los Cabezas Negras@0.9; Palacio de Rundāle@1.2; Turaida|Castillo de Turaida@1.1; Jūrmala@5; Parque nacional de Gauja@9
+p: Madera; Trigo; Ámbar; Pescado|Espadines ahumados; Lino
+a: Mark Rothko=pintor abstracto nacido en Daugavpils; Mijaíl Barýshnikov=bailarín nacido en Riga; Serguéi Eisenstein=cineasta nacido en Riga; Rainis=poeta y dramaturgo; Elīna Garanča=mezzosoprano; Gidon Kremer=violinista
+i: Wilhelm Ostwald=catálisis química, Nobel 1909, nacido en Riga; Walter Zapp=cámara Minox; Jacob W. Davis=pantalón vaquero con remaches, nacido en Riga
+# EE
+h: Daneses, alemanes, suecos y rusos la gobernaron por turnos. Recuperó su libertad en la Revolución Cantada. Es de los países más digitales: se vota y se hacen trámites por internet desde hace años.
+t: 1219=Dinamarca funda Tallin; 1918=Independencia; 1988=Revolución Cantada; 1991=Recupera la independencia; 2005=Primer país con voto nacional por internet
+l: Casco antiguo de Tallin|Ciudad vieja de Tallin@1.4; Catedral de Alejandro Nevski (Tallin)|Catedral Alejandro Nevski@0.9; Parque nacional de Lahemaa@12; Castillo de Kuressaare@1; Cascada Jägala|Cascada de Jägala@1.1
+p: Software; Madera; Esquisto bituminoso; Mueble; Miel
+a: Arvo Pärt=compositor; Jaan Kross=novelista; Lydia Koidula=poeta; Konrad Mägi=pintor paisajista; Louis Kahn=arquitecto nacido en la actual Estonia
+i: Bernhard Schmidt=telescopio Schmidt; Karl Ernst von Baer=embriología; Thomas Johann Seebeck=efecto termoeléctrico, nacido en Tallin; Jaan Tallinn=programador de Skype
+# RU
+h: Del principado de Moscú surgió un imperio que llegó al Pacífico y luego la Unión Soviética, que lanzó el primer satélite y al primer ser humano al espacio. Es el país más extenso del mundo, con once husos horarios. En 2022 invadió Ucrania.
+t: 1547=Iván el Terrible se corona zar; 1703=Pedro el Grande funda San Petersburgo; 1917=Revolución; 1945=Victoria sobre el nazismo; 1961=Yuri Gagarin viaja al espacio; 1991=Se disuelve la URSS
+l: Catedral de San Basilio@0.9; Kremlin de Moscú@1.3; Lago Baikal@60; Museo del Hermitage@1; Kizhi@1.4; Elbrús|Monte Elbrús@13; Palacio Peterhof@1.4; Kliuchevskaya Sopka|Volcán Kliuchevskói@16; Estatua de la Madre Patria|La Madre Patria llama@1
+p: Gas natural; Petróleo; Trigo; Níquel; Diamante; Caviar; Vodka; Matrioska
+a: León Tolstói=autor de «Guerra y paz»; Fiódor Dostoyevski=autor de «Crimen y castigo»; Piotr Ilich Chaikovski=compositor de «El lago de los cisnes»; Vasili Kandinski=pionero de la pintura abstracta; Anna Ajmátova=poeta; Andréi Tarkovski=director de cine; Aleksandr Pushkin=poeta; Iliá Repin=pintor realista
+i: Dmitri Mendeléyev=tabla periódica; Yuri Gagarin=primer ser humano en el espacio; Valentina Tereshkova=primera mujer en el espacio; Iván Pávlov=reflejo condicionado; Konstantín Tsiolkovski=teoría del vuelo espacial; Aleksandr Popov (físico)|Aleksandr Popov=pionero de la radio; Alekséi Pázhitnov=Tetris; Sofia Kovalévskaya=matemática
+# GG
+h: Dependencia de la Corona británica que no forma parte del Reino Unido. Alemania la ocupó entre 1940 y 1945. Victor Hugo escribió aquí «Los miserables».
+t: 1204=Sigue fiel a la Corona inglesa; 1940=Ocupación alemana; 1855=Llega Victor Hugo exiliado
+l: Castle Cornet@1; Hauteville House@0.9; Sark@5
+p: Servicios financieros; Leche; Flor
+a: Victor Hugo=vivió aquí quince años de exilio
+i:
+# JE
+h: Es la mayor de las islas del Canal y dependencia de la Corona británica. Normanda por origen, conserva topónimos y leyes en francés. Dio nombre al jersey y a una raza de vacas.
+t: 1204=Se separa de Normandía; 1940=Ocupación alemana; 1945=Liberación
+l: Castillo de Mont Orgueil@1; Castillo de Elizabeth|Castillo Elizabeth@1.1; La Corbière|Faro de La Corbière@1.2; Zoológico de Jersey@1
+p: Papa; Leche; Servicios financieros; Lana
+a: Claude Cahun=artista y fotógrafa que vivió en la isla; Lillie Langtry=actriz
+i:
+# IM
+h: Su parlamento, el Tynwald, reclama más de mil años de historia continua. Es dependencia de la Corona británica. Cada verano sus carreteras acogen la carrera de motos más peligrosa del mundo.
+t: 979=Fecha tradicional del Tynwald; 1765=La compra la Corona británica; 1907=Primer Tourist Trophy
+l: Laxey Wheel|Rueda de Laxey@1; Castillo de Peel@1; Snaefell@4; Castillo de Rushen@0.9
+p: Servicios financieros; Videojuego; Vieira|Vieiras
+a: Bee Gees=grupo cuyos hermanos nacieron en la isla
+i:
+# AX
+h: Archipiélago finlandés de lengua sueca, autónomo y desmilitarizado. La Sociedad de Naciones resolvió su estatus en 1921. Lo forman más de seis mil islas.
+t: 1856=Se desmilitariza; 1921=Autonomía dentro de Finlandia
+l: Castillo de Kastelholm@1; Mariehamn@2; Pommern (barco)|Velero Pommern@0.9
+p: Barco|Navegación; Manzana; Pescado
+a:
+i:

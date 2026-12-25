@@ -1,0 +1,175 @@
+# AU
+h: Los pueblos aborígenes viven aquí desde hace al menos 50.000 años, la cultura viva más antigua del mundo. El Reino Unido la convirtió en colonia penal en 1788. Las colonias se federaron en 1901. Es un país y un continente a la vez.
+t: 1770=James Cook llega a la costa este; 1788=Primera flota de convictos; 1901=Nace la federación; 1967=Los aborígenes entran en el censo; 2008=Disculpa oficial a los pueblos indígenas
+l: Ópera de Sídney@1.3; Uluru@4; Gran Barrera de Coral@50; Doce Apóstoles (Australia)|Los Doce Apóstoles@2; Puente de la bahía de Sídney@1.6; Parque nacional Kakadu@22; Montañas Azules (Australia)|Montañas Azules@11; Isla Fraser@30; Kata Tjuta@6; Lago Hillier@1.6
+p: Hierro; Carbón; Lana; Carne; Vino; Oro; Litio; Trigo
+a: Sidney Nolan=pintor de Ned Kelly; Patrick White=novelista, Nobel 1973; Albert Namatjira=pintor arrernte; Emily Kame Kngwarreye=pintora anmatyerre; Kylie Minogue=cantante; AC/DC=banda de rock; Nick Cave=músico y escritor; Baz Luhrmann=director de cine
+i: Howard Florey=desarrolló la penicilina, Nobel 1945; David Unaipon=inventor y escritor ngarrindjeri; David Warren=caja negra de los aviones; Graeme Clark=implante coclear multicanal; John O'Sullivan (ingeniero)|John O'Sullivan=técnica usada en el wifi; Barry Marshall=la bacteria que causa úlceras, Nobel 2005
+# NZ
+h: Los maoríes llegaron en canoa hacia el año 1300: fue la última gran tierra en poblarse. El tratado de Waitangi, de 1840, fundó la relación con la Corona británica. En 1893 fue el primer país donde votaron las mujeres.
+t: 1300=Llegan los maoríes; 1642=Abel Tasman avista las islas; 1840=Tratado de Waitangi; 1893=Voto femenino; 1953=Edmund Hillary sube al Everest
+l: Milford Sound@8; Monte Cook|Aoraki / Monte Cook@13; Hobbiton Movie Set|Hobbiton@1.2; Wai-O-Tapu@2; Cuevas de Waitomo|Cuevas de Waitomo@1.4; Tongariro|Parque nacional de Tongariro@11; Queenstown (Nueva Zelanda)|Queenstown@5; Sky Tower@1; Lago Tekapo@14
+p: Leche; Carne; Kiwi; Vino; Lana; Madera; Manzana; Miel|Miel de manuka
+a: Katherine Mansfield=cuentista; Peter Jackson=director de «El Señor de los Anillos»; Janet Frame=novelista; Jane Campion=directora de «El piano»; Taika Waititi=director de cine; Lorde=cantante; Colin McCahon=pintor
+i: Ernest Rutherford=núcleo del átomo, Nobel 1908; Richard Pearse=pionero de la aviación; William Hamilton (ingeniero)|William Hamilton=lancha de chorro; Edmund Hillary=primera ascensión al Everest; William Pickering=pionero de las sondas de la NASA
+# PG
+h: Se hablan más de 800 lenguas, más que en ningún otro país. Sus habitantes empezaron a cultivar la tierra hace unos nueve mil años. Se independizó de Australia en 1975.
+t: 7000 a. C.=Agricultura en Kuk; 1884=Se la reparten alemanes y británicos; 1975=Independencia
+l: Sendero de Kokoda|Sendero de Kokoda@14; Monte Wilhelm@9; Tavurvur|Volcán Tavurvur@5; Río Sepik@20; Puerto Moresby@6; Antiguo sitio agrícola de Kuk|Kuk@2
+p: Gas natural; Oro; Cobre; Café; Cacao; Aceite de palma
+a: Mathias Kauage=pintor; Russell Soaba=novelista
+i:
+# FJ
+h: Son más de 330 islas pobladas hace unos tres mil años por el pueblo lapita. Los británicos trajeron trabajadores de la India para el azúcar. Se independizó en 1970 y vive el rugby como una religión.
+t: 1000 a. C.=Llega el pueblo lapita; 1874=Colonia británica; 1970=Independencia; 2016=Oro olímpico en rugby 7
+l: Islas Mamanuca@14; Islas Yasawa@24; Taveuni@18; Levuka@1.6; Suva@4; Dunas de Sigatoka|Dunas de Sigatoka@2.5
+p: Agua embotellada|Agua mineral; Azúcar; Atún; Ropa|Textil; Kava
+a: Satendra Nandan=escritor
+i:
+# SB
+h: Mendaña les dio nombre en 1568 pensando en las minas del rey Salomón. Guadalcanal fue escenario de una de las batallas decisivas del Pacífico. Son independientes del Reino Unido desde 1978.
+t: 1568=Llega Álvaro de Mendaña; 1942=Batalla de Guadalcanal; 1978=Independencia
+l: Rennell Oriental|Rennell Oriental@22; Laguna Marovo@22; Guadalcanal|Guadalcanal@35; Honiara@4
+p: Madera; Atún; Aceite de palma; Cacao; Oro
+a:
+i:
+# VU
+h: Francia y el Reino Unido la gobernaron a la vez, con dos leyes y dos policías, hasta 1980. Tiene más de cien lenguas para unas 300.000 personas. El salto con lianas de Pentecostés inspiró el puenting.
+t: 1606=Llega Pedro Fernández de Quirós; 1906=Condominio de Francia y el Reino Unido; 1980=Independencia
+l: Monte Yasur@3; Dominio del Jefe Roi Mata@11; Espíritu Santo (isla)|Espíritu Santo@30; Port Vila@3; Ambrym@16
+p: Kava; Copra; Carne; Cacao; Pescado
+a:
+i:
+# NC
+h: Francia la tomó en 1853 y la usó como colonia penal. Los canacos son su pueblo originario. Votó tres veces seguir en Francia entre 2018 y 2021. Su laguna es una de las mayores del mundo.
+t: 1853=Posesión francesa; 1988=Acuerdos de Matignon; 2018=Primer referéndum de independencia
+l: Corazón de Voh@2.5; Lagunas de Nueva Caledonia: diversidad de arrecifes y ecosistemas asociados|Laguna de Nueva Caledonia@35; Centro cultural Jean-Marie Tjibaou|Centro cultural Tjibaou@0.9; Isla de los Pinos (Nueva Caledonia)|Isla de los Pinos@9
+p: Níquel; Camarón; Cobalto; Turismo
+a: Jean-Marie Tjibaou=líder y promotor de la cultura canaca
+i:
+# WS
+h: Fue alemana y neozelandesa, y en 1962 se convirtió en el primer país insular del Pacífico en independizarse. En 2011 saltó un día del calendario para cambiar de lado en la línea de fecha.
+t: 1900=Colonia alemana; 1962=Independencia; 2011=Cambia de lado en la línea de fecha
+l: To Sua|To-Sua, la fosa oceánica@0.9; Savai'i@24; Villa Vailima|Vailima, casa de Stevenson@0.9; Apia@3
+p: Coco; Pescado; Noni; Cerveza; Taro
+a: Albert Wendt=novelista; Robert Louis Stevenson=autor de «La isla del tesoro», murió aquí; Tusiata Avia=poeta de familia samoana
+i:
+# TO
+h: Es la única monarquía que queda en el Pacífico y nunca perdió del todo su gobierno propio. En 2022 la erupción del Hunga Tonga fue la mayor explosión atmosférica registrada en más de un siglo.
+t: 1200=Se levanta el trilito de Ha'amonga; 1845=Jorge Tupou I unifica las islas; 1970=Fin del protectorado británico; 2022=Erupción del Hunga Tonga
+l: Ha'amonga 'a Maui@0.8; Vava'u@16; Hunga Tonga|Hunga Tonga@6; Palacio Real de Tonga|Palacio Real de Nukualofa@0.8
+p: Calabaza; Vainilla; Pescado; Kava; Ñame
+a: Epeli Hau'ofa=escritor y antropólogo
+i:
+# TV
+h: Es uno de los países menos poblados y visitados del mundo. Se separó de las islas Gilbert y se independizó en 1978. Gana millones con su dominio de internet «.tv» y el mar amenaza con cubrirlo.
+t: 1892=Protectorado británico; 1978=Independencia; 2000=Entra en la ONU con ayuda del dominio .tv
+l: Funafuti@14; Nanumea@6; Nukufetau@8
+p: Atún; Copra; Dominio de internet|Dominio .tv; Sello postal
+a:
+i:
+# KI
+h: Sus 33 islas tocan los cuatro hemisferios. En Tarawa se libró una dura batalla de la Segunda Guerra Mundial. Es de los primeros países que ven el año nuevo.
+t: 1892=Protectorado británico; 1943=Batalla de Tarawa; 1979=Independencia
+l: Tarawa|Atolón de Tarawa@20; Kiritimati@26; Área protegida de las Islas Fénix|Islas Fénix@22
+p: Atún; Copra; Alga
+a:
+i:
+# MH
+h: Estados Unidos probó aquí 67 bombas nucleares entre 1946 y 1958. Sus navegantes trazaban mapas de las olas con varillas. Es independiente en libre asociación desde 1986.
+t: 1946=Comienzan las pruebas nucleares; 1954=Bomba Castle Bravo; 1986=Independencia
+l: Atolón Bikini@28; Majuro@14; Arno (atolón)|Atolón Arno@20; Kwajalein|Atolón Kwajalein@35
+p: Atún; Copra; Barco|Registro de barcos
+a: Kathy Jetn̄il-Kijiner=poeta
+i:
+# FM
+h: Cuatro estados insulares repartidos en 2.700 kilómetros de océano. Nan Madol es una ciudad de piedra construida sobre el mar. En Yap se usó como moneda enormes discos de piedra.
+t: 1180=Se construye Nan Madol; 1899=España vende las islas a Alemania; 1986=Independencia en libre asociación
+l: Nan Madol@1.2; Laguna de Chuuk|Laguna de Truk@30; Yap@14; Pohnpei@16
+p: Atún; Pimienta; Betel; Coco
+a:
+i:
+# PW
+h: Fue española, alemana, japonesa y estadounidense antes de independizarse en 1994. Creó el primer santuario de tiburones del mundo. Quien entra firma en el pasaporte la promesa de cuidar las islas.
+t: 1944=Batalla de Peleliu; 1994=Independencia; 2009=Primer santuario de tiburones
+l: Islas Rocosas (Palaos)|Islas Chelbacheb@11; Lago de las Medusas@1.4; Babeldaob@24; Peleliu@6
+p: Pescado; Turismo; Taro
+a:
+i:
+# NR
+h: Es la república más pequeña del mundo. El fosfato la hizo una de las más ricas por habitante en los años setenta, y al agotarse dejó el interior de la isla devastado.
+t: 1888=Protectorado alemán; 1968=Independencia; 2003=Colapso de la industria del fosfato
+l: Bahía de Anibare@1.6; Command Ridge@1.4; Laguna Buada@1.2
+p: Fosfato; Pescado
+a:
+i:
+# PF
+h: Polinesios la poblaron con canoas dobles hace unos mil años. Gauguin pintó en Tahití y las Marquesas. Francia probó aquí 193 bombas nucleares entre 1966 y 1996.
+t: 1767=Los europeos llegan a Tahití; 1842=Protectorado francés; 1891=Llega Paul Gauguin; 1996=Última prueba nuclear
+l: Bora Bora@9; Tahití|Tahití@30; Moorea@13; Taputapuatea@1.2; Rangiroa@35; Islas Marquesas|Islas Marquesas@30
+p: Perla|Perla negra; Vainilla; Coco|Monoi; Pescado; Turismo
+a: Paul Gauguin=pintor francés que vivió en Tahití; Henri Hiro=poeta y cineasta; Chantal Spitz=novelista
+i:
+# CK
+h: De aquí salieron algunas de las canoas que poblaron Nueva Zelanda. Se gobierna en libre asociación con Nueva Zelanda desde 1965. Sus quince islas caben en 240 kilómetros cuadrados.
+t: 1888=Protectorado británico; 1965=Autogobierno; 2017=Crea un parque marino de casi dos millones de km²
+l: Aitutaki@11; Rarotonga@9; Suwarrow@11
+p: Perla|Perla negra; Pescado; Papaya; Turismo
+a: Alistair Te Ariki Campbell=poeta
+i:
+# NU
+h: La llaman «la roca de Polinesia» por ser uno de los mayores atolones de coral elevados. Se gobierna en libre asociación con Nueva Zelanda. Viven en ella menos de 2.000 personas.
+t: 1774=James Cook no logra desembarcar; 1974=Autogobierno; 2003=Primer territorio con wifi gratuito
+l: Alofi@2.5; Talava Arches|Arcos de Talava@1.2; Niue@20
+p: Vainilla; Miel; Taro; Noni
+a: John Pule=pintor y novelista
+i:
+# GU
+h: Los chamorros viven aquí desde hace unos 3.500 años. España la gobernó hasta 1898 y desde entonces es de Estados Unidos, salvo la ocupación japonesa.
+t: 1521=Llega Magallanes; 1898=Pasa a Estados Unidos; 1944=Batalla de Guam
+l: Hagåtña@2; Tumon|Bahía de Tumon@3; Parque histórico nacional de la guerra en el Pacífico|Parque de la Guerra del Pacífico@2
+p: Turismo; Pescado
+a:
+i:
+# MP
+h: España, Alemania y Japón las gobernaron antes que Estados Unidos. De Tinián despegaron los aviones con las bombas atómicas. Son un Estado libre asociado desde 1978.
+t: 1565=Las reclama España; 1944=Batalla de Saipán; 1978=Unión política con Estados Unidos
+l: Saipán@16; Tinián@14; Pagan (isla)|Isla Pagan@13
+p: Turismo; Textil
+a:
+i:
+# AS
+h: Es territorio de Estados Unidos desde 1900. El mayor puerto natural del Pacífico Sur está en Pago Pago. Produce más jugadores de fútbol americano por habitante que ningún otro lugar.
+t: 1900=Pasa a Estados Unidos; 1967=Constitución propia; 2009=Un tsunami golpea la isla
+l: Parque nacional de Samoa Americana@8; Pago Pago@4; Tutuila@16
+p: Atún
+a: Dwayne Johnson=actor de familia samoana
+i:
+# WF
+h: Tres reinos tradicionales siguen existiendo dentro de esta colectividad francesa del Pacífico. Sus habitantes votaron unirse a Francia en 1959.
+t: 1888=Protectorado francés; 1961=Territorio de ultramar
+l: Mata-Utu|Mata Utu@2; Isla Wallis|Isla Wallis@9; Lago Lalolalo|Lago Lalolalo@1.2
+p: Coco; Pescado; Taro
+a:
+i:
+# PN
+h: Los amotinados del Bounty se escondieron aquí en 1790 con sus compañeras tahitianas. Viven unas cincuenta personas, casi todas descendientes suyas. Es el territorio menos poblado del mundo.
+t: 1790=Llegan los amotinados del Bounty; 1838=Colonia británica
+l: Adamstown@1.6; Isla Henderson@7; Islas Pitcairn|Isla Pitcairn@3
+p: Miel; Sello postal
+a:
+i:
+# NF
+h: Fue una dura colonia penal y en 1856 recibió a los descendientes del motín del Bounty llegados de Pitcairn. Es territorio de Australia.
+t: 1788=Colonia penal; 1856=Llegan los pitcairneses
+l: Kingston (Isla Norfolk)|Kingston y Arthur's Vale@1.4; Isla Phillip (Isla Norfolk)|Isla Phillip@3; Isla Norfolk|Isla Norfolk@8
+p: Araucaria heterophylla|Pino de Norfolk; Turismo
+a: Colleen McCullough=autora de «El pájaro espino», vivió aquí
+i:
+# AQ
+h: Es el continente más frío, seco y ventoso, y nadie vive en él de forma permanente. El Tratado Antártico de 1959 lo dedicó a la paz y la ciencia. Guarda cerca del 90 % del hielo del planeta y burbujas de aire de hace más de un millón de años.
+t: 1820=Primeros avistamientos del continente; 1911=Amundsen llega al Polo Sur; 1959=Se firma el Tratado Antártico; 1985=Se descubre el agujero de ozono; 1991=Se prohíbe la minería
+l: Base Amundsen-Scott|Polo Sur, base Amundsen-Scott@6; Monte Erebus@13; Macizo Vinson@20; Bahía Paraíso@9; Valles secos de McMurdo@16; Isla Decepción@14; Cataratas de Sangre@3; Canal Lemaire@8
+p: Ciencia; Kril; Turismo
+a:
+i: Ernest Shackleton=salvó a toda su tripulación del Endurance; Robert Falcon Scott=segunda expedición en llegar al Polo; Joseph Charles Farman|Joe Farman=codescubridor del agujero de ozono

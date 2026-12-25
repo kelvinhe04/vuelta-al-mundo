@@ -1,0 +1,392 @@
+# EG
+h: Hace unos cinco mil años el Nilo unió dos reinos bajo un faraón, y de esa civilización quedan pirámides, templos y escritura. Pasó por griegos, romanos y árabes. El canal de Suez la puso en el centro del comercio mundial. Es el país árabe más poblado.
+t: 3100 a. C.=Se unifican el Alto y el Bajo Egipto; 2560 a. C.=Se levanta la Gran Pirámide; 30 a. C.=Muere Cleopatra; 641=Conquista árabe; 1869=Se abre el canal de Suez; 1922=Howard Carter halla la tumba de Tutankamón
+l: Gran Pirámide de Guiza|Pirámides de Guiza@2; Abu Simbel@1.4; Templo de Karnak@1.6; Valle de los Reyes@2.2; Gran Esfinge de Guiza@0.9; Templo de Luxor@1.1; Canal de Suez@14; Monasterio de Santa Catalina (Sinaí)|Monasterio de Santa Catalina@3
+p: Algodón; Gas natural; Fertilizante; Naranja; Dátil; Papiro
+a: Naguib Mahfuz=novelista, Nobel de Literatura 1988; Umm Kalzum=cantante; Omar Sharif=actor; Yusef Chahin|Youssef Chahine=director de cine; Mahmoud Mokhtar=escultor; Dalida=cantante nacida en El Cairo
+i: Imhotep=arquitecto de la primera pirámide; Ahmed Zewail=femtoquímica, Nobel 1999; Hipatia=matemática de Alejandría; Claudio Ptolomeo=astronomía y geografía; Herón de Alejandría=primera máquina de vapor conocida
+# LY
+h: Leptis Magna fue una de las ciudades más bellas del Imperio romano. Fue colonia italiana, reino independiente en 1951 y gobernada por Gadafi entre 1969 y 2011. Más del 90 % es desierto y tiene las mayores reservas de petróleo de África.
+t: 193=Septimio Severo, nacido en Leptis Magna, llega a emperador; 1911=Invasión italiana; 1951=Independencia; 2011=Cae Gadafi
+l: Leptis Magna@1.6; Sabratha@1.4; Gadamés@1.8; Lagos de Ubari|Lagos de Ubari@7; Cirene@1.8; Waw an Namus@10
+p: Petróleo; Gas natural; Dátil; Aceite de oliva
+a: Ibrahim al-Koni=novelista del desierto; Hisham Matar=novelista
+i:
+# TN
+h: Cartago disputó a Roma el dominio del Mediterráneo. Fue provincia romana, centro del islam en Kairuán y protectorado francés hasta 1956. Aquí empezó en 2010 la Primavera Árabe.
+t: 814 a. C.=Fundación tradicional de Cartago; 146 a. C.=Roma destruye Cartago; 670=Se funda Kairuán; 1956=Independencia; 2011=Cae Ben Ali
+l: Anfiteatro de El Djem@1; Sidi Bou Said@1.6; Cartago@2.2; Gran Mezquita de Kairuán@1; Dougga@1.4; Matmata@2; Chott el Djerid@30
+p: Aceite de oliva; Fosfato; Dátil; Textil; Atún; Alfombra
+a: Claudia Cardinale=actriz nacida en Túnez; Anouar Brahem=músico de laúd; Aboul-Qacem Echebbi=poeta; Hend Sabry=actriz
+i: Ibn Jaldún=pionero de la historia y la sociología; Charles Nicolle=descubrió cómo se transmite el tifus, Nobel 1928, en Túnez
+# DZ
+h: Es el país más extenso de África. Francia la ocupó en 1830 y la guerra de independencia, entre 1954 y 1962, fue una de las más duras de la descolonización. El Sahara cubre más de cuatro quintas partes de su territorio.
+t: 1830=Invasión francesa; 1954=Comienza la guerra de independencia; 1962=Independencia; 2019=Protestas del Hirak
+l: Alcazaba de Argel|Casba de Argel@1.6; Tassili n'Ajjer@16; Timgad@1.6; Djémila@1.4; Basílica de Nuestra Señora de África (Argel)|Nuestra Señora de África@1; Constantina (Argelia)|Constantina y sus puentes@2.5; Macizo de Ahaggar|Macizo de Ahaggar@24
+p: Gas natural; Petróleo; Dátil; Fertilizante; Cemento
+a: Albert Camus=novelista, Nobel de Literatura 1957, nacido en Mondovi; Assia Djebar=novelista; Khaled=cantante de raï; Baya Mahieddine=pintora; Kateb Yacine=novelista de «Nedjma»
+i: Claude Cohen-Tannoudji=enfriamiento de átomos con láser, Nobel 1997, nacido en Constantina; Agustín de Hipona=filósofo y teólogo
+# MA
+h: Dinastías bereberes gobernaron desde aquí hasta la península ibérica. En Fez funciona una de las universidades más antiguas del mundo. Fue protectorado francés y español hasta 1956 y es una monarquía.
+t: 789=Se funda Fez; 859=Nace la Universidad de Qarawiyyin; 1062=Los almorávides fundan Marrakech; 1912=Protectorado de Francia y España; 1956=Independencia
+l: Mezquita Hassan II@1.1; Yamaa el Fna@1; Chefchauen@1.6; Ait Ben Hadu@1.2; Medina de Fez@1.8; Erg Chebbi|Dunas de Erg Chebbi@9; Volubilis@1.4; Jardín Majorelle@0.9; Toubkal@9
+p: Fosfato; Automóvil; Tomate; Aceite de argán; Sardina; Alfombra; Naranja
+a: Tahar Ben Jelloun=novelista; Mohamed Chukri=autor de «El pan desnudo»; Leila Slimani=novelista; Farid Belkahia=pintor; Fatema Mernissi=ensayista
+i: Ibn Battuta=viajero que recorrió 120.000 kilómetros; Al-Idrisi=cartógrafo nacido en Ceuta; Fátima al-Fihri=fundadora de Qarawiyyin según la tradición
+# EH
+h: Fue colonia española hasta 1975. Marruecos controla la mayor parte y el Frente Polisario reclama la independencia de la República Árabe Saharaui Democrática. La ONU lo considera territorio pendiente de descolonización.
+t: 1884=Colonia española; 1975=Marcha Verde y salida de España; 1991=Alto el fuego y misión de la ONU
+l: El Aaiún@4; Dajla (Sahara Occidental)|Dajla@11; Esmara@3
+p: Fosfato; Pescado
+a: Mariem Hassan=cantante saharaui
+i:
+# MR
+h: Aquí se unen el Magreb y el África negra. De sus ciudades caravaneras salían la sal y los libros. Es independiente de Francia desde 1960 y abolió la esclavitud en 1981, el último país en hacerlo.
+t: 1076=Los almorávides atacan el Imperio de Ghana; 1960=Independencia de Francia; 1981=Abolición de la esclavitud
+l: Estructura de Richat|Ojo del Sahara@45; Chinguetti@1.6; Parque nacional del Banc d'Arguin|Banc d'Arguin@30; Ouadane|Uadane@1.4
+p: Hierro; Oro; Pescado; Pulpo; Camello
+a: Abderrahmane Sissako=director de «Timbuktu»; Malouma=cantante
+i:
+# ML
+h: Tres imperios, Ghana, Malí y Songhai, prosperaron con el oro y la sal del Sahara. Mansa Musa peregrinó a La Meca en 1324 con tanto oro que bajó su precio en El Cairo. Tombuctú reunió cientos de miles de manuscritos.
+t: 1235=Sundiata Keita funda el Imperio de Malí; 1324=Mansa Musa peregrina a La Meca; 1591=Marruecos vence a los songhai; 1960=Independencia de Francia
+l: Gran Mezquita de Djenné@0.9; Tombuctú@2; Falla de Bandiagara|Acantilado de Bandiagara@7; Mezquita de Djinguereber@0.9; Tumba de los Askia@0.9
+p: Oro; Algodón; Ganado; Manteca de karité; Mango
+a: Ali Farka Touré=guitarrista de blues del desierto; Salif Keïta=cantante; Seydou Keïta=fotógrafo; Amadou & Mariam=dúo musical; Amadou Hampâté Bâ=escritor de la tradición oral; Oumou Sangaré=cantante
+i: Cheick Modibo Diarra=astrofísico, trabajó en misiones de la NASA a Marte
+# NE
+h: Agadez fue cruce de caravanas de tuaregs. Francia la colonizó hasta 1960. Tres cuartas partes son desierto y tiene una de las poblaciones más jóvenes del mundo.
+t: 1449=Nace el Sultanato de Aïr; 1960=Independencia; 2023=Golpe de Estado
+l: Gran Mezquita de Agadez|Mezquita de Agadez@0.9; Macizo de Aïr|Montes Aïr@24; Parque nacional W@16; Desierto del Teneré|Desierto del Teneré@30
+p: Uranio; Oro; Cebolla; Ganado; Petróleo
+a: Bombino=guitarrista tuareg; Oumarou Ganda=cineasta
+i: Abdou Moumouni Dioffo=pionero de la energía solar
+# TD
+h: Los sao y luego el Imperio de Kanem dominaron las orillas del lago Chad. Allí se halló a Toumaï, un posible antepasado humano de siete millones de años. Es independiente de Francia desde 1960.
+t: 800=Surge el Imperio de Kanem; 1960=Independencia; 2001=Se descubre el cráneo de Toumaï
+l: Meseta de Ennedi|Macizo de Ennedi@20; Lagos de Ounianga@11; Parque nacional de Zakouma@20; Emi Koussi@26; Lago Chad@40
+p: Petróleo; Oro; Ganado; Algodón; Goma arábiga
+a: Mahamat-Saleh Haroun=director de cine; Koulsy Lamko=escritor
+i:
+# SD
+h: Los reinos nubios de Kush gobernaron Egipto como faraones negros y levantaron más pirámides que él. Se independizó en 1956. Sudán del Sur se separó en 2011 y en 2023 estalló una guerra que ha desplazado a millones de personas.
+t: 747 a. C.=Faraones de Kush gobiernan Egipto; 1885=El Mahdi toma Jartum; 1956=Independencia; 2011=Se separa Sudán del Sur; 2023=Estalla la guerra
+l: Pirámides de Meroe|Pirámides de Meroe@1.1; Gebel Barkal|Yebel Barkal@1.6; Naqa@1.2; Jartum@6; Parque nacional marino Sanganeb|Atolón de Sanganeb@6
+p: Oro; Goma arábiga; Sésamo; Ganado; Algodón
+a: Tayeb Salih=novelista de «Tiempo de migrar al norte»; Ibrahim El-Salahi=pintor; Mohammed Wardi=cantante
+i:
+# SS
+h: Es el país más joven del mundo: nació en 2011 tras décadas de guerra con el norte. Una guerra civil lo sacudió entre 2013 y 2018. El Sudd es uno de los mayores humedales del planeta.
+t: 1955=Primera guerra civil sudanesa; 2005=Acuerdo de paz; 2011=Independencia; 2013=Guerra civil
+l: Sudd@50; Parque nacional de Boma@30; Yuba@6; Parque nacional de Nimule@8
+p: Petróleo; Ganado; Sorgo; Goma arábiga
+a: Emmanuel Jal=rapero y ex niño soldado; Alek Wek=modelo
+i:
+# ET
+h: Aquí se halló a Lucy, de 3,2 millones de años. El reino de Aksum fue de los primeros en adoptar el cristianismo. Derrotó a Italia en Adua en 1896 y se mantuvo independiente. Tiene alfabeto y calendario propios y es la cuna del café.
+t: 330=Aksum adopta el cristianismo; 1200=Se tallan las iglesias de Lalibela; 1896=Victoria de Adua; 1974=Cae Haile Selassie; 1974=Se descubre a Lucy
+l: Iglesias rupestres de Lalibela|Iglesias de Lalibela@1; Parque nacional Simien@11; Danakil|Depresión de Danakil@14; Fasil Ghebbi@1; Aksum|Obeliscos de Aksum@1.2; Cataratas del Nilo Azul@1.6; Harar@1.6
+p: Café; Oro; Flor; Sésamo; Cuero; Teff
+a: Mulatu Astatke=creador del ethio-jazz; Haile Gerima=director de cine; Afewerk Tekle=pintor de vitrales; Aster Aweke=cantante; The Weeknd=cantante de familia etíope
+i: Aklilu Lemma=planta contra la esquistosomiasis; Kitaw Ejigu=ingeniero aeroespacial
+# ER
+h: Italia le dio nombre y construyó en Asmara una capital modernista. Tras treinta años de guerra se independizó de Etiopía en 1993. No ha celebrado elecciones nacionales desde entonces.
+t: 1890=Colonia italiana; 1961=Comienza la guerra de independencia; 1993=Independencia; 2018=Paz con Etiopía
+l: Asmara|Asmara modernista@2.5; Fiat Tagliero|Edificio Fiat Tagliero@0.8; Masaua@2.5; Archipiélago Dahlak|Islas Dahlak@35
+p: Oro; Cobre; Zinc; Sal; Pescado
+a: Helen Meles=cantante; Bereket Mengisteab=cantante
+i:
+# DJ
+h: Francia lo usó como puerto de carbón a la entrada del mar Rojo. Independiente desde 1977, alberga bases militares de varias potencias. El lago Assal es el punto más bajo de África.
+t: 1888=Colonia francesa; 1977=Independencia; 2017=Primera base militar china en el exterior
+l: Lago Assal (Yibuti)|Lago Assal@11; Lago Abbe@9; Islas Moucha@4; Golfo de Tadjoura|Golfo de Tadjoura@22
+p: Sal; Ganado; Puerto|Servicios portuarios
+a: Abdourahman Waberi=novelista
+i:
+# SO
+h: Sus puertos comerciaban con Egipto, Roma y China. Nació en 1960 al unirse las colonias británica e italiana. El Estado colapsó en 1991 y desde 2012 intenta reconstruirse. Tiene la costa más larga de África continental.
+t: 1331=Ibn Battuta visita Mogadiscio; 1960=Independencia; 1991=Colapsa el Estado; 2012=Nuevo gobierno federal
+l: Mogadiscio@5; Isla de Socotra|Cabo Guardafui@12; Playa de Lido (Mogadiscio)|Playa de Lido@1.6
+p: Ganado; Banano; Incienso; Pescado; Mirra
+a: Nuruddin Farah=novelista; Iman (modelo)|Iman=modelo y empresaria; K'naan=cantante de «Wavin' Flag»; Waris Dirie=escritora y activista
+i:
+# KE
+h: Es una de las cunas de la humanidad: en Turkana se han hallado fósiles de millones de años. La cultura suajili floreció en su costa con el comercio del Índico. Se independizó del Reino Unido en 1963. Es pionera mundial en pagos por celular.
+t: 1498=Vasco da Gama llega a Malindi; 1895=Protectorado británico; 1952=Rebelión del Mau Mau; 1963=Independencia; 2007=Nace el pago móvil M-Pesa
+l: Reserva nacional Masai Mara|Masái Mara@14; Monte Kenia@14; Parque nacional de Amboseli@14; Lamu@2.5; Lago Nakuru@8; Fuerte Jesús@1; Lago Turkana@60
+p: Té; Flor; Café; Aguacate; Petróleo|Combustible refinado; Soda
+a: Ngũgĩ wa Thiong'o=novelista; Lupita Nyong'o=actriz; Grace Ogot=cuentista; Binyavanga Wainaina=escritor
+i: Wangari Maathai=bióloga del Cinturón Verde, Nobel de la Paz 2004; Louis Leakey=paleoantropólogo; Richard Leakey=paleoantropólogo
+# UG
+h: El reino de Buganda ya era poderoso cuando llegaron los británicos. Independiente desde 1962, sufrió la dictadura de Idi Amin. Del lago Victoria sale el Nilo Blanco, y en sus bosques vive cerca de la mitad de los gorilas de montaña.
+t: 1894=Protectorado británico; 1962=Independencia; 1971=Idi Amin toma el poder; 1986=Museveni llega al poder
+l: Parque nacional de la Selva Impenetrable de Bwindi|Bosque de Bwindi@9; Cataratas Murchison@2; Tumbas de Kasubi@0.9; Montañas Rwenzori@16; Lago Bunyonyi@9; Parque nacional Reina Isabel@18
+p: Café; Oro; Té; Pescado; Cacao; Vainilla
+a: Okot p'Bitek=poeta de «Canción de Lawino»; Bobi Wine=cantante y político; Jennifer Makumbi=novelista
+i:
+# RW
+h: En 1994 cerca de 800.000 personas, en su mayoría tutsis, fueron asesinadas en cien días. El país se reconstruyó y hoy es uno de los más limpios de África y el que tiene más mujeres en su parlamento.
+t: 1899=Protectorado alemán; 1962=Independencia de Bélgica; 1994=Genocidio contra los tutsis; 2008=Mayoría de mujeres en el parlamento
+l: Parque nacional de los Volcanes@11; Memorial del Genocidio de Kigali@0.9; Lago Kivu@30; Parque nacional Nyungwe|Bosque de Nyungwe@12; Parque nacional de Akagera@18
+p: Café; Té; Coltán; Estaño; Oro; Piretro
+a: Scholastique Mukasonga=novelista; Gaël Faye=autor de «Pequeño país»; Corneille (cantante)|Corneille=cantante
+i:
+# BI
+h: Reino durante siglos, fue colonia alemana y belga hasta 1962. Vivió matanzas y una guerra civil entre 1993 y 2005. Sus tambores reales son Patrimonio Inmaterial de la Humanidad.
+t: 1680=Se consolida el reino; 1962=Independencia; 1993=Guerra civil; 2005=Acuerdos y nueva Constitución
+l: Lago Tanganica@50; Parque nacional de la Rusizi|Delta del Rusizi@8; Parque nacional de Kibira@14; Buyumbura@5
+p: Café; Té; Oro; Banano
+a: Khadja Nin=cantante
+i:
+# TZ
+h: En Olduvai se hallaron algunas de las herramientas más antiguas de la humanidad. Tanganica y Zanzíbar se unieron en 1964. Tiene la montaña más alta de África, su lago más profundo y la gran migración de ñus.
+t: 1300=Apogeo de Kilwa; 1890=Colonia alemana; 1961=Independencia de Tanganica; 1964=Unión con Zanzíbar
+l: Kilimanjaro@18; Parque nacional Serengueti@20; Ngorongoro|Cráter del Ngorongoro@20; Ciudad de Piedra de Zanzíbar|Ciudad de Piedra, Zanzíbar@1.4; Garganta de Olduvai@3; Ruinas de Kilwa Kisiwani y de Songo Mnara|Kilwa Kisiwani@2; Ol Doinyo Lengai@7; Lago Natron@25
+p: Oro; Anacardo; Café; Clavo de olor; Tanzanita; Tabaco; Sisal
+a: Freddie Mercury=cantante de Queen, nacido en Zanzíbar; Abdulrazak Gurnah=novelista, Nobel de Literatura 2021; Shaaban Robert=poeta en suajili; Edward Tingatinga=pintor; Bi Kidude=cantante de taarab
+i: Erasto Mpemba=efecto Mpemba del agua caliente que se congela antes
+# MZ
+h: Vasco da Gama pasó por su costa en 1498 y Portugal se quedó casi cinco siglos. Independiente desde 1975, sufrió una guerra civil hasta 1992. Es el único país con un arma moderna en su bandera.
+t: 1498=Llega Vasco da Gama; 1975=Independencia; 1992=Termina la guerra civil; 2019=El ciclón Idai arrasa Beira
+l: Isla de Mozambique@2.5; Archipiélago de Bazaruto@24; Parque nacional de Gorongosa@18; Estación de ferrocarril de Maputo|Estación Central de Maputo@0.9; Cahora Bassa|Presa de Cahora Bassa@4
+p: Carbón; Aluminio; Gas natural; Anacardo; Camarón; Rubí
+a: Mia Couto=novelista de «Tierra sonámbula»; Malangatana Ngwenya=pintor; Paulina Chiziane=novelista; José Craveirinha=poeta; Eusébio=futbolista
+i:
+# MW
+h: Fue el protectorado británico de Nyasalandia hasta 1964. Un tercio de su superficie es el lago Malaui, con más especies de peces que ningún otro lago del mundo.
+t: 1859=Livingstone llega al lago; 1891=Protectorado británico; 1964=Independencia; 1994=Primeras elecciones multipartidistas
+l: Lago Malaui@40; Monte Mulanje@13; Arte rupestre de Chongoni@5; Parque nacional de Liwonde@12; Meseta de Nyika@18
+p: Tabaco; Té; Azúcar; Macadamia; Uranio
+a: Jack Mapanje=poeta; Samson Kambalu=artista
+i: William Kamkwamba=construyó un molino de viento con chatarra a los 14 años
+# ZM
+h: Se llamó Rodesia del Norte hasta su independencia en 1964. El cobre sostiene su economía. Comparte con Zimbabue las cataratas Victoria, que los locales llaman «el humo que truena».
+t: 1855=Livingstone ve las cataratas; 1964=Independencia; 1991=Fin del partido único
+l: Cataratas Victoria@3; Parque nacional de Luangwa del Sur@16; Parque nacional del Bajo Zambeze@14; Cataratas Kalambo@1.6; Lago Kariba@40
+p: Cobre; Cobalto; Esmeralda; Maíz; Tabaco
+a: Namwali Serpell=novelista; Sampa the Great=rapera; Henry Tayali=pintor
+i:
+# ZW
+h: La Gran Zimbabue, levantada sin mortero desde el siglo XI, dio nombre al país. Fue Rodesia, gobernada por una minoría blanca, hasta 1980. En 2008 sufrió una de las peores hiperinflaciones de la historia.
+t: 1100=Crece la Gran Zimbabue; 1890=Llegan los colonos de Rhodes; 1980=Independencia; 2008=Hiperinflación; 2017=Cae Robert Mugabe
+l: Gran Zimbabue@1.4; Cataratas Victoria@3; Parque nacional de Mana Pools@12; Montes Matobo|Colinas de Matobo@8; Parque nacional de Hwange@24
+p: Oro; Platino; Tabaco; Litio; Diamante; Cromo
+a: Doris Lessing=novelista criada en el país, Nobel 2007; Thomas Mapfumo=músico; Tsitsi Dangarembga=novelista; Oliver Mtukudzi=músico; Dambudzo Marechera=novelista
+i:
+# BW
+h: Era de los países más pobres del mundo al independizarse en 1966. Un año después halló diamantes y los administró bien. El Okavango es un río que muere en el desierto y lo llena de vida.
+t: 1885=Protectorado británico; 1966=Independencia; 1967=Se descubren diamantes
+l: Delta del Okavango@40; Tsodilo@4; Parque nacional de Chobe@14; Salar de Makgadikgadi|Salares de Makgadikgadi@40; Isla Kubu@3
+p: Diamante; Carne; Cobre; Sal
+a: Bessie Head=novelista; Unity Dow=novelista y jueza
+i:
+# NA
+h: Alemania la colonizó en 1884 y cometió contra los herero y los nama el primer genocidio del siglo XX. Sudáfrica la administró hasta 1990. Su desierto, el Namib, es quizá el más antiguo del mundo.
+t: 1884=Colonia alemana; 1904=Comienza el genocidio herero y nama; 1990=Independencia de Sudáfrica
+l: Sossusvlei@7; Parque nacional de Etosha@30; Cañón del río Fish@13; Costa de los Esqueletos@24; Twyfelfontein@1.6; Kolmanskop@1.2; Swakopmund@4
+p: Diamante; Uranio; Pescado; Carne; Oro; Uva
+a: John Muafangejo=grabador; Neshani Andreas=novelista
+i:
+# ZA
+h: Aquí vivió parte de los primeros humanos modernos. Holandeses y británicos se disputaron el Cabo y luego su oro y sus diamantes. El apartheid separó por ley a las personas según su raza hasta que Nelson Mandela ganó la presidencia en 1994. Tiene doce lenguas oficiales.
+t: 1652=Los holandeses fundan Ciudad del Cabo; 1886=Fiebre del oro en Johannesburgo; 1948=Se impone el apartheid; 1990=Mandela sale de prisión; 1994=Primeras elecciones libres
+l: Montaña de la Mesa@6; Parque nacional Kruger@24; Isla Robben@3; Cabo de Buena Esperanza@4; Cañón del río Blyde@8; Drakensberg@14; Cuna de la Humanidad@4; Bo-Kaap@1
+p: Platino; Oro; Automóvil; Carbón; Vino; Naranja; Diamante; Manganeso
+a: Nadine Gordimer=novelista, Nobel 1991; J. M. Coetzee=novelista, Nobel 2003; Miriam Makeba=cantante de «Pata Pata»; William Kentridge=artista visual; Hugh Masekela=trompetista; J. R. R. Tolkien=autor nacido en Bloemfontein; Trevor Noah=comediante
+i: Christiaan Barnard=primer trasplante de corazón humano; Allan McLeod Cormack=tomografía computarizada, Nobel 1979; Elon Musk=empresario de cohetes y autos eléctricos, nacido en Pretoria; Mark Shuttleworth=fundador de Ubuntu; Sydney Brenner=biología molecular, Nobel 2002
+# LS
+h: Es un reino de montaña rodeado por completo por Sudáfrica, y el único país del mundo con todo su territorio a más de mil metros de altitud. El rey Moshoeshoe I lo fundó resistiendo desde una meseta. Es independiente desde 1966.
+t: 1824=Moshoeshoe I se instala en Thaba Bosiu; 1868=Protectorado británico; 1966=Independencia
+l: Cataratas Maletsunyane@1.6; Thaba Bosiu@2; Sani Pass|Paso Sani@4; Presa Katse@4; Parque nacional Sehlabathebe@7
+p: Textil; Diamante; Lana; Agua; Mohair
+a: Thomas Mofolo=novelista de «Chaka»; Lemohang Jeremiah Mosese=director de cine
+i:
+# SZ
+h: Es una de las últimas monarquías absolutas del mundo. Fue protectorado británico hasta 1968. En 2018 su rey le devolvió el nombre de Esuatini, «tierra de los suazis».
+t: 1750=Se establece el reino; 1968=Independencia; 2018=Adopta el nombre de Esuatini
+l: Santuario de Vida Silvestre de Mlilwane|Mlilwane@3; Sibebe@3; Parque nacional real de Hlane|Parque Hlane@8; Mantenga|Cascada Mantenga@1.4
+p: Azúcar; Madera; Textil; Concentrado|Concentrado de refrescos; Cítrico
+a:
+i:
+# AO
+h: El reino de Kongo comerciaba con Portugal desde el siglo XV. De sus puertos salieron millones de personas esclavizadas hacia América. Se independizó en 1975 y vivió una guerra civil hasta 2002.
+t: 1483=Los portugueses llegan al Congo; 1624=Njinga llega al trono de Ndongo; 1975=Independencia; 2002=Termina la guerra civil
+l: Cataratas de Kalandula@1.8; Mussulo|Isla de Mussulo@7; Tundavala@4; Mbanza Congo@2; Fortaleza de San Miguel de Luanda|Fortaleza de São Miguel@1; Parque nacional de Quiçama|Parque nacional de Kissama@16
+p: Petróleo; Diamante; Gas natural; Café; Pescado
+a: Pepetela=novelista; José Eduardo Agualusa=novelista; Bonga=cantante; Ondjaki=escritor
+i:
+# CD
+h: Leopoldo II de Bélgica la explotó como propiedad privada y causó millones de muertes. Se independizó en 1960 y su líder Patrice Lumumba fue asesinado meses después. Tiene la segunda selva más grande del mundo y la mayoría del cobalto que usan las baterías.
+t: 1390=Surge el reino del Congo; 1885=Estado Libre de Leopoldo II; 1960=Independencia; 1965=Mobutu toma el poder; 1998=Segunda guerra del Congo
+l: Parque nacional Virunga@22; Nyiragongo@8; Parque nacional de Kahuzi-Biega@13; Parque nacional de Salonga@30; Kinshasa@9; Cataratas Boyoma|Cataratas Boyoma@4
+p: Cobalto; Cobre; Diamante; Oro; Coltán; Café
+a: Papa Wemba=cantante de rumba y soukous; Chéri Samba=pintor; Franco Luambo=guitarrista; Fally Ipupa=cantante; Sony Labou Tansi=escritor nacido en Kimwenza; Koffi Olomide=cantante
+i: Jean-Jacques Muyembe-Tamfum=codescubridor del virus del Ébola
+# CG
+h: Brazzaville y Kinshasa, una frente a la otra, son de las capitales más cercanas del mundo. Fue centro del África Ecuatorial Francesa y capital de la Francia Libre. Es independiente desde 1960.
+t: 1880=Brazza firma un tratado con el rey Makoko; 1940=Capital de la Francia Libre; 1960=Independencia
+l: Parque nacional de Nouabalé-Ndoki@16; Parque nacional de Odzala|Parque de Odzala@18; Basílica de Santa Ana del Congo|Basílica de Santa Ana@0.9; Brazzaville@5
+p: Petróleo; Madera; Cobre; Azúcar
+a: Alain Mabanckou=novelista; Emmanuel Dongala=novelista; Tchicaya U Tam'si=poeta
+i:
+# GA
+h: Casi nueve décimas partes de su territorio son selva. Francia fundó Libreville con esclavizados liberados. Es independiente desde 1960 y una misma familia gobernó de 1967 a 2023.
+t: 1849=Se funda Libreville; 1913=Albert Schweitzer abre su hospital en Lambaréné; 1960=Independencia; 2023=Un golpe acaba con los Bongo
+l: Parque nacional de Loango@14; Parque nacional de Lopé|Parque de Lopé@14; Parque nacional de Ivindo@14; Lambaréné@4; Libreville@5
+p: Petróleo; Manganeso; Madera; Aceite de palma
+a: Pierre Akendengué=cantautor; Patience Dabany=cantante
+i: Albert Schweitzer=médico, Nobel de la Paz 1952, trabajó en Lambaréné
+# GQ
+h: Es el único país africano donde el español es lengua oficial. Fue colonia española hasta 1968. El petróleo lo enriqueció, pero gran parte de la población sigue en la pobreza. Su presidente gobierna desde 1979.
+t: 1472=Fernando Poo llega a la isla de Bioko; 1778=Pasa a España; 1968=Independencia; 1996=Empieza la producción de petróleo
+l: Catedral de Santa Isabel (Malabo)|Catedral de Malabo@0.9; Pico Basilé@11; Isla de Bioko@40; Annobón@6; Corisco@5
+p: Petróleo; Gas natural; Madera; Cacao
+a: Donato Ndongo-Bidyogo=novelista; Leandro Mbomio Nsue=escultor; María Nsue Angüe=novelista de «Ekomo»; Buika=cantante de familia ecuatoguineana
+i:
+# ST
+h: Las islas estaban deshabitadas cuando llegaron los portugueses hacia 1470. Llegó a ser el mayor productor de cacao del mundo. Está casi sobre el ecuador y es independiente desde 1975.
+t: 1470=Llegan los portugueses; 1908=Primer productor mundial de cacao; 1975=Independencia
+l: Pico Cão Grande@3; Isla de Príncipe|Isla del Príncipe@16; Ilhéu das Rolas|Islote de las Rolas@3; Fuerte de San Sebastián (Santo Tomé)|Fuerte de San Sebastián@0.9
+p: Cacao; Café; Aceite de palma; Pescado; Coco
+a: Almada Negreiros=artista modernista nacido en Santo Tomé; Alda do Espírito Santo=poeta
+i:
+# CM
+h: Los portugueses llamaron «río de los camarones» al Wouri y de ahí viene su nombre. Fue alemana y luego se repartió entre Francia y el Reino Unido. Habla más de 250 lenguas y tiene paisajes de casi toda África.
+t: 1472=Llegan los portugueses; 1884=Colonia alemana; 1960=Independencia; 1961=Se unen las dos zonas
+l: Monte Camerún@18; Parque nacional de Waza@14; Lago Nyos@4; Palacio de los sultanes de Bamun|Palacio de Foumban@0.9; Kribi|Cascadas de Lobé, Kribi@3; Reserva de fauna de Dja@22
+p: Petróleo; Cacao; Madera; Café; Banano; Algodón
+a: Manu Dibango=saxofonista de «Soul Makossa»; Mongo Beti=novelista; Ferdinand Oyono=novelista; Calixthe Beyala=novelista; Francis Bebey=músico y escritor
+i: Arthur Zang=tableta médica Cardiopad
+# CF
+h: Francia la explotó como Ubangui-Chari. Independiente desde 1960, en 1976 Bokassa se coronó emperador. Vive conflictos armados desde 2012. Sus selvas albergan elefantes y gorilas.
+t: 1903=Colonia francesa; 1960=Independencia; 1976=Bokassa proclama el imperio; 2013=Guerra civil
+l: Reserva especial de Dzanga-Sangha|Dzanga-Sangha@14; Parque nacional Manovo-Gounda Saint Floris@22; Bangui@5
+p: Diamante; Madera; Oro; Algodón; Café
+a: Barthélemy Boganda=padre de la independencia
+i:
+# NG
+h: Los bronces de Ife y Benín son de lo mejor del arte mundial. Es el país más poblado de África y reúne más de 500 lenguas. Nollywood, su industria de cine, es de las que más películas produce.
+t: 500 a. C.=Cultura nok; 1300=Esplendor de Ife; 1897=Los británicos saquean Benín; 1960=Independencia; 1967=Guerra de Biafra
+l: Zuma Rock|Roca Zuma@3; Bosque Sagrado de Osun-Osogbo|Bosque sagrado de Osun-Osogbo@1.6; Lagos (Nigeria)|Lagos@9; Parque nacional Yankari@14; Roca Olumo@1.2; Paisaje cultural de Sukur@3
+p: Petróleo; Gas natural; Cacao; Ñame; Sésamo; Mandioca; Cine
+a: Wole Soyinka=dramaturgo, Nobel de Literatura 1986; Chinua Achebe=autor de «Todo se desmorona»; Fela Kuti=creador del afrobeat; Chimamanda Ngozi Adichie=novelista de «Americanah»; Burna Boy=cantante; Ben Enwonwu=pintor y escultor
+i: Philip Emeagwali=computación en paralelo; Jelani Aliyu=diseñador de automóviles
+# BJ
+h: El reino de Dahomey tuvo un cuerpo de guerreras conocido como las amazonas. Uidá fue uno de los mayores puertos de la trata de esclavos. Aquí nació el vudú, que hoy es religión reconocida.
+t: 1600=Nace el reino de Dahomey; 1894=Conquista francesa; 1960=Independencia; 1975=Cambia su nombre a Benín
+l: Ganvié@2.5; Palacios reales de Abomey@1.2; Puerta del No Retorno (Uidá)|Puerta del No Retorno@1; Parque nacional Pendjari@16; Cotonú@5
+p: Algodón; Anacardo; Piña; Manteca de karité; Aceite de palma
+a: Angélique Kidjo=cantante; Romuald Hazoumè=artista visual; Paulin Hountondji=filósofo
+i:
+# TG
+h: Fue colonia alemana y luego se dividió entre franceses y británicos. Es independiente desde 1960 y la misma familia gobierna desde 1967. Los batammariba construyen casas de barro en forma de torre.
+t: 1884=Protectorado alemán; 1960=Independencia; 1967=Eyadéma toma el poder
+l: Koutammakou@4; Lomé@5; Monte Agou@6; Parque nacional Fazao Malfakassa@14
+p: Fosfato; Algodón; Cemento; Café; Cacao
+a: Bella Bellow=cantante; Kossi Efoui=escritor; King Mensah=cantante
+i:
+# GH
+h: El Imperio asante brilló con su oro. De castillos como Elmina salieron miles de personas esclavizadas. En 1957 fue el primer país del África subsahariana en independizarse de una colonia europea.
+t: 1482=Portugal construye Elmina; 1701=Se consolida el Imperio asante; 1957=Independencia; 1992=Constitución democrática
+l: Castillo de Elmina@1; Castillo de Cape Coast|Castillo de Costa del Cabo@1; Parque nacional de Kakum@6; Lago Volta@50; Parque nacional de Mole@16; Mausoleo de Kwame Nkrumah|Memorial de Kwame Nkrumah@0.9
+p: Oro; Cacao; Petróleo; Anacardo; Kente; Manganeso
+a: El Anatsui=escultor de tapas metálicas; Ama Ata Aidoo=escritora; James Barnor=fotógrafo; E. T. Mensah=rey del highlife; Ayi Kwei Armah=novelista
+i: Francis Allotey=física de rayos X blandos; Thomas Mensah (ingeniero)|Thomas Mensah=fabricación de fibra óptica
+# CI
+h: Su nombre recuerda el comercio de marfil. Independiente de Francia desde 1960, prosperó con el cacao y sufrió dos guerras civiles entre 2002 y 2011. En Yamusukro tiene una de las iglesias más grandes del mundo.
+t: 1893=Colonia francesa; 1960=Independencia; 1990=Se consagra la basílica de Yamusukro; 2011=Termina la segunda guerra civil
+l: Basílica de Nuestra Señora de la Paz de Yamusukro@1.3; Grand-Bassam@2.5; Parque nacional de Taï@16; Parque nacional de Comoé@22; Abiyán@6
+p: Cacao; Caucho; Anacardo; Oro; Petróleo; Café; Banano
+a: Alpha Blondy=cantante de reggae; Bernard Dadié=escritor; Frédéric Bruly Bouabré=artista e inventor de un alfabeto; Ahmadou Kourouma=novelista; Tiken Jah Fakoly=cantante de reggae
+i:
+# LR
+h: La fundaron en 1822 afroamericanos libres llegados de Estados Unidos y es república desde 1847, la más antigua de África. Sufrió dos guerras civiles entre 1989 y 2003. Ellen Johnson Sirleaf fue la primera presidenta electa del continente.
+t: 1822=Llegan los primeros colonos; 1847=Independencia; 1989=Primera guerra civil; 2006=Asume Ellen Johnson Sirleaf
+l: Monrovia@5; Parque nacional de Sapo@16; Robertsport@4; Monte Nimba@11
+p: Hierro; Caucho; Oro; Diamante; Barco|Registro de barcos
+a: Bai T. Moore=poeta y novelista
+i:
+# SL
+h: Freetown fue fundada en 1792 para personas liberadas de la esclavitud. Se independizó en 1961 y vivió una guerra civil alimentada por los diamantes entre 1991 y 2002.
+t: 1792=Se funda Freetown; 1827=Nace el Fourah Bay College; 1961=Independencia; 2002=Termina la guerra civil
+l: Isla Bunce@1.4; Santuario de chimpancés de Tacugama|Santuario de chimpancés Tacugama@2; Freetown@6; Isla de Tiwai|Isla Tiwai@5; Islas Banana@6
+p: Diamante; Hierro; Titanio|Rutilo; Cacao; Bauxita; Café
+a: Ishmael Beah=autor de «Un largo camino»; Aminatta Forna=novelista; Idris Elba=actor de padre sierraleonés
+i:
+# GN
+h: En 1958 fue la única colonia que votó no a seguir unida a Francia, y se independizó de inmediato. Tiene las mayores reservas de bauxita del mundo. De sus montañas nacen los ríos Níger, Senegal y Gambia.
+t: 1891=Colonia francesa; 1958=Independencia; 1984=Muere Sékou Touré; 2021=Golpe de Estado
+l: Fouta Djallon|Macizo de Futa Yallon@24; Reserva natural integral del Monte Nimba|Monte Nimba@11; Islas de Los@9; Conakri@6
+p: Bauxita; Oro; Diamante; Hierro; Café
+a: Mory Kanté=cantante de «Yéké Yéké»; Camara Laye=novelista de «El niño africano»; Bembeya Jazz National=orquesta; Tierno Monénembo=novelista
+i:
+# GW
+h: Amílcar Cabral lideró la lucha contra Portugal y fue asesinado antes de ver la independencia, declarada en 1973. Su archipiélago de las Bijagós conserva sociedades donde las mujeres eligen marido.
+t: 1446=Llegan los portugueses; 1973=Declara su independencia; 1974=Portugal la reconoce
+l: Archipiélago de las Bijagós|Islas Bijagós@40; Bisáu@4; Bolama@4; Parque natural de los Manglares del Río Cacheu|Manglares de Cacheu@14
+p: Anacardo; Pescado; Camarón; Cacahuete
+a: Flora Gomes=director de cine; Manecas Costa=músico
+i:
+# SN
+h: De la isla de Gorea salieron personas esclavizadas hacia América. Dakar fue capital del África Occidental Francesa. Su primer presidente, Senghor, era poeta. Nunca ha sufrido un golpe de Estado.
+t: 1444=Los portugueses llegan a Gorea; 1659=Se funda San Luis; 1960=Independencia; 2000=Primera alternancia democrática
+l: Isla de Gorea@1.4; Monumento al Renacimiento Africano@1; Lago Rosa@3; San Luis (Senegal)|San Luis@2.5; Gran Mezquita de Touba@1; Parque nacional de Niokolo-Koba@20
+p: Pescado; Cacahuete; Oro; Fosfato; Petróleo; Mango
+a: Léopold Sédar Senghor=poeta y presidente; Youssou N'Dour=cantante; Ousmane Sembène=padre del cine africano; Mariama Bâ=novelista de «Mi carta más larga»; Ousmane Sow=escultor; Akon=cantante de familia senegalesa
+i: Cheikh Anta Diop=físico e historiador
+# GM
+h: Es el país más pequeño de África continental: una franja a cada lado del río Gambia. Alex Haley situó aquí el origen de «Raíces». Se independizó del Reino Unido en 1965.
+t: 1816=Los británicos fundan Bathurst; 1965=Independencia; 2017=Yahya Jammeh deja el poder
+l: Isla Kunta Kinteh@1.2; Círculos megalíticos de Senegambia|Círculos de piedra de Wassu@1.2; Banjul@3; Reserva de Abuko|Reserva de Abuko@2
+p: Cacahuete; Pescado; Anacardo; Turismo
+a: Foday Musa Suso=músico de kora; Lenrie Peters=poeta; Jaliba Kuyateh=músico de kora
+i:
+# CV
+h: Archipiélago deshabitado hasta 1462, fue escala de la trata de esclavos y cuna de una de las primeras sociedades criollas. Se independizó en 1975. Hay más caboverdianos fuera que dentro del país.
+t: 1462=Se funda Ribeira Grande; 1975=Independencia; 1991=Primeras elecciones multipartidistas
+l: Pico do Fogo@11; Cidade Velha@1.4; Santa María (Cabo Verde)|Playa de Santa María@3; Mindelo@2.5; Santo Antão (Cabo Verde)|Santo Antão@24
+p: Atún; Calzado; Café; Grogue; Turismo
+a: Cesária Évora=cantante de morna; Germano Almeida=novelista; Tito Paris=músico; Mayra Andrade=cantante
+i: Roberto Duarte Silva=químico
+# BF
+h: Los reinos mossi dominaron la región durante siglos. Thomas Sankara le cambió el nombre en 1984 por «tierra de personas íntegras». Uagadugú acoge el mayor festival de cine de África.
+t: 1896=Conquista francesa; 1960=Independencia; 1984=Adopta el nombre de Burkina Faso; 1987=Asesinan a Sankara
+l: Ruinas de Loropéni@1; Picos de Sindou|Picos de Sindou@2.5; Gran Mezquita de Bobo-Dioulasso@0.9; Cascadas de Karfiguéla|Cascadas de Banfora@1.4; Uagadugú@5
+p: Oro; Algodón; Manteca de karité; Sésamo; Ganado
+a: Idrissa Ouédraogo=director de cine; Francis Kéré=arquitecto, premio Pritzker 2022; Gaston Kaboré=director de cine
+i: Yacouba Sawadogo=agricultor que frenó el desierto
+# MG
+h: Sus primeros pobladores llegaron en canoa desde Borneo hace más de mil años. Se separó de la India hace unos 88 millones de años, por eso nueve de cada diez de sus plantas y animales no existen en otro lugar. Fue colonia francesa hasta 1960.
+t: 500=Llegan navegantes de Borneo; 1810=Radama I unifica el reino; 1896=Colonia francesa; 1960=Independencia
+l: Avenida de los Baobabs@1.2; Tsingy de Bemaraha|Tsingy de Bemaraha@4; Parque nacional de Isalo|Parque nacional Isalo@8; Nosy Be@16; Palacio real de Antananarivo|Rova de Antananarivo@1; Parque nacional de Andasibe-Mantadia@8
+p: Vainilla; Níquel; Clavo de olor; Café; Zafiro; Lichi; Textil
+a: Jean-Joseph Rabearivelo=poeta; Rakoto Frah=flautista; Jaojoby=rey del salegy; Raharimanana=escritor
+i: Albert Rakoto Ratsimamanga=bioquímico de plantas medicinales
+# MU
+h: Aquí vivió el dodo, extinguido en el siglo XVII. Fue holandesa, francesa y británica, y se pobló con esclavizados africanos y trabajadores indios. Es independiente desde 1968 y tiene uno de los ingresos más altos de África.
+t: 1638=Se instalan los holandeses; 1715=La toma Francia; 1810=Pasa a los británicos; 1968=Independencia
+l: Le Morne Brabant@4; Chamarel|Tierra de los Siete Colores, Chamarel@1.6; Aapravasi Ghat@0.9; Grand Bassin@1.4; Port-Louis@3
+p: Azúcar; Textil; Atún; Ron; Servicios financieros
+a: Malcolm de Chazal=escritor y pintor; Kaya (músico)|Kaya=creador del seggae; Nathacha Appanah=novelista
+i: Ameenah Gurib-Fakim=bióloga y expresidenta
+# SC
+h: Eran islas deshabitadas hasta que las ocupó Francia en 1770. Se independizó del Reino Unido en 1976. Son 115 islas, y en una crece el coco de mar, la semilla más grande del mundo.
+t: 1770=Primer asentamiento francés; 1814=Pasa a los británicos; 1976=Independencia
+l: Anse Source d'Argent@1.4; Valle de Mai|Valle de Mai@2; Aldabra@22; Praslin@9; Victoria (Seychelles)|Victoria@2.5
+p: Atún; Coco; Canela; Turismo
+a: Jean-Marc Volcy=músico
+i:
+# KM
+h: Mercaderes árabes, persas y africanos poblaron estas islas volcánicas. Tres se independizaron de Francia en 1975 y la cuarta, Mayotte, siguió siendo francesa. Produce buena parte del ylang-ylang que usan los perfumes.
+t: 1841=Francia compra Mayotte; 1975=Independencia; 2001=Se convierte en Unión de las Comoras
+l: Karthala@12; Moroni (Comoras)|Moroni@2.5; Mohéli@14; Mutsamudu@2
+p: Ylang-ylang; Clavo de olor; Vainilla; Pescado
+a: Salim Hatubou=escritor; Nawal (cantante)|Nawal=cantautora
+i:
+# SH
+h: Napoleón murió aquí desterrado en 1821. Comprende además Ascensión y Tristán de Acuña, la isla habitada más remota del mundo. Es territorio británico de ultramar.
+t: 1502=La descubre Portugal; 1815=Llega Napoleón desterrado; 2017=Primer vuelo comercial
+l: Longwood House|Longwood, casa de Napoleón@0.9; Escalera de Jacob (Santa Elena)|Escalera de Jacob@0.9; Tristán de Acuña@10; Isla Ascensión@11
+p: Café; Pescado; Sello postal
+a:
+i:
