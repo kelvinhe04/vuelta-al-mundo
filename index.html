@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vuelta al mundo</title>
+  <meta name="description" content="Un globo terráqueo realista: toca un país y conoce sus lugares, su historia, lo que produce, sus artistas y sus inventores. Baja hasta el suelo y mira cada sitio en fotos y en 360°.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vuelta al mundo">
+  <meta property="og:description" content="Un globo terráqueo realista para explorar los países: lugares, historia, productos, artistas e inventores.">
+  <meta property="og:image" content="https://kelvinhe04.github.io/vuelta-al-mundo/portada.jpg">
+  <meta property="og:url" content="https://kelvinhe04.github.io/vuelta-al-mundo/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="icono.svg" type="image/svg+xml">
+  <link rel="preload" href="texturas/dia-4k.webp" as="fetch" crossorigin>
+  <link rel="preconnect" href="https://services.arcgisonline.com" crossorigin>
+  <script type="module" crossorigin src="./assets/index-Cq7IREFK.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-WrE75dQK.css">
+</head>
+<body class="cargando">
+  <canvas id="globo" tabindex="0" aria-label="Globo terráqueo. Usa las flechas para girar, más y menos para acercar, y Enter para abrir el país del centro."></canvas>
+  <div id="rotulos" aria-hidden="true"></div>
+  <div id="pines"></div>
+
+  <header id="inicio">
+    <h1><button id="marca" type="button">Vuelta al mundo</button></h1>
+    <p id="ayuda">Toca un país o acércate a él</p>
+    <form id="buscador" role="search">
+      <input id="busca" type="search" autocomplete="off" spellcheck="false" placeholder="Busca un país o un lugar" aria-label="Busca un país o un lugar" role="combobox" aria-expanded="false" aria-controls="resultados">
+      <ul id="resultados" role="listbox" hidden></ul>
+    </form>
+  </header>
+
+  <section id="sugerencias" aria-label="Lugares para empezar"></section>
+
+  <div id="mandos">
+    <button id="azar" type="button">Llévame a otro lugar</button>
+    <button id="sol" type="button" aria-pressed="false" title="Muestra dónde es de día y de noche ahora mismo">Sol en vivo</button>
+    <button id="nubes" type="button" aria-pressed="true">Nubes</button>
+    <span><button id="mas" type="button" aria-label="Acercar">+</button><button id="menos" type="button" aria-label="Alejar">−</button></span>
+  </div>
+
+  <aside id="hoja" aria-label="Ficha del país" hidden></aside>
+  <dialog id="visor"></dialog>
+
+  <p id="fuente"></p>
+  <div id="carga" role="status"><p>Preparando el globo</p><i></i></div>
+  <noscript>Esta página necesita JavaScript para mostrar el globo.</noscript>
+</body>
+</html>
