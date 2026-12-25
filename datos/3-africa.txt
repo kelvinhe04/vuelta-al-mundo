@@ -106,7 +106,7 @@ i:
 # SO
 h: Sus puertos comerciaban con Egipto, Roma y China. Nació en 1960 al unirse las colonias británica e italiana. El Estado colapsó en 1991 y desde 2012 intenta reconstruirse. Tiene la costa más larga de África continental.
 t: 1331=Ibn Battuta visita Mogadiscio; 1960=Independencia; 1991=Colapsa el Estado; 2012=Nuevo gobierno federal
-l: Mogadiscio@5; Isla de Socotra|Cabo Guardafui@12; Playa de Lido (Mogadiscio)|Playa de Lido@1.6
+l: Mogadiscio@5; Cabo Guardafui@12; Playa de Lido (Mogadiscio)|Playa de Lido@1.6
 p: Ganado; Banano; Incienso; Pescado; Mirra
 a: Nuruddin Farah=novelista; Iman (modelo)|Iman=modelo y empresaria; K'naan=cantante de «Wavin' Flag»; Waris Dirie=escritora y activista
 i:

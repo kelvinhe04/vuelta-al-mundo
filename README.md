@@ -48,13 +48,15 @@ Cada país está en `datos/*.txt`: lugares, historia, productos, artistas e inve
 | `datos/coordenadas.json` | Coordenadas escritas a mano |
 | `datos/ajustes.json` | Capital, idiomas, moneda o población corregidos |
 | `datos/textos.json` | Descripciones propias de lugares sin artículo en español |
+| `datos/fotos.json` | Foto elegida a mano cuando la automática no sirve |
+| `datos/miradores.json` | Punto y dirección desde donde se abre la vista de calle |
 | `datos/calle.json` | Lugares con vista de calle, según `npm run calle` |
 
 ## Límites
 
 - Las imágenes de cerca vienen de los servidores de Esri y el relieve de AWS: hace falta internet, y el detalle cambia según la zona.
 - La historia, los productos y las personas son una selección breve, no una lista completa.
-- Las fronteras vienen de Natural Earth. Crimea se dibuja como parte de Ucrania, según las Naciones Unidas. No expresan una posición sobre territorios en disputa.
+- Las fronteras vienen de Natural Earth. Crimea se dibuja como parte de Ucrania y el Sahara Occidental como un territorio aparte, según las Naciones Unidas. No expresan una posición sobre territorios en disputa.
 
 ## Créditos y licencias
 

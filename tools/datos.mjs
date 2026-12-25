@@ -50,11 +50,14 @@ const frases = (t) => {
   return o.trim();
 };
 if (!rapido) {
-  const tit = [...new Set(lugares.map(({ x }) => Q[x.q]?.w.es).filter(Boolean))].sort();
-  await Promise.all(lotes(tit, 20).map(async (l) => {
+  // Resúmenes guardados título por título: un cambio pequeño solo consulta lo nuevo
+  const resumen = lee('.cache/resumen.json'), tit = [...new Set(lugares.map(({ x }) => Q[x.q]?.w.es).filter(Boolean))];
+  await Promise.all(lotes(tit.filter((t) => !(t in resumen)).sort(), 20).map(async (l) => {
     const d = (await api('es.wikipedia.org', { action: 'query', prop: 'extracts', exintro: 1, explaintext: 1, exlimit: 20, redirects: 1, titles: l.join('|') })).query, m = Object.fromEntries([...(d.normalized || []), ...(d.redirects || [])].map((r) => [r.from, r.to])), g = Object.fromEntries(d.pages.map((y) => [y.title, y.extract]));
-    for (const t of l) { let a = t; for (let i = 0; i < 3 && m[a]; i++) a = m[a]; if (g[a]) textos[t] = frases(g[a]); }
+    for (const t of l) { let a = t; for (let i = 0; i < 3 && m[a]; i++) a = m[a]; resumen[t] = g[a] || ''; }
   }));
+  writeFileSync('.cache/resumen.json', JSON.stringify(resumen));
+  for (const t of tit) if (resumen[t]) textos[t] = frases(resumen[t]);
 }
 
 /* 4. Fotos: la principal y las del artículo, con autor y licencia */

@@ -2,7 +2,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { topology } from 'topojson-server';
 import { presimplify, simplify } from 'topojson-simplify';
-import { feature, quantize } from 'topojson-client';
+import { feature, mergeArcs, quantize } from 'topojson-client';
 import { leerFichas } from './fichas.mjs';
 
 const lee = (f) => JSON.parse(readFileSync('originales/' + f)).features;
@@ -16,6 +16,15 @@ function reunir(feats) {
   for (const f of feats) { const c = codigo(f.properties); if (!P[c]) continue; (m[c] ??= []).push(...polis(f.geometry)); if (!props[c] || f.properties.ADM0_A3 === f.properties.SOV_A3 || ['CYN'].includes(c)) props[c] ??= f.properties; }
   // Natural Earth dibuja Crimea según el control de hecho; la ONU la reconoce como parte de Ucrania
   const i = m.RU.findIndex((p) => dentro(p[0], 34.3, 45.2)); if (i >= 0) m.UA.push(...m.RU.splice(i, 1));
+  // Lo mismo con el Sahara Occidental: la ONU lo lista como territorio aparte, con frontera en el paralelo 27° 40'
+  const L = 27.6666, corta = (r, sur) => { const o = [], q = (p) => sur ? p[1] <= L : p[1] >= L; for (let k = 0; k < r.length - 1; k++) { const a = r[k], b = r[k + 1]; if (q(a)) o.push(a); if (q(a) !== q(b)) o.push([a[0] + (b[0] - a[0]) * (L - a[1]) / (b[1] - a[1]), L]); } if (o.length) o.push(o[0]); return o; };
+  const k = m.MA.findIndex((p) => dentro(p[0], -13, 26)); // tierra adentro, al sur de El Aaiún
+  if (k >= 0) {
+    const r = m.MA[k][0].map(([x, y]) => [x, Math.abs(y - L) < .004 ? L : y]), franja = m.EH.map((p) => p.map((a) => a.map(([x, y]) => [x, Math.abs(y - L) < .004 ? L : y])));
+    m.MA[k] = [corta(r, false)];
+    const t = topology({ s: { type: 'GeometryCollection', geometries: [[corta(r, true)], ...franja].map((c) => ({ type: 'Polygon', coordinates: c })) } });
+    m.EH = feature(t, mergeArcs(t, t.objects.s.geometries)).geometry.coordinates;
+  }
   return { m, props };
 }
 const A = reunir(lee('ne_50m_admin_0_countries.geojson')), B = reunir(lee('ne_10m_admin_0_countries.geojson'));

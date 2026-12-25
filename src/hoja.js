@@ -32,7 +32,7 @@ const asa = () => {
 // Una foto que no carga deja su espacio en color, sin el ícono roto
 hoja.addEventListener('error', (e) => { if (e.target.tagName === 'IMG') e.target.style.visibility = 'hidden'; }, true);
 // Sin foto libre, el sello muestra el lugar desde el satélite
-const desdeArriba = ({ c0: [a, o], km }) => { const z = Math.max(9, Math.min(16, Math.round(17.4 - Math.log2(km)))), n = 2 ** z, r = a * Math.PI / 180; return `https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${Math.floor((1 - Math.asinh(Math.tan(r)) / Math.PI) / 2 * n)}/${Math.floor((o + 180) / 360 * n)}`; };
+const desdeArriba = ({ c0: [a, o], km }) => { const z = Math.max(9, Math.min(16, Math.round(16 - Math.log2(km)))), n = 2 ** z, r = a * Math.PI / 180; return `https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${Math.floor((1 - Math.asinh(Math.tan(r)) / Math.PI) / 2 * n)}/${Math.floor((o + 180) / 360 * n)}`; };
 const equis = (acc) => h('button', { type: 'button', class: 'equis', onclick: acc.cerrar }, 'Cerrar');
 const retrato = (x) => x.m ? h('img', { src: x.m, alt: '', loading: 'lazy', width: 74, height: 88 }) : h('span', { class: 'vacio', 'aria-hidden': 'true' }, x.n.split(' ').map((p) => p[0]).slice(0, 2).join(''));
 

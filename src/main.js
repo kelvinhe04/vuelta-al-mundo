@@ -22,9 +22,9 @@ function encajar() {
 const libre = () => movil.matches && !$('#hoja').hidden ? [innerWidth, innerHeight * .46] : [innerWidth - ($('#hoja').hidden || movil.matches ? 0 : $('#hoja').clientWidth), innerHeight];
 
 function encuadre(p) {
-  const [x0, y0, x1, y1] = p.b, la = (y0 + y1) / 2, lo = (x0 + x1) / 2, w = (x1 - x0) * Math.cos(la * RAD) * RAD, a = (y1 - y0) * RAD, [W, H] = libre();
-  const tam = Math.max(a / Math.min(1, H / innerHeight), w * innerHeight / W, 28 * KM);
-  return { lat: Math.max(-78, Math.min(78, la)), lon: lo, dist: Math.max(60 * KM, Math.min(1.9, tam * 1.12 / (2 * Math.tan(18 * RAD)) * (1 + tam * .12))) };
+  const [x0, y0, x1, y1] = p.b, la = (y0 + y1) / 2, lo = (x0 + x1) / 2, w = (x1 - x0) * Math.cos(la * RAD) * RAD, a = (y1 - y0) * RAD, [W, H] = libre(), min = Math.max(3.5, Math.min(28, Math.sqrt(p.area || 1e3) * 1.6)) * KM;
+  const tam = Math.max(a / Math.min(1, H / innerHeight), w * innerHeight / W, min);
+  return { lat: Math.max(-78, Math.min(78, la)), lon: lo, dist: Math.max(5 * KM, Math.min(1.9, tam * 1.12 / (2 * Math.tan(18 * RAD)) * (1 + tam * .12))) };
 }
 
 async function abrirPais(id, { volar = true, guardar = true } = {}) {
@@ -36,7 +36,7 @@ async function abrirPais(id, { volar = true, guardar = true } = {}) {
   if (yo !== turno) return;
   pais = p; lugar = -1; omitido = null; hojaPais(p, acciones); encajar(); ponerPines(); titulo(p.n);
   if (guardar) ruta(id);
-  cont.then((x) => { if (x && yo === turno) { g.paises.elegir(x); g.focoMeta = 1; g.u.uFoco.value = Math.min(g.u.uFoco.value, .2); g.despertar(); } });
+  cont.then((x) => { if (x && yo === turno) { g.paises.elegir(x, p.b, p.l.map((q) => q.c0)); g.focoMeta = 1; g.u.uFoco.value = Math.min(g.u.uFoco.value, .2); g.despertar(); } });
   if (volar) await c.volar({ ...encuadre(p), rumbo: 0, incl: 0 });
 }
 
@@ -76,7 +76,7 @@ async function leerRuta() {
 }
 async function prepararPais(id) {
   const yo = ++turno; const p = await pedir(id); if (yo !== turno) return; pais = p; omitido = null; porZoom = false; ponerPines();
-  fetch(`datos/contornos/${id}.json`).then((r) => r.json()).then((x) => { if (pais === p) { g.paises.elegir(x); g.focoMeta = 1; g.despertar(); } }).catch(() => {});
+  fetch(`datos/contornos/${id}.json`).then((r) => r.json()).then((x) => { if (pais === p) { g.paises.elegir(x, p.b, p.l.map((q) => q.c0)); g.focoMeta = 1; g.despertar(); } }).catch(() => {});
 }
 addEventListener('popstate', leerRuta); addEventListener('hashchange', leerRuta);
 

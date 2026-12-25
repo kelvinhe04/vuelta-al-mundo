@@ -58,10 +58,19 @@ export class Paises {
     t.needsUpdate = true;
     uCaja.value.set((a + 180) / 360, (d + 90) / 180, 360 / (c - a), 180 / (d - b));
   }
-  elegir(polis) { this.pintar(this.masc, polis, this.u.uCaja, 5); }
+  // Solo entran las partes cercanas al encuadre o a algún lugar de la ficha: una isla remota dejaría al resto sin detalle
+  elegir(polis, [x0, y0, x1, y1], lugares) {
+    const lo = (x0 + x1) / 2, w = (x1 - x0) * 1.2 + .3, h = (y1 - y0) * .7 + .3;
+    const v = polis.filter((p) => p[0].some(([x, y]) => (Math.abs(giro(x - lo)) < w && y > y0 - h && y < y1 + h) || lugares.some(([a, o]) => Math.abs(a - y) < 1.5 && Math.abs(giro(o - x)) < 2.5)));
+    const l = v.length ? v : polis, ys = l.flatMap((p) => p[0].map((q) => q[1])), xs = l.flatMap((p) => p[0].map((q) => giro(q[0] - lo))), lim = (a) => a.reduce((m, q) => [Math.min(m[0], q), Math.max(m[1], q)], [1e9, -1e9]), Y = lim(ys), X = lim(xs), c = Math.cos((y0 + y1) / 2 * RAD);
+    this.pintar(this.masc, l, this.u.uCaja, 5 * Math.max(.3, Math.min(1, Math.max((x1 - x0) * c, y1 - y0) / Math.max((X[1] - X[0]) * c, Y[1] - Y[0]))));
+  }
   sobrevolar(id) {
     if (id === this.idSobre) return false; this.idSobre = id;
-    const p = id && this.lista.find((x) => x.id === id); if (p) this.pintar(this.sobre, p.polis.map((x) => x.p), this.u.uCajaS, 3); return true;
+    const p = id && this.lista.find((x) => x.id === id); if (p) {
+      const area = ({ caja: q }) => (q[2] - q[0]) * (q[3] - q[1]), m = p.polis.reduce((a, b) => area(b) > area(a) ? b : a).caja, cx = (m[0] + m[2]) / 2, cy = (m[1] + m[3]) / 2, rx = (m[2] - m[0]) / 2 + 22, ry = (m[3] - m[1]) / 2 + 16;
+      this.pintar(this.sobre, p.polis.filter(({ caja: q }) => Math.abs(giro((q[0] + q[2]) / 2 - cx)) < rx + (q[2] - q[0]) / 2 && Math.abs((q[1] + q[3]) / 2 - cy) < ry).map((x) => x.p), this.u.uCajaS, 3);
+    } return true;
   }
   actualizar(dist, foco) { this.malla.material.uniforms.uAlfa.value = (.16 + .3 * suave(2.6, .5, dist)) * suave(30 * KM, 260 * KM, dist) * (1 - .55 * foco); this.malla.visible = this.malla.material.uniforms.uAlfa.value > .01; }
 }
