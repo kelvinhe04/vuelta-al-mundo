@@ -9,6 +9,7 @@ La Tierra se ve con imágenes reales de satélite, relieve, nubes, atmósfera y 
 - Girar el globo, inclinar la cámara y bajar desde el espacio hasta ver las montañas en 3D.
 - Abrir 235 países y territorios, con más de 1.300 lugares.
 - Tocar cualquier punto del mundo: nombre, fotos tomadas cerca, hora local, altura o profundidad y qué hay alrededor. Hay más de 23.000 sitios marcados.
+- Ver la capital de cada país, marcada con una estrella en el globo y con foto en su ficha.
 - Comparar países en un ranking por superficie, población, densidad, economía y esperanza de vida.
 - Ver la hora y las zonas horarias de cada país, y la diferencia con la del visitante.
 - Volar a cada lugar y verlo en fotos, en panorámicas de 360° y en la vista de calle de Google, donde existen.
@@ -54,6 +55,7 @@ Cada país está en `datos/*.txt`: lugares, historia, productos, artistas e inve
 | Archivo | Para qué |
 | --- | --- |
 | `datos/cifras.json` | Población, economía y esperanza de vida, del Banco Mundial |
+| `datos/capitales.json` | Países con más de una capital, y casos especiales |
 | `datos/zonas.json` | Zonas horarias de los países que tienen varias |
 | `datos/fijos.json` | Elemento de Wikidata correcto cuando un nombre es ambiguo |
 | `datos/coordenadas.json` | Coordenadas escritas a mano |

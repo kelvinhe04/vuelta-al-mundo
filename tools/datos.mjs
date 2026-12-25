@@ -34,6 +34,8 @@ const [cap, pob, area, len, mon] = await Promise.all([
   sparql(`SELECT ?s ?n WHERE { ${vp} ?s p:P2046 ?st. ?st a wikibase:BestRank; psn:P2046/wikibase:quantityAmount ?n }`),
   sparql(`SELECT ?s ?c ?cLabel WHERE { ${vp} ?s p:P37 ?st. ?st ps:P37 ?c; a wikibase:BestRank. FILTER NOT EXISTS { ?st pq:P582 ?f } ${LANG} }`),
   sparql(`SELECT ?s ?c ?cLabel WHERE { ${vp} ?s p:P38 ?st. ?st ps:P38 ?c; a wikibase:BestRank. FILTER NOT EXISTS { ?st pq:P582 ?f } ${LANG} }`)]);
+// Artículo de cada capital, para su foto y su texto
+const artCap = Object.fromEntries((await Promise.all(lotes([...new Set(cap.map((r) => r.c))].sort(), 250).map((l) => sparql(`SELECT ?s ?w WHERE { VALUES ?s { ${l.map((x) => 'wd:' + x).join(' ')} } ?w schema:about ?s; schema:isPartOf <https://es.wikipedia.org/> }`)))).flat().map((r) => [r.s, decodeURIComponent(r.w.split('/wiki/')[1]).replace(/_/g, ' ')])), CAPITALES = lee('datos/capitales.json');
 const de = (t, c) => t.filter((r) => qp[r.s] === c);
 
 /* 3. Textos de Wikipedia para los lugares */
@@ -130,6 +132,8 @@ for (const [c, p] of Object.entries(P)) {
   const aj = AJUSTE[c] || {}, caps = de(cap, c).sort((x, y) => y.r.includes('Preferred') - x.r.includes('Preferred')), pp = de(pob, c).filter((r) => r.f).sort((x, y) => y.f.localeCompare(x.f))[0], ar = de(area, c)[0];
   const f = { id: c, n: NOMBRES[c] || b.es, r: b.r, b: b.b, cont: CONT[b.cont] || b.cont, h: p.h, t: p.t, col: await bandera(c) };
   const k = aj.cap ? { cLabel: aj.cap[0], co: `Point(${aj.cap[2]} ${aj.cap[1]})` } : aj.cap === null ? null : caps[0]; if (k) f.cap = { n: k.cLabel, c: punto(k.co) || undefined };
+  // capitales: [nombre, papel, latitud, longitud, artículo]
+  if (CAPITALES[c]) f.caps = CAPITALES[c]; else if (f.cap) { if (!f.cap.c) aviso.push('capital sin coordenadas ' + c); else f.caps = [[f.cap.n, 'Capital', ...f.cap.c, artCap[k.c] || f.cap.n]]; }
   const cif = CIFRAS[c] || {}, po = cif.pob || ('pob' in aj ? aj.pob : (pp && [Math.round(+pp.n), +pp.f.slice(0, 4)])); if (po) f.pob = po; else if (!('pob' in aj)) aviso.push('sin población ' + c);
   const sup = aj.area || (ar && +(+ar.n / 1e6).toPrecision(6)); if (sup) f.area = sup; else aviso.push('sin superficie ' + c);
   const nom = (t, r) => [...new Set(de(t, c).map((y) => y.cLabel.replace(r, '')))].filter((s) => !/^Q\d+$/.test(s)).slice(0, 4).map(may);
@@ -150,7 +154,7 @@ for (const [c, p] of Object.entries(P)) {
   });
   f.l.forEach((x) => { if (x.f[0]) creditos.push([c, x.n, x.f[0]]); });
   writeFileSync(`public/datos/paises/${c}.json`, JSON.stringify(f));
-  indice.push({ id: c, n: f.n, k: b.n, r: b.r, cap: f.cap?.n, m: [f.area || 0, f.pob?.[0] || 0, f.pib?.[0] || 0, f.vida?.[0] || 0], ...(f.ter ? { ter: 1 } : {}), l: f.l.map((x) => x.n), lm: f.l.map((x) => x.f[0]) });
+  indice.push({ id: c, n: f.n, k: b.n, r: b.r, caps: f.caps, m: [f.area || 0, f.pob?.[0] || 0, f.pib?.[0] || 0, f.vida?.[0] || 0], ...(f.ter ? { ter: 1 } : {}), l: f.l.map((x) => x.n), lm: f.l.map((x) => x.f[0]) });
 }
 const EMPEZAR = [['PE', 'Machu Picchu'], ['IT', 'Coliseo'], ['EG', 'Guiza'], ['FR', 'Eiffel'], ['JO', 'Petra'], ['IN', 'Taj Mahal'], ['AU', 'pera de S'], ['JP', 'Fuji'], ['BR', 'Cristo'], ['KH', 'Angkor'], ['US', 'Cañón'], ['CN', 'Muralla'], ['GR', 'Parten'], ['ES', 'Alhambra'], ['TZ', 'Kilimanjaro'], ['MX', 'Chich'], ['TR', 'Capadocia'], ['CL', 'Paine'], ['PA', 'Canal']];
 const empezar = EMPEZAR.map(([c, s]) => { const i = indice.find((x) => x.id === c), k = i?.l.findIndex((n) => n.includes(s)); return k >= 0 && (rapido || i.lm[k]) ? { id: c, i: k, n: i.l[k], m: `inicio/${c}.webp`, f: i.lm[k] } : (aviso.push(`empezar: ${c} ${s}`), null); }).filter(Boolean);

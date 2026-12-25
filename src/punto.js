@@ -4,7 +4,7 @@ import { KM, RAD, angulo } from './geo.js';
 import { asa, desdeArriba, equis, mostrar, pintarFotos } from './hoja.js';
 import { desfase, dia, diferencia, esDia, reloj, utc, zonaDe } from './hora.js';
 import { mar } from './mares.js';
-import { tituloDe } from './puntos.js';
+import { oficio, tituloDe } from './puntos.js';
 import { $, h, miles } from './util.js';
 
 const json = async (u, q) => { const r = await fetch(u + '?' + new URLSearchParams(q)); if (!r.ok) throw new Error(r.status); return r.json(); };
@@ -54,7 +54,7 @@ export async function articulosCerca(a, o, salvo) {
   return l.filter((x) => x.n !== salvo).sort((x, y) => !!y.m - !!x.m || x.dist - y.dist).slice(0, 12).sort((x, y) => x.dist - y.dist).map((x) => { x.m = mini(x, x.m); return x; });
 }
 // Sin foto, o si la del artículo es un mapa o un escudo, la miniatura es el sitio visto desde el satélite
-const ESQUEMA = /\.svg|map|mapa|locat|karte|carte|flag|bandera|logo|coat|escudo|blason|wappen|plan/i;
+const ESQUEMA = /\.svg|locat(?:ion|or)|(?:map|mapa|karte|carte|flag|bandera|logo|coat|escudo|blason|wappen|plano?)s?(?![a-záéíóúñ])/i;
 const mini = (x, u) => u && !ESQUEMA.test(decodeURIComponent(u.split('/').pop())) ? u : desdeArriba({ c0: [x.a, x.o], km: Math.max(2, x.km || 6) });
 /* Miniaturas de una lista de sitios, en una sola consulta por idioma */
 export async function miniaturas(l) {
@@ -82,7 +82,7 @@ export function hojaPunto(z, pais, porId, acc) {
   if (enMar && !z.n) { z.n = mar(z.a, z.o); z.t = z.n; z.libre = true; } if (enMar) z.tipo ??= 'Mar';
   const t = h('h2', { tabindex: -1, class: z.n ? '' : 'espera' }, z.n || 'Buscando qué hay aquí');
   $('#hoja').replaceChildren(asa(), equis(acc), h('div', { class: 'dentro ficha' },
-    h('div', { class: 'barra' }, pais && h('button', { type: 'button', onclick: acc.volver }, h('img', { src: `banderas/${pais.id}.svg`, alt: '' }), `Volver a ${pais.n}`)), t, h('p', { class: 'donde' }, z.donde || [z.tipo && z.tipo !== 'Mar' && z.tipo, pais?.n].filter(Boolean).join(', ')),
+    h('div', { class: 'barra' }, pais && h('button', { type: 'button', onclick: acc.volver }, h('img', { src: `banderas/${pais.id}.svg`, alt: '' }), `Volver a ${pais.n}`)), t, h('p', { class: 'donde' }, z.donde || oficio(z, pais?.n)),
     h('div', { id: 'fotos' }, !enMar && [satelite(z.a, z.o, Math.max(1.2, Math.min(z.km || 8, 60))), h('p', { class: 'credito' }, 'Vista desde el satélite. Imagen: Esri, Maxar')]),
     h('dl', { class: 'datos' }, dato('Hora local', 'd-hora'), dato(enMar ? 'Profundidad' : 'Altura', 'd-cota'), dato('Más cerca', 'd-cerca'), h('div', {}, h('dt', {}, 'Coordenadas'), h('dd', {}, grados(z.a, 'N', 'S'), h('br'), grados(z.o, 'E', 'O')))),
     h('div', { id: 'resumen' }), h('div', { id: 'cerca' }),

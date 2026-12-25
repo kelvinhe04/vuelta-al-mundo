@@ -48,6 +48,12 @@ function horas(p) {
   return h('div', { class: 'hora' }, h('span', { class: 'que' }, p.id === 'AQ' ? 'Hora en la base McMurdo' : l.length > 1 ? `Hora en ${p.z[0][0]}` : 'Hora local'), h('b', {}, reloj(z)), h('small', {}, `${dia(z)[0].toUpperCase()}${dia(z).slice(1)}, ${esDia(...c) ? 'de día' : 'de noche'}. Zona horaria ${utc(m)}, ${diferencia(m)}.`),
     l.length > 1 && h('details', {}, h('summary', {}, p.id === 'AQ' ? 'Cada base usa su propia hora' : `Ver sus ${l.length} zonas horarias`), h('ul', {}, l.map((x) => h('li', {}, h('b', {}, reloj(x.k)), h('span', {}, x.n.join(', ')), h('small', {}, utc(x.d)))))));
 }
+// La capital, con su foto; algunos países reparten el papel entre dos o tres ciudades
+function capitales(p, acc) {
+  const l = acc.puntos.capitales.filter((x) => x.c === p.id); if (!l.length) return null;
+  const fila = (x) => h('li', {}, h('button', { type: 'button', onclick: () => acc.punto(x) }, h('span', { class: 'vista' }, x.m && h('img', { src: x.m, alt: '' })), h('span', {}, h('small', {}, h('i', { class: 'estrella', 'aria-hidden': 'true' }), x.tipo), h('b', {}, x.n))));
+  const u = h('ul', { class: 'capitales' }, l.map(fila)); if (l.some((x) => !x.m)) miniaturas(l).then(() => u.replaceChildren(...l.map(fila))); return u;
+}
 // Una cifra con su puesto en el mundo; al tocarla se abre el ranking
 function cifra(p, acc, k, titulo, valor) {
   const q = puesto(acc.indice(), p.id, k);
@@ -81,7 +87,8 @@ export function hojaPais(p, acc) {
   const nav = h('nav', { class: 'indice', 'aria-label': 'Secciones' }, secciones.map(([id, nombre]) => h('button', { type: 'button', 'data-s': id, onclick: () => $(`#s-${id}`).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }) }, nombre)));
   const t = h('h2', { tabindex: -1 }, p.n);
   hoja.replaceChildren(asa(), equis(acc), h('div', { class: 'dentro' },
-    h('div', { class: 'cabeza' }, t, p.cap ? h('p', {}, `Capital: ${p.cap.n}`) : p.cont !== p.n && h('p', {}, p.cont), h('div', { class: 'bandera' }, h('span', { class: 'estampilla' }, h('img', { src: `banderas/${p.id}.svg`, alt: `Bandera de ${p.n}` })), matasellos(p))),
+    h('div', { class: 'cabeza' }, t, p.cont !== p.n && h('p', {}, p.cont), h('div', { class: 'bandera' }, h('span', { class: 'estampilla' }, h('img', { src: `banderas/${p.id}.svg`, alt: `Bandera de ${p.n}` })), matasellos(p))),
+    capitales(p, acc),
     h('div', { class: 'cifras' },
       p.area && cifra(p, acc, 'superficie', 'Superficie', `${miles(p.area)} km²`), p.pob && cifra(p, acc, 'poblacion', `Población en ${p.pob[1]}`, gente(p.pob[0])),
       igual && h('p', {}, 'Mide casi lo mismo que ', h('button', { type: 'button', onclick: () => acc.pais(igual[0].id) }, igual[0].n), '.'),

@@ -4,7 +4,7 @@ import { giro, RAD } from './geo.js';
 import { masFotos } from './commons.js';
 import { hojaLugar, hojaPais, ocultar, pintarFotos } from './hoja.js';
 import { buscarEnMapa, cercanos, completar, hojaPunto, medir } from './punto.js';
-import { Puntos } from './puntos.js';
+import { Puntos, oficio } from './puntos.js';
 import { MEDIDAS, hojaRanking } from './ranking.js';
 import { $, babosa, foto, h, llano } from './util.js';
 import { verCalle, verEsfera, verFotos } from './visor.js';
@@ -140,28 +140,31 @@ function dibujarRotulos(t) {
 const rotuloEn = (x, y) => rotulos.hidden ? null : indice.find((p) => p.caja && Math.abs(p.caja[0] - x) < p.caja[2] && Math.abs(p.caja[1] - y) < p.caja[3]);
 
 /* Pines de los lugares */
+// Capital del país abierto: su nombre tiene prioridad mientras no se esté viendo un lugar
+const suyas = () => pais && lugar < 0 && !punto ? puntos.capitales.filter((x) => x.c === pais.id) : [];
 function ponerPines() {
   pines = !pais ? [] : pais.l.map((x, i) => ({ x, i, e: h('button', { type: 'button', class: 'pin', 'aria-label': x.n, onclick: () => abrirLugar(i) }, h('i'), h('b', {}, x.n)) }));
   $('#pines').replaceChildren(...pines.map((p) => p.e)); g.despertar();
 }
-function marcar(i) { pines.forEach((p) => p.e.classList.toggle('aqui', p.i === i)); }
+function marcar(i) { pines.forEach((p) => p.e.classList.toggle('aqui', p.i === i)); g.despertar(2); }
 function dibujarPines() {
   if (!pines.length) { cajasPines = []; return; } const cajas = [], lejos = c.dist > Math.max(1.7, encuadre(pais).dist * 1.15), orden = [...pines].sort((a, b) => (b.i === lugar) - (a.i === lugar)), borde = innerWidth - ($('#hoja').hidden || movil.matches ? 0 : $('#hoja').clientWidth);
+  const estrellas = []; for (const x of suyas()) { const s = puntos.lugar(x); if (s.vis) { cajas.push([...puntos.caja(x, s, borde), s.y]); estrellas.push(s); } } const propias = cajas.length;
   for (const p of orden) {
-    const s = c.pantalla(p.x.c0[0], p.x.c0[1], c.dist < 200 * KM ? g.losas.altura(p.x.c0[0], p.x.c0[1]) : 0), fuera = !s.vis || lejos || tapado.some((q) => Math.abs(q[0] - s.x) < q[2] + 8 && Math.abs(q[1] - s.y) < q[3] + 8) || s.x < -30 || s.x > innerWidth + 30 || s.y < -30 || s.y > innerHeight + 30;
+    const s = c.pantalla(p.x.c0[0], p.x.c0[1], c.dist < 200 * KM ? g.losas.altura(p.x.c0[0], p.x.c0[1]) : 0), fuera = !s.vis || lejos || (!p.e.classList.contains('aqui') && estrellas.some((q) => Math.hypot(q.x - s.x, q.y - s.y) < 14)) || tapado.some((q) => Math.abs(q[0] - s.x) < q[2] + 8 && Math.abs(q[1] - s.y) < q[3] + 8) || s.x < -30 || s.x > innerWidth + 30 || s.y < -30 || s.y > innerHeight + 30;
     p.e.classList.toggle('fuera', fuera); if (fuera) continue;
     const w = p.x.n.length * 7.3 + 30, izq = s.x + w > borde - 8, x0 = izq ? s.x - w : s.x - 8, x1 = izq ? s.x + 8 : s.x + w, choca = cajas.some((q) => x0 < q[1] && x1 > q[0] && Math.abs(q[2] - s.y) < 20) || tapado.some((q) => x0 < q[0] + q[2] && x1 > q[0] - q[2] && Math.abs(q[1] - s.y) < q[3] + 8);
     p.e.classList.toggle('izq', izq); p.e.classList.toggle('mudo', choca); cajas.push(choca ? [s.x - 8, s.x + 8, s.y] : [x0, x1, s.y]);
     p.e.style.transform = `translate(${s.x.toFixed(1)}px, ${s.y.toFixed(1)}px)`;
   }
-  cajasPines = cajas.map(([a, b, y]) => [(a + b) / 2, y, (b - a) / 2, 9]);
+  cajasPines = cajas.slice(propias).map(([a, b, y]) => [(a + b) / 2, y, (b - a) / 2, 9]);
 }
 
 /* Los demás sitios tocables y la chincheta del punto elegido */
 function dibujarPuntos(t) {
   if (punto) { const s = c.pantalla(punto.a, punto.o, c.dist < 200 * KM ? g.losas.altura(punto.a, punto.o) : 0); chincheta.style.transform = `translate(${s.x.toFixed(1)}px, ${s.y.toFixed(1)}px)`; chincheta.style.visibility = s.vis ? '' : 'hidden'; }
   if (c.dist > 1.25 && !pais) { if (puntos.vistos.length) puntos.vaciar(); return; }
-  puntos.dibujar(t, { pais, punto, extra: cerca, abrir: abrirPunto, borde: innerWidth - ($('#hoja').hidden || movil.matches ? 0 : $('#hoja').clientWidth), tope: movil.matches ? 16 : c.dist > 900 * KM ? 26 : 38, cajas: [...cajasPines, ...tapado, ...indice.filter((p) => p.caja && !rotulos.hidden).map((p) => p.caja)] });
+  puntos.dibujar(t, { pais, punto, extra: cerca, suyas: suyas(), abrir: abrirPunto, borde: innerWidth - ($('#hoja').hidden || movil.matches ? 0 : $('#hoja').clientWidth), tope: movil.matches ? 16 : c.dist > 900 * KM ? 26 : 38, cajas: [...cajasPines, ...tapado, ...indice.filter((p) => p.caja && !rotulos.hidden).map((p) => p.caja)] });
 }
 
 /* Al acercarse a un país, su hoja se abre sola */
@@ -206,7 +209,7 @@ function buscar() {
   const q = llano(busca.value.trim()); sel = 0;
   if (!q) { res.hidden = true; busca.setAttribute('aria-expanded', false); return; }
   const nota = (s) => { const n = llano(s), i = n.indexOf(q); return i < 0 ? 9 : i === 0 ? 0 : /[\s'’-]/.test(n[i - 1]) ? 1 : 3; };
-  lista = indice.flatMap((p) => [{ p, n: p.n, v: nota(p.n) }, ...(p.cap ? [{ p, n: p.cap, sub: `Capital de ${p.n}`, v: nota(p.cap) + .4 }] : []), ...p.l.map((n, i) => ({ p, n, i, sub: p.n, v: nota(n) + .3 }))]).concat(puntos.buscar(q, nota).map(([x, v]) => ({ p: porId[x.c], n: x.n, pt: x, sub: [x.tipo, porId[x.c]?.n].filter(Boolean).join(', '), v: v + .5 + x.i * 2e-5 }))).filter((x) => x.v < 9).sort((a, b) => a.v - b.v || (a.p?.k || 3) - (b.p?.k || 3)).slice(0, 8);
+  lista = indice.flatMap((p) => [{ p, n: p.n, v: nota(p.n) }, ...p.l.map((n, i) => ({ p, n, i, sub: p.n, v: nota(n) + .3 }))]).concat(puntos.buscar(q, nota).map(([x, v]) => ({ p: porId[x.c], n: x.n, pt: x, sub: oficio(x, porId[x.c]?.n), v: v + (x.cap ? .2 : .5) + x.i * 2e-5 }))).filter((x) => x.v < 9).sort((a, b) => a.v - b.v || (a.p?.k || 3) - (b.p?.k || 3)).slice(0, 8);
   if (q.length > 2) lista.push({ n: `Buscar «${busca.value.trim()}» en todo el mapa`, mapa: busca.value.trim() });
   res.replaceChildren(...(lista.length ? lista.map((x, i) => h('li', { role: 'option', id: `r${i}`, 'aria-selected': i === 0, onpointerdown: (e) => { e.preventDefault(); ir(i); } }, x.p ? h('img', { src: `banderas/${x.p.id}.svg`, alt: '' }) : h('i', {}), h('span', {}, x.n, x.sub && h('small', {}, x.sub)))) : [h('li', { class: 'nada' }, 'Escribe al menos tres letras.')]));
   res.hidden = false; busca.setAttribute('aria-expanded', true); busca.setAttribute('aria-activedescendant', 'r0');
@@ -250,7 +253,7 @@ async function empezar() {
   const barra = $('#carga i');
   try {
     const [ix] = await Promise.all([fetch('datos/indice.json').then((r) => r.json()), g.cargar((v) => barra.style.setProperty('--v', v))]);
-    indice = ix.paises.sort((a, b) => a.k - b.k); porId = Object.fromEntries(indice.map((p) => [p.id, p])); sugerir(ix.empezar);
+    indice = ix.paises.sort((a, b) => a.k - b.k); porId = Object.fromEntries(indice.map((p) => [p.id, p])); puntos.ponerCapitales(indice); sugerir(ix.empezar);
   } catch (e) { console.error(e); $('#carga p').textContent = 'El globo no cargó. Revisa tu conexión y recarga la página.'; return; }
   medirTapado(); g.iniciar((t) => { dibujarPines(); dibujarRotulos(t); dibujarPuntos(t); llaves.forEach((f) => f()); vigilar(t); fuente(); });
   document.body.classList.remove('cargando'); setTimeout(() => puntos.cargar().then(() => g.despertar()), 1500);

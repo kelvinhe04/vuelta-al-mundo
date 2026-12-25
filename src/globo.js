@@ -31,10 +31,11 @@ export class Globo {
     this.escena.add(this.losas.grupo);
     this.control = new Camara(lienzo, (a, o) => this.losas.altura(a, o));
     this.cielo(); this.solVivo = false; this.nubes = true; this.focoMeta = 0; this.sobreMeta = 0; this.reposo = true;
-    this.dpr = Math.min(devicePixelRatio, 1.75); this.tiempos = []; this.vivo = 60; this.ahora = 0;
+    this.dpr = Math.min(devicePixelRatio, 1.75); this.tiempos = []; this.bien = 0; this.vivo = 60; this.ahora = 0;
     this.losas.alCargar = () => { this.vivo = Math.max(this.vivo, 30); };
     this.control.alMover = () => { this.reposo = false; this.despertar(); };
-    new ResizeObserver(() => this.medir()).observe(lienzo); this.medir();
+    // cambiar el tamaño borra el lienzo: se vuelve a dibujar en el acto para que ese cuadro no salga en negro
+    new ResizeObserver(() => { this.medir(); if (this.paises) this.r.render(this.escena, this.control.cam); }).observe(lienzo); this.medir();
   }
   despertar(n = 40) { this.vivo = Math.max(this.vivo, n); }
 
@@ -103,6 +104,7 @@ export class Globo {
       requestAnimationFrame(paso);
       const dt = Math.min(100, t - ant); ant = t; if (document.hidden || !this.lienzo.clientWidth || this.pausa) return;
       const c = this.control; let vivo = c.cuadro(dt, t);
+      if (this.nuevoDpr) { this.dpr = this.nuevoDpr; this.nuevoDpr = 0; this.medir(); vivo = true; } // antes de dibujar, nunca después
       if (this.reposo && !c.vuelo) { c.lon = giro(c.lon + dt * .0022); vivo = true; }
       if (this.luz(dt)) vivo = true;
       const u = this.u, d = c.dist, lejos = d > 1200 * KM;
@@ -124,12 +126,14 @@ export class Globo {
     };
     requestAnimationFrame(paso);
   }
-  // Baja la resolución si el equipo no llega y la recupera si sobra
+  // Baja la resolución si el equipo no llega y la recupera si sobra. Cada vez que subir resulta demasiado,
+  // la próxima subida espera el doble: así la calidad se asienta en vez de ir y venir
   ritmo(dt) {
-    const q = this.tiempos; q.push(dt); if (q.length < 45) return;
-    const m = [...q].sort((a, b) => a - b)[22]; q.length = 0; const max = Math.min(devicePixelRatio, 1.75);
-    const n = m > 27 ? Math.max(.75, this.dpr * .85) : m < 12.5 && this.dpr < max ? Math.min(max, this.dpr * 1.08) : this.dpr;
-    if (Math.abs(n - this.dpr) > .02 && !this.fijo) { this.dpr = n; this.medir(); }
+    const q = this.tiempos; q.push(dt); this.suma = (this.suma || 0) + dt; if (q.length < 45 && !(q.length > 11 && this.suma > 2200)) return; // un equipo muy lento no espera los 45 cuadros
+    const m = [...q].sort((a, b) => a - b)[q.length >> 1]; q.length = 0; this.suma = 0; const max = Math.min(devicePixelRatio, 1.75); let n = this.dpr;
+    if (m > 27) { n = Math.max(.75, n * .85); this.bien = 0; if (this.subio) this.pide = Math.min(256, (this.pide || 4) * 2); this.subio = false; }
+    else if (m < 12.5 && n < max) { if (++this.bien >= (this.pide || 4)) { n = Math.min(max, n * 1.08); this.bien = 0; this.subio = true; } } else this.bien = 0;
+    if (Math.abs(n - this.dpr) > .02 && !this.fijo) { this.nuevoDpr = n; this.despertar(2); }
   }
   sitio(x, y) { return this.control.punto(x, y); }
 }

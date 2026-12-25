@@ -1,0 +1,14 @@
+{
+  "BJ": [["Porto Novo", "Capital", 6.4833, 2.6167, "Porto Novo"], ["Cotonú", "Sede de gobierno", 6.3667, 2.4333, "Cotonú"]],
+  "BO": [["Sucre", "Capital constitucional", -19.0476, -65.2594, "Sucre"], ["La Paz", "Sede de gobierno", -16.4958, -68.1333, "La Paz"]],
+  "CI": [["Yamusukro", "Capital", 6.8161, -5.2742, "Yamusukro"], ["Abiyán", "Sede de gobierno", 5.3364, -4.0267, "Abiyán"]],
+  "CYN": [["Nicosia", "Capital, sector norte", 35.1856, 33.3823, "Nicosia Norte"]],
+  "IL": [["Jerusalén", "Capital, con estatus disputado", 31.7683, 35.2137, "Jerusalén"]],
+  "MS": [["Plymouth", "Capital oficial, abandonada por el volcán", 16.7064, -62.2158, "Plymouth (Montserrat)"], ["Brades", "Sede de gobierno", 16.7928, -62.2106, "Brades"]],
+  "MY": [["Kuala Lumpur", "Capital", 3.1478, 101.6953, "Kuala Lumpur"], ["Putrajaya", "Centro administrativo", 2.9264, 101.6964, "Putrajaya"]],
+  "NL": [["Ámsterdam", "Capital", 52.3727, 4.8936, "Ámsterdam"], ["La Haya", "Sede de gobierno", 52.08, 4.31, "La Haya"]],
+  "PS": [["Ramala", "Sede administrativa", 31.9038, 35.2034, "Ramala"]],
+  "SH": [["Jamestown", "Capital", -15.9244, -5.7181, "Jamestown (Santa Elena)"]],
+  "SZ": [["Mbabane", "Capital administrativa", -26.3167, 31.1333, "Mbabane"], ["Lobamba", "Capital legislativa", -26.4465, 31.2064, "Lobamba"]],
+  "ZA": [["Pretoria", "Capital administrativa", -25.7461, 28.1881, "Pretoria"], ["Ciudad del Cabo", "Capital legislativa", -33.9253, 18.4239, "Ciudad del Cabo"], ["Bloemfontein", "Capital judicial", -29.1183, 26.2249, "Bloemfontein"]]
+}
